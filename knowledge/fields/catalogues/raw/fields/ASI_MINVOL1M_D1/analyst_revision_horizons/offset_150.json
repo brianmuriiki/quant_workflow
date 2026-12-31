@@ -1,0 +1,1405 @@
+{
+  "count": 1026,
+  "results": [
+    {
+      "id": "analyst_count_lowering_quarterly_revenue_7d_medium_term_5",
+      "description": "Count of analysts who lowered their revenue estimates for the current fiscal quarter (FQ1) over the past 7 days; medium-horizon tagged",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_lowering_quarterly_revenue_7d_short_4",
+      "description": "Count of analysts revising downward revenue for the current fiscal quarter (FQ1) over the past 7 days (short horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_prior_quarterly_eps_7d_long",
+      "description": "Number of analysts included in the mean estimate for current quarter earnings per share from 7 days prior, long-term horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.4542,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_prior_quarterly_eps_7d_medium",
+      "description": "Number of analysts included in the mean estimate for current quarter earnings per share from 7 days prior, medium-term horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.4542,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_prior_quarterly_eps_7d_short",
+      "description": "Number of analysts included in the mean estimate for current quarter earnings per share from 7 days prior, short-term horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.4542,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_earnings_30d_short_term_5",
+      "description": "Count of analysts who revised upward their earnings estimates for the current fiscal year (FY1) over the past 30 days, oriented to the short horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_ebitda_14d_short_4",
+      "description": "Count of analysts revising upward EBITDA for the current fiscal year (FY1) over the past 14 days (short horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_ebitda_30d_short_4",
+      "description": "Count of analysts who revised upward their EBITDA estimates for the current fiscal year (FY1) over the past 30 days, oriented to the short horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_ebitda_7d_long_4",
+      "description": "Count of distinct analysts who raised their estimates for current fiscal year EBITDA over the past 7 days, aligned to the long horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_ebitda_7d_medium_term_5",
+      "description": "Count of analysts who raised their current fiscal year (FY1) EBITDA estimate in the past 7 days; medium-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_ebitda_7d_short_4",
+      "description": "Count of analysts who raised their EBITDA estimates for the current fiscal year (FY1) over the past 7 days; short-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_eps_14d_long_4",
+      "description": "Count of analysts who revised up their earnings estimates for the current fiscal year (FY1) over the past 14 days; long-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_eps_14d_short_4",
+      "description": "Count of analysts who raised their earnings estimates for the current fiscal year (FY1) over the past 14 days; short-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_eps_7d_long_4",
+      "description": "Count of analysts who raised their current fiscal year (FY1) earnings estimate in the past 7 days; long-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_eps_7d_medium_4",
+      "description": "Number of analysts who revised their earnings estimate for the current fiscal year (FY1) upward over the past 7 days; medium-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_revenue_14d_long_term",
+      "description": "Count of analysts who revised up their revenue estimates for the current fiscal year (FY1) over the past 14 days; long-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_revenue_14d_medium_4",
+      "description": "Number of analysts who revised their revenue estimate for the current fiscal year (FY1) upward over the past 14 days; medium-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_revenue_30d_long_term_5",
+      "description": "Count of analysts who raised their estimate for current fiscal year (FY1) revenue over the past 30 days, long-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_revenue_30d_medium_4",
+      "description": "Count of analysts who raised their estimates for current fiscal year (FY1) revenue over the past 30 days; medium-horizon variant",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_revenue_30d_short_4",
+      "description": "Count of analysts who raised their estimate for current fiscal year (FY1) revenue over the past 30 days, short-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_current_year_revenue_7d_short_4",
+      "description": "Count of analysts raising revenue estimates for the current fiscal year (FY1) over the past 7 days (short horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_ebitda_14d_long_term_2",
+      "description": "Number of analysts who revised their EBITDA estimate for the next fiscal quarter (FQ2) upward over the past 14 days; long-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_ebitda_14d_short_4",
+      "description": "Number of analysts who revised their EBITDA estimate for the next fiscal quarter (FQ2) upward over the past 14 days; short-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_ebitda_30d_long_term_2",
+      "description": "Count of analysts who revised up their EBITDA estimates for the next fiscal quarter (FQ2) over the past 30 days; long-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_ebitda_30d_short_4",
+      "description": "Number of analysts who revised their EBITDA estimate for the next fiscal quarter (FQ2) upward over the past 30 days; short-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_ebitda_7d_long_4",
+      "description": "Number of analysts who revised their EBITDA estimate for the next fiscal quarter (FQ2) upward over the past 7 days; long-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_eps_14d_short_4",
+      "description": "Count of analysts revising upward earnings estimates for the next fiscal quarter (FQ2) over the past 14 days; short-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_eps_7d_medium_4",
+      "description": "Count of analysts raising earnings estimates for the next fiscal quarter (FQ2) over the past 7 days (medium horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_eps_7d_short_4",
+      "description": "Count of analysts who raised their estimate for next fiscal quarter (FQ2) earnings over the past 7 days, short-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_revenue_14d_long_term_2",
+      "description": "Count of analysts who raised their revenue estimates for the next fiscal quarter (FQ2) over the past 14 days; long-horizon decomposed component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_revenue_14d_short_4",
+      "description": "Number of analysts who revised upward their revenue estimates for the next fiscal quarter (FQ2) over the past 14 days (short-horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_revenue_30d_long_term_2",
+      "description": "Count of analysts who raised estimates for next fiscal quarter (FQ2) revenue over the past 30 days (long horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_revenue_30d_short_4",
+      "description": "Number of analysts who revised their revenue estimate for the next fiscal quarter (FQ2) upward over the past 30 days; short-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_quarter_revenue_7d_long_term_2",
+      "description": "Count of distinct analysts who raised their estimates for next fiscal quarter revenue over the past 7 days, aligned to the long horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_earnings_30d_short_term_5",
+      "description": "Count of analysts who raised their earnings estimates for the next fiscal year (FY2) over the past 30 days; short-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_earnings_7d_short_term_5",
+      "description": "Count of analysts who revised upward their earnings estimates for the next fiscal year (FY2) over the past 7 days, oriented to the short horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_ebitda_14d_short_term_5",
+      "description": "Number of analysts who revised their EBITDA estimate for the next fiscal year (FY2) upward over the past 14 days; short-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_ebitda_30d_long_term_5",
+      "description": "Count of analysts who raised their estimate for next fiscal year (FY2) EBITDA over the past 30 days, long-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_ebitda_30d_medium_4",
+      "description": "Count of analysts who raised their estimate for next fiscal year (FY2) EBITDA over the past 30 days, medium-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_ebitda_30d_short_4",
+      "description": "Count of analysts raising EBITDA estimates for the next fiscal year (FY2) over the past 30 days (short horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_ebitda_7d_medium_4",
+      "description": "Count of analysts who raised their EBITDA estimates for the next fiscal year (FY2) over the past 7 days; medium-horizon decomposed component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_eps_14d_long_4",
+      "description": "Count of analysts who raised their next fiscal year (FY2) earnings estimate in the past 14 days; long-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_eps_14d_medium_4",
+      "description": "Count of analysts raising earnings estimates for the next fiscal year (FY2) over the past 14 days (medium horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_eps_30d_long_term_2",
+      "description": "Count of analysts who revised up their earnings estimates for the next fiscal year (FY2) over the past 30 days; long-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_eps_30d_medium_4",
+      "description": "Count of analysts revising upward earnings estimates for the next fiscal year (FY2) over the past 30 days; medium-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_eps_7d_medium_4",
+      "description": "Count of analysts who revised the company’s next fiscal year (FY2) earnings estimates upward within the past 7 days; medium-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_revenue_14d_long_term_2",
+      "description": "Count of analysts revising upward revenue for the next fiscal year (FY2) over the past 14 days (long horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_revenue_14d_medium_4",
+      "description": "Count of analysts who revised up their revenue estimates for the next fiscal year (FY2) over the past 14 days; medium-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_revenue_14d_short_term_2",
+      "description": "Count of analysts who raised their revenue estimates for the next fiscal year (FY2) over the past 14 days; short-horizon tagged",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_count_raising_next_year2_revenue_30d_long_term_5",
+      "description": "Number of analysts who revised their revenue estimate for the next fiscal year (FY2) upward over the past 30 days; long-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7842,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

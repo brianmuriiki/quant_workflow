@@ -1,0 +1,705 @@
+{
+  "count": 1052,
+  "results": [
+    {
+      "id": "anl10_nerinnovation_score_fy2_3070",
+      "description": "Innovation score for net earnings rate FY2 (innovate_increase - innovate_decrease)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5217,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nernormal_decrease_fy1_3072",
+      "description": "Number of analysts with normal negative revisions for net earnings rate FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.529,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nernormal_decrease_fy2_3092",
+      "description": "Number of analysts with normal negative revisions for net earnings rate FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5217,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nernormal_increase_fy1_3091",
+      "description": "Number of analysts with normal positive revisions for net earnings rate FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.529,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nernormal_increase_fy2_3064",
+      "description": "Number of analysts with normal positive revisions for net earnings rate FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5217,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerpast_det_analyst_4254",
+      "description": "Analyst ID for net earnings rate estimates",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.672,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerpast_det_anntime_4255",
+      "description": "Announce time for net earnings rate estimates",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.672,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerpast_det_estage_4251",
+      "description": "Age of net earnings rate estimates in days",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.672,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerpast_det_estflag_4252",
+      "description": "Estimate flag for net earnings rate",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.672,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerpast_det_estvalue_4250",
+      "description": "Estimate value for net earnings rate",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.672,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerpast_det_excflag_4248",
+      "description": "Exclusion flag for net earnings rate estimates",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.672,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerpast_det_indicator_4256",
+      "description": "Indicator for fiscal periods in ASCII values (54=fq1, 55=fq2, 49=fy1, 50=fy2) for net earnings rate estimates",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.672,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerrevise_ratio_to_close_fy1_3063",
+      "description": "Ratio of delta consensus to adjusted close for net earnings rate FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5287,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerrevise_ratio_to_close_fy2_3081",
+      "description": "Ratio of delta consensus to adjusted close for net earnings rate FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5217,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerrevise_ratio_to_consensus_fy1_3089",
+      "description": "Consensus estimate value for net earnings rate FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5287,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerrevise_ratio_to_consensus_fy2_3074",
+      "description": "Consensus estimate value for net earnings rate FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5217,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerrevise_value_fy1_3068",
+      "description": "Delta consensus for net earnings rate FY1 (difference between old and current updated value)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5287,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nerrevise_value_fy2_3088",
+      "description": "Delta consensus for net earnings rate FY2 (difference between old and current updated value)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5217,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nersmun_1qf_3936",
+      "description": "Sample/analyst number - indicating how many analysts contributed to that particular estimate or forecast for net earnings rate",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9853,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nersmun_1yf_3931",
+      "description": "Sample/analyst number - indicating how many analysts contributed to that particular estimate or forecast for net earnings rate",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9853,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nersmun_2qf_3956",
+      "description": "Sample/analyst number - indicating how many analysts contributed to that particular estimate or forecast for net earnings rate",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9853,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_nersmun_2yf_3937",
+      "description": "Sample/analyst number - indicating how many analysts contributed to that particular estimate or forecast for net earnings rate",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9853,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_netff_3123",
+      "description": "Ff 3123 for net income",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_netfy1_consensus_3139",
+      "description": "Consensus estimate value for net income FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9703,
+      "userCount": 37,
+      "alphaCount": 64,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_netfy1_pred_surps_v0_3133",
+      "description": "Predicted surprise version 0 for net income for FY1 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9703,
+      "userCount": 9,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    }
+  ]
+}

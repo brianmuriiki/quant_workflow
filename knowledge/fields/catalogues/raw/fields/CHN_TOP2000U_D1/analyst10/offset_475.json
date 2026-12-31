@@ -1,0 +1,705 @@
+{
+  "count": 1052,
+  "results": [
+    {
+      "id": "anl10_ebismun_1yf_3827",
+      "description": "Sample/analyst number - indicating how many analysts contributed to that particular estimate or forecast for earnings before interest",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8793,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_ebismun_2qf_3803",
+      "description": "Sample/analyst number - indicating how many analysts contributed to that particular estimate or forecast for earnings before interest",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8793,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_ebismun_2yf_3821",
+      "description": "Sample/analyst number - indicating how many analysts contributed to that particular estimate or forecast for earnings before interest",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8793,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsff_3629",
+      "description": "Ff 3629 for gross profit per share",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy1_consensus_3619",
+      "description": "Consensus estimate value for gross profit per share FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.966,
+      "userCount": 9,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy1_pred_surps_v0_3628",
+      "description": "Predicted surprise version 0 for gross profit per share for FY1 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.966,
+      "userCount": 7,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy1_pred_surps_v1_3621",
+      "description": "Predicted surprise version 1 for gross profit per share for FY1 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.966,
+      "userCount": 19,
+      "alphaCount": 28,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy1_pred_surps_v2_3608",
+      "description": "Predicted surprise version 2 for gross profit per share for FY1 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.966,
+      "userCount": 8,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy1_smart_ests_v0_3600",
+      "description": "Smart estimates version 0 value for gross profit per share for FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.966,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy1_smart_ests_v1_3620",
+      "description": "Smart estimates version 1 value for gross profit per share for FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.966,
+      "userCount": 4,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy1_smart_ests_v2_3631",
+      "description": "Smart estimates version 2 value for gross profit per share for FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.966,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy2_consensus_3609",
+      "description": "Consensus estimate value for gross profit per share FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.855,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy2_pred_surps_v0_3633",
+      "description": "Predicted surprise version 0 for gross profit per share for FY2 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.855,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy2_pred_surps_v1_3618",
+      "description": "Predicted surprise version 1 for gross profit per share for FY2 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.855,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy2_pred_surps_v2_3627",
+      "description": "Predicted surprise version 2 for gross profit per share for FY2 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.855,
+      "userCount": 4,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy2_smart_ests_v0_3616",
+      "description": "Smart estimates version 0 value for gross profit per share for FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.855,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy2_smart_ests_v1_3607",
+      "description": "Smart estimates version 1 value for gross profit per share for FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.855,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsfy2_smart_ests_v2_3597",
+      "description": "Smart estimates version 2 value for gross profit per share for FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.855,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsinnovate_decrease_fy1_3189",
+      "description": "Number of analysts with innovative negative revisions for gross profit per share FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.532,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsinnovate_decrease_fy2_3188",
+      "description": "Number of analysts with innovative negative revisions for gross profit per share FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5257,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsinnovate_increase_fy1_3215",
+      "description": "Number of analysts with innovative positive revisions for gross profit per share FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.532,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsinnovate_increase_fy2_3213",
+      "description": "Number of analysts with innovative positive revisions for gross profit per share FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5257,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsinnovation_score_fy1_3211",
+      "description": "Innovation score for gross profit per share FY1 (innovate_increase - innovate_decrease)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.532,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsinnovation_score_fy2_3193",
+      "description": "Innovation score for gross profit per share FY2 (innovate_increase - innovate_decrease)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5257,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_gpsnormal_decrease_fy1_3197",
+      "description": "Number of analysts with normal negative revisions for gross profit per share FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.532,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    }
+  ]
+}

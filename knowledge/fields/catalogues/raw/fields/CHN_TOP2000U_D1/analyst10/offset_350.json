@@ -1,0 +1,705 @@
+{
+  "count": 1052,
+  "results": [
+    {
+      "id": "anl10_det_full_ndt_past_det_excflag",
+      "description": "Flag indicating analyst exclusion or regime boundary (0 active, non-zero indicates exclusion/break)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_ndt_past_det_indicator",
+      "description": "Code indicating the event type in the analyst event chain (e.g., initiation, revision, termination)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_ner_past_det_analyst",
+      "description": "Unique identifier for the analyst providing the estimate",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_ner_past_det_anntime",
+      "description": "Time of day of the analyst announcement to disambiguate multiple events",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_ner_past_det_estage",
+      "description": "Revision age or count of the estimate within the analyst’s event chain (sequence number)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_ner_past_det_estflag",
+      "description": "Validity flag for the estimate snapshot (0 = valid, non-zero = masked/missing/invalid)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_ner_past_det_estvalue",
+      "description": "Analyst’s forecast value for the item at that event date (snapshot, as-of-date estimate)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_ner_past_det_excflag",
+      "description": "Analyst activity exclusion/regime flag in the per-analyst event chain (0 = active/valid, non-zero = excluded/inactive)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_ner_past_det_indicator",
+      "description": "Event type indicator for the forecast event (e.g., revision, initiation, update/end)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_net_past_det_analyst",
+      "description": "Unique identifier of the analyst who issued the estimate/revision event",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_net_past_det_anntime",
+      "description": "Time of day of the analyst announcement/estimate to disambiguate multiple same-day events",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_net_past_det_estage",
+      "description": "Age or revision count of the estimate within the analyst’s revision timeline",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_net_past_det_estflag",
+      "description": "Estimate validity flag at the event (0=valid, non-zero=invalid or masked)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_net_past_det_estvalue",
+      "description": "Analyst’s forecast value captured as-of the event date",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_net_past_det_excflag",
+      "description": "Flag indicating analyst exclusion or regime boundary (0 active; non-zero excluded)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_net_past_det_indicator",
+      "description": "Code indicating the event type in the estimate chain (e.g., initiation, revision, end)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_pre_past_det_analyst",
+      "description": "Unique identifier for the analyst",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_pre_past_det_anntime",
+      "description": "Time of day the analyst report or forecast was announced/issued",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_pre_past_det_estage",
+      "description": "Age or revision count of the estimate within the analyst’s revision timeline",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_pre_past_det_estflag",
+      "description": "Validity/inclusion flag for the forecast estimate",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_pre_past_det_estvalue",
+      "description": "Analyst forecast/estimate value at the event date (as-of snapshot)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_pre_past_det_excflag",
+      "description": "Exclusion/regime flag for the analyst/estimate (0 active, non-zero excluded or regime break)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_pre_past_det_indicator",
+      "description": "Code indicating the type of analyst event (e.g., initiation, revision, update/end)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_prr_past_det_analyst",
+      "description": "Unique identifier for the analyst who made the estimate/event",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_det_full_prr_past_det_anntime",
+      "description": "Time of day of the analyst announcement to disambiguate multiple events on the same date",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    }
+  ]
+}

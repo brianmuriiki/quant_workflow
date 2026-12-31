@@ -1,0 +1,917 @@
+{
+  "count": 75,
+  "results": [
+    {
+      "id": "news_sentiment_enriched",
+      "name": "Chinese News Sentiment Enrichment",
+      "description": "This dataset provides enriched sentiment and relevance analytics on Chinese financial news, leveraging advanced natural language processing techniques. It aggregates news from over 200 sources, including mainstream financial websites and authoritative WeChat accounts, and applies deduplication, clustering, and sentiment scoring to each article. The dataset links news items to specific companies and securities, quantifies the degree of relevance, and generates sentiment indices at both the company and security level. By offering granular sentiment scores, relevance probabilities, and news heat indices, this dataset enables analysts and quantitative researchers to assess the impact of news flow on stock price movements, identify sentiment-driven trading opportunities, and enhance predictive models for market behavior.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.8275,
+      "coverage": 0.8873,
+      "valueScore": 6.0,
+      "userCount": 17,
+      "alphaCount": 23,
+      "fieldCount": 7,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2026-04-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "other315",
+      "name": "Equity Swap Data",
+      "description": "This dataset provides a comprehensive mapping between Reuters Instrument Codes (RICs) and Bloomberg Identifiers (BBIDs), facilitating cross-platform security identification. By enabling seamless translation between two major financial data vendor codes, it supports data integration, reconciliation, and aggregation across trading, risk, and research systems. While not directly predictive of price movements, accurate identifier mapping is essential for merging datasets, tracking instruments across sources, and ensuring consistency in multi-vendor analytics, which indirectly enhances the reliability of price prediction models and market analysis.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9499,
+      "coverage": 0.2938,
+      "valueScore": 6.0,
+      "userCount": 13,
+      "alphaCount": 17,
+      "fieldCount": 32,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2025-10-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "other370",
+      "name": "Equity Share Events Data",
+      "description": "This dataset provides comprehensive details on financial institutions and listed companies in China, including legal entity information, registration data, business scope, contact details, and industry classification according to multiple standards. It covers entities listed on major Chinese exchanges and tracks their operational status, industry changes, and key personnel. By offering granular institutional profiles and industry mappings, the dataset is valuable for understanding market structure, identifying major players, and analyzing sectoral trends, which can help anticipate shifts in market sentiment and price movements driven by institutional activity and industry reclassifications.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-analyst-models",
+        "name": "Analyst Models"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 0.7644,
+      "valueScore": 7.0,
+      "userCount": 29,
+      "alphaCount": 41,
+      "fieldCount": 130,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "other496",
+      "name": "Intraday FX rates",
+      "description": "This dataset provides comprehensive, standardized company financial statement data and key performance metrics for a global universe of public companies, with daily point-in-time snapshots and deep historical coverage. It includes annual and interim/quarterly income statements, balance sheets, cash flow statements, per share data, calculated ratios, pricing, and textual information, all mapped to a consistent schema for cross-company and cross-country comparability. The dataset supports robust backtesting and factor research by eliminating survivorship and look-ahead bias, and is especially valuable for quantitative models and systematic strategies seeking to predict price movements based on changes in company fundamentals, valuation ratios, profitability, leverage, and other financial health indicators.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-analyst-models",
+        "name": "Analyst Models"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 0.7512,
+      "valueScore": 6.0,
+      "userCount": 67,
+      "alphaCount": 117,
+      "fieldCount": 91,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2024-07-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        },
+        {
+          "type": "research",
+          "title": "? Launching a new \"GLB/D1 Power Pool Nov`26\" theme",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/44522409681815--Launching-a-new-GLB-D1-Power-Pool-Nov-26-theme"
+        }
+      ]
+    },
+    {
+      "id": "other545",
+      "name": "Linked Firms Momentum Data",
+      "description": "This dataset provides a comprehensive set of network-based momentum signals for global equities, combining traditional price momentum with advanced network analytics derived from business segments, geographic regions, analyst coverage, executive connections, innovation linkages, supply chain, and shipping data. The model leverages natural language processing on regulatory filings to identify economic linkages between companies, enhancing the predictive power and diversification of momentum strategies. By integrating multiple uncorrelated momentum factors and optimizing risk allocation, the dataset offers robust signals with higher risk-adjusted returns and lower drawdowns than conventional momentum approaches. Investors and analysts can use these insights to construct diversified portfolios and improve forecasts of future price movements.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-dividend-models",
+        "name": "Dividend Models"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 0.954,
+      "valueScore": 5.0,
+      "userCount": 55,
+      "alphaCount": 138,
+      "fieldCount": 8,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2025-11-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Research Paper 61: Anomalies in the China A-share Market",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611091334295-Research-Paper-61-Anomalies-in-the-China-A-share-Market"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 66: A Reexamination of Factor Momentum: How Strong is It?",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611143426327-Research-Paper-66-A-Reexamination-of-Factor-Momentum-How-Strong-is-It"
+        },
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "other546",
+      "name": "Institutional Network Analysis Dataset",
+      "description": "This dataset provides a comprehensive set of network-based momentum signals, constructed from multiple economic and textual networks such as business segments, geographic exposure, analyst coverage, executive links, patent innovation, supply chain, and shipping networks. Enhanced with natural language processing of company filings and EDGAR log-based relationships, the composite model aggregates these diverse factors using a risk parity approach. The resulting signals are designed to be less correlated with traditional momentum, offering improved risk-adjusted returns and lower drawdowns. This dataset is valuable for quantitative investors seeking to predict price movements by capturing complex inter-company relationships and alternative sources of momentum beyond price trends.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-etf-models",
+        "name": "ETF Models"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6808,
+      "valueScore": 7.0,
+      "userCount": 7,
+      "alphaCount": 11,
+      "fieldCount": 8,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2023-11-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "other551",
+      "name": "Alpha Toolkit Dataset",
+      "description": "This dataset provides robust tools and supporting data for ETF alpha research, including clustering, universe selection, and residual return analysis, enabling researchers to focus on generating excess returns without rebuilding foundational infrastructure.",
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "valueScore": 3.0,
+      "userCount": 333,
+      "alphaCount": 575,
+      "fieldCount": 18,
+      "pyramidMultiplier": 1.7,
+      "themes": [],
+      "dateUpdated": "2023-11-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Macro Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27157674118807-Getting-started-with-Macro-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "other561",
+      "name": "Retail trading activities from Virtual Portfolios",
+      "description": "This dataset aggregates daily rebalancing actions from over 1.6 million Chinese retail investors using virtual portfolios since 2013, covering more than 100 million buy and sell transactions. It provides detailed metrics such as the number of users and portfolios buying or selling each stock, portfolio weights, traded shares, transaction prices, and user experience levels. By tracking sentiment-like indicators (e.g., net buy/sell users, first-time buyers) and confidence metrics, the dataset offers a unique lens into retail investor behavior and conviction. These insights can be used to gauge market sentiment, identify momentum shifts, and anticipate price movements in A-share stocks, making it a valuable resource for quantitative models and trading strategies focused on retail-driven market dynamics in China.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-etf-models",
+        "name": "ETF Models"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9961,
+      "valueScore": 4.0,
+      "userCount": 606,
+      "alphaCount": 1355,
+      "fieldCount": 141,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "other592",
+      "name": "Chinese Equity Relation Data",
+      "description": "This dataset provides a comprehensive mapping of the supply chain relationships for China A-share listed companies, leveraging a proprietary industry and product classification system that covers over 4,000 product types and 12 hierarchical layers. It details upstream and downstream connections between products and companies, and includes product-level income and gross profit data for more than 3,700 companies. By revealing the structure and financial significance of supply chain links, the dataset enables investors to identify key suppliers, customers, and industry dependencies. This information is valuable for predicting price movements, as disruptions or growth in one part of the supply chain can have ripple effects across related companies and sectors, making it a powerful tool for risk assessment, thematic investing, and alpha generation in the Chinese equity market.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-employee-data",
+        "name": "Employee Data"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7052,
+      "valueScore": 6.0,
+      "userCount": 3,
+      "alphaCount": 3,
+      "fieldCount": 7,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2024-07-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "other715",
+      "name": "Snapshot Grouping Data",
+      "description": "This dataset provides comprehensive reference information for all A-share listed companies in mainland China, including security master details, industry classifications from multiple sources (Wind, CITICS, SEC), historical and current company names, and cross-listed securities mapping (e.g., Hong Kong tickers). It covers essential fields such as company identifiers, listing details, business scope, ownership type, and sector codes, enabling robust universe definition, clustering, and sector-based analysis. By integrating industry classification and related securities data, the dataset supports factor modeling, peer group analysis, and cross-market research, making it valuable for predicting price movements through sector rotation, event studies, and fundamental screening.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-event-data",
+        "name": "Event Data"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9574,
+      "valueScore": 6.0,
+      "userCount": 33,
+      "alphaCount": 55,
+      "fieldCount": 18,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2024-07-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "pattern_scores",
+      "name": "Chart Pattern Similarity Scores",
+      "description": "This dataset provides daily similarity scores that quantify how closely a stock’s recent price chart matches a range of canonical bilateral technical patterns, such as triangles, wedges, V-formations, and gap structures. By leveraging advanced image-based embeddings of OHLC (Open, High, Low, Close) data, the dataset compares current price action to a curated library of reference patterns, producing scores for each pattern and aggregation method (mean, max, quantile, etc.) across multiple time horizons and global regions. These similarity scores help researchers and traders identify when a stock is exhibiting chart formations that historically precede significant price moves, either as continuations or reversals. The dataset is particularly valuable for developing and validating quantitative trading signals (alphas), as it enables systematic pattern recognition, supports cross-sectional and multi-horizon analysis, and can be integrated into machine learning models to enhance predictive power for future price movements.",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 0.9905,
+      "valueScore": 5.0,
+      "userCount": 151,
+      "alphaCount": 236,
+      "fieldCount": 504,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "price_signal_dl",
+      "name": "Deep Learning Price Signal Dataset",
+      "description": "This dataset provides stock-level trading signals generated by optimizing traditional price and volume indicators using deep learning techniques. By rescaling and refining these indicators based on the unique properties of each instrument, the dataset aims to deliver uncorrelated alpha signals that enhance returns and Sharpe ratios. The data includes processed price, volume, and derived metrics, with robust handling of outliers and missing values. This resource is valuable for quantitative analysts and traders seeking to improve predictive accuracy and risk-adjusted performance in equity markets.",
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6913,
+      "valueScore": 7.0,
+      "userCount": 16,
+      "alphaCount": 32,
+      "fieldCount": 28,
+      "pyramidMultiplier": 1.6,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Model Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25238147759383-Getting-started-with-Model-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "pv1",
+      "name": "Price Volume Data for Equity",
+      "description": "The dataset contains financial data related to equities, including metrics such as prices (open, high, low, close), trading volumes, market capitalization, returns, dividends, splits, and other key indicators that provide insights into stock performance and market activity.",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "valueScore": 1.0,
+      "userCount": 4187,
+      "alphaCount": 17488,
+      "fieldCount": 24,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-04-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Research Paper 54: Cross Impact in Derivative Markets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17609946232983-Research-Paper-54-Cross-Impact-in-Derivative-Markets"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 55: Implied Equity Duration: A Measure of Pandemic Shutdown Risk",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17610752344343-Research-Paper-55-Implied-Equity-Duration-A-Measure-of-Pandemic-Shutdown-Risk"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 60: Are Stock-Market Anomalies Anomalous After All?",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611008214679-Research-Paper-60-Are-Stock-Market-Anomalies-Anomalous-After-All"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 73: Uncertainty Resolution Before Earnings Announcements",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/16412807448599-Research-Paper-73-Uncertainty-Resolution-Before-Earnings-Announcements"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 74: Price (In)efficiency wrt Firm-Specific Information and Anomalies.",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/16412786972311-Research-Paper-74-Price-In-efficiency-wrt-Firm-Specific-Information-and-Anomalies"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 76: Value and momentum everywhere",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/24095780017303-Research-Paper-76-Value-and-momentum-everywhere"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 77: Are Online Job Postings Informative to Investors?",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/24988170282391-Research-Paper-77-Are-Online-Job-Postings-Informative-to-Investors"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 79 - Forecasting Default with the Kmv-Merton Model",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25402187622807-Research-Paper-79-Forecasting-Default-with-the-Kmv-Merton-Model"
+        },
+        {
+          "type": "discussion",
+          "title": "Getting started with Model Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25238147759383-Getting-started-with-Model-Datasets"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper: Overnight Returns, Daytime Reversals, and Future Stock Returns",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/14830168587287-Research-Paper-Overnight-Returns-Daytime-Reversals-and-Future-Stock-Returns"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 01: The Momentum of News",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/13954113156503-Research-Paper-01-The-Momentum-of-News"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 02: Tomorrow's Fish and Chip Paper? Slowly incorporated News and the Cross-section of Stock Returns",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/14302034193687-Research-Paper-02-Tomorrow-s-Fish-and-Chip-Paper-Slowly-incorporated-News-and-the-Cross-section-of-Stock-Returns"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 03: Cross-Firm Information Flows and the Predictability of Stock Returns",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/14626658089495-Research-Paper-03-Cross-Firm-Information-Flows-and-the-Predictability-of-Stock-Returns"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 05: Predictability of Industry Returns After M&A Announcements",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/15236009752215-Research-Paper-05-Predictability-of-Industry-Returns-After-M-A-Announcements"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 07: Relative Strength Strategies for Investing",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/15602317429655-Research-Paper-07-Relative-Strength-Strategies-for-Investing"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 08: Good Volatility, Bad Volatility and the Cross-Section of Stock Returns",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/15765182114071-Research-Paper-08-Good-Volatility-Bad-Volatility-and-the-Cross-Section-of-Stock-Returns"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 09: The Invisible Burden",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/15465017312535-Research-Paper-09-The-Invisible-Burden"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 10: Disagreement in Option Market and Cross Section Stock Returns",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/15465061985047-Research-Paper-10-Disagreement-in-Option-Market-and-Cross-Section-Stock-Returns"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 14: What Insiders Know About Future Earnings and How They Use it: Evidence from Insider Trades",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/15465067937687-Research-Paper-14-What-Insiders-Know-About-Future-Earnings-and-How-They-Use-it-Evidence-from-Insider-Trades"
+        },
+        {
+          "type": "research",
+          "title": "? Launching a new \"GLB/D1 Power Pool Nov`26\" theme",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/44522409681815--Launching-a-new-GLB-D1-Power-Pool-Nov-26-theme"
+        }
+      ]
+    },
+    {
+      "id": "pv106",
+      "name": "Microstructure Spread Data",
+      "description": "This dataset provides comprehensive spread pricing data for securities traded across the US, Canada, and Asia. It includes key fields such as the ticker symbol, the spread (difference between bid and ask prices), and spread values calculated over the last 30 minutes, both in absolute terms and in basis points. By analyzing the spread and its recent changes, traders and analysts can gauge market liquidity, trading costs, and potential price volatility. Narrowing or widening spreads can signal shifts in supply-demand dynamics, making this dataset valuable for predicting short-term price movements and identifying periods of heightened market activity.",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9994,
+      "valueScore": 3.0,
+      "userCount": 69,
+      "alphaCount": 115,
+      "fieldCount": 11,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2025-11-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "pv173",
+      "name": "Corporate Bond Pricing Data",
+      "description": "This dataset provides a comprehensive suite of equity signals derived from corporate bond pricing data, including z-spread curves, term spreads, and principal component analysis factors such as shift, tilt, and twist. By linking bond market indicators—such as credit risk, yield curve dynamics, and bond-equity return divergences—to related equities, the dataset offers 19 base factors and several variants to predict future stock returns. These factors capture changes in credit conditions, market sentiment, and cross-asset relationships, making the dataset valuable for quantitative models, risk assessment, and alpha generation. Investors and analysts can use these signals to enhance equity selection, construct long-short strategies, and anticipate price movements based on underlying credit market trends.",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "valueScore": 5.0,
+      "userCount": 9,
+      "alphaCount": 19,
+      "fieldCount": 3,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2025-06-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "pv25",
+      "name": "A-shares Index Data",
+      "description": "This dataset provides comprehensive fundamental and market data for China A-shares indices, including basic index descriptions, end-of-day prices, industry classifications, index constituents, ETF creation and redemption details, and member weights for exchange indices. It covers a wide range of financial metrics such as market capitalization, valuation ratios (PE, PB, PS), trading volumes, turnover rates, and corporate actions. The dataset also includes information on index rebalancing, constituent changes, and sector mappings, making it a valuable resource for analyzing market structure, sector rotation, and price drivers. By integrating index-level fundamentals with constituent and industry data, this dataset enables robust factor modeling, backtesting, and prediction of price movements in the Chinese equity market.",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7072,
+      "valueScore": 4.0,
+      "userCount": 23,
+      "alphaCount": 38,
+      "fieldCount": 284,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "pv27",
+      "name": "A-shares Trade Data",
+      "description": "This dataset provides comprehensive daily trading data for China A-shares, including price, volume, turnover, money flow, margin trading, block trades, insider trades, shareholder changes, and technical indicators. It covers end-of-day prices, abnormal trades, order book statistics, and detailed breakdowns by trader type and transaction size. The data enables analysis of liquidity, market impact, order flow, and trading patterns, supporting quantitative models for price prediction, momentum, mean reversion, and risk management. By capturing both standard and unusual trading activity, the dataset is valuable for forecasting price movements, identifying volume-driven return premiums, and understanding market microstructure effects in the Chinese equity market.",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 0.8725,
+      "valueScore": 2.0,
+      "userCount": 351,
+      "alphaCount": 1006,
+      "fieldCount": 458,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Research Paper 69: Call auction, continuous trading and closing price formation",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611203492119-Research-Paper-69-Call-auction-continuous-trading-and-closing-price-formation"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 70: Day trading and illiquidity premia: Evidence from China",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611199057943-Research-Paper-70-Day-trading-and-illiquidity-premia-Evidence-from-China"
+        }
+      ]
+    },
+    {
+      "id": "pv29",
+      "name": "Derived Industry Classification",
+      "description": "This dataset provides a comprehensive mapping between Reuters Instrument Codes (RIC) and Bloomberg IDs, two of the most widely used security identifiers in the financial industry. By linking these identifiers, the dataset enables seamless integration and cross-referencing of data from different sources, facilitating more accurate and efficient data analysis. This mapping is particularly useful for analysts and portfolio managers who work with multi-vendor data feeds, as it ensures consistency in security identification across platforms. While not directly predictive of price movements, the dataset is essential for data normalization, aggregation, and the construction of robust multi-source trading and risk models.",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7643,
+      "valueScore": 1.0,
+      "userCount": 285,
+      "alphaCount": 1341,
+      "fieldCount": 25,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2025-10-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "pv30",
+      "name": "Alternate Industry Classification",
+      "description": "This dataset provides an alternative industry classification for global equities, derived from historical stock returns using principal component analysis (PCA) and robust resampling methods. By extracting significant risk factors and grouping securities into clusters of varying sizes, it offers a data-driven approach to industry segmentation across multiple regions and sectors. The dataset includes detailed mappings for top securities and supports flexible cluster sizes, enabling users to analyze market structure, sector rotation, and cross-sectional risk. This classification can enhance factor modeling, portfolio construction, and alpha generation by capturing dynamic relationships between stocks, potentially improving predictions of price movements and risk exposures.",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 0.8987,
+      "valueScore": 3.0,
+      "userCount": 275,
+      "alphaCount": 679,
+      "fieldCount": 250,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2025-11-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "risk72",
+      "name": "Specific return of extended factors",
+      "description": "This dataset provides comprehensive global coverage of analyst earnings estimates, company-issued guidance, and actual reported financials for over 60,000 companies. It includes both detailed and consensus forecasts for key financial metrics such as EPS, revenue, cash flow, and dividends, as well as analyst recommendations and price targets. The data is updated daily and includes historical records, point-in-time snapshots, and restated values to avoid look-ahead and survivorship bias. Industry classification is available via TRBC, and the dataset supports granular analysis by region, sector, and fiscal period. By tracking estimate revisions, consensus trends, and the relationship between guidance and market expectations, this dataset is highly valuable for predicting price movements around earnings announcements, identifying sentiment shifts, and constructing alpha models based on analyst behavior and forecast dispersion.",
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-factors",
+        "name": "Risk Factors"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9657,
+      "valueScore": 2.0,
+      "userCount": 438,
+      "alphaCount": 1081,
+      "fieldCount": 45,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Risk Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27157459347991-Getting-started-with-Risk-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "search_sentiment_cn",
+      "name": "China Stock Search Sentiment Index",
+      "description": "This dataset provides daily search volume analytics for CSI500 and CSI300 stocks, using search engine data as a proxy for investor interest in the Chinese equity market. By tracking the frequency and intensity of stock-related keyword searches, the dataset captures shifts in public attention and sentiment toward individual companies and sectors. Such search-based sentiment indicators can serve as leading signals for price movements, as spikes in search activity often precede changes in trading volume, volatility, and market direction. The dataset is particularly valuable for short-term forecasting, event-driven strategies, and understanding behavioral trends among retail and institutional investors in China.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.8278,
+      "coverage": 0.9994,
+      "valueScore": 4.0,
+      "userCount": 67,
+      "alphaCount": 122,
+      "fieldCount": 3,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "sentiment27",
+      "name": "Website Popularity Rankings",
+      "description": "This dataset provides a robust, research-oriented ranking of the most popular websites worldwide, designed to be resistant to manipulation and volatility. It aggregates and harmonizes data from multiple sources, including DNS traffic, browser extensions, and web crawls, to produce a stable and reproducible list of top domains. The dataset includes detailed metrics such as relative popularity, ranking intervals, domain counts, and statistical measures like skewness and kurtosis. By mapping domains to standardized identifiers, it enables aggregation and analysis at various levels. This dataset is valuable for predicting price movements by identifying trends in web traffic, shifts in user behavior, and the emergence of influential domains, which can signal changes in market sentiment, consumer interest, or sector performance.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 0.3077,
+      "valueScore": 3.0,
+      "userCount": 130,
+      "alphaCount": 388,
+      "fieldCount": 15,
+      "pyramidMultiplier": 1.7,
+      "themes": [],
+      "dateUpdated": "2024-07-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "shortinterest5",
+      "name": "Daily Price Limit Data",
+      "description": "This dataset provides daily information on stock trading halts and price limits for equities listed on the Shanghai, Shenzhen, and Hong Kong exchanges, including constituents of the CSI 300 index. It contains fields such as security identifiers, exchange codes, trade dates, and the maximum and minimum allowable prices for each stock on a given day. By tracking when stocks hit their limit up or limit down prices, as well as when trading is halted, the dataset helps identify periods of abnormal market activity, liquidity constraints, and potential price reversals. Such insights are valuable for predicting short-term price movements, managing trading risk, and developing quantitative strategies sensitive to market imbalances.",
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9997,
+      "valueScore": 4.0,
+      "userCount": 84,
+      "alphaCount": 173,
+      "fieldCount": 3,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Short Interest Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25195878621975-Getting-started-with-Short-Interest-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "socialmedia12",
+      "name": "Sentiment Data for Equity",
+      "description": "This dataset aggregates and analyzes social media posts and news articles related to financial markets, covering thousands of sources and several years of historical data. It quantifies market sentiment and buzz for individual assets, sectors, and indices using advanced natural language processing and machine learning techniques. The data includes sentiment scores, buzz indicators, and trading signals, which are statistically validated and can be used to identify shifts in market mood, anticipate volatility, and generate actionable buy/sell signals. By monitoring real-time and historical sentiment, traders and analysts can enhance their price movement predictions and improve portfolio performance through timely, data-driven decisions.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6851,
+      "valueScore": 2.0,
+      "userCount": 84,
+      "alphaCount": 296,
+      "fieldCount": 2,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2021-12-01",
+      "underutilized": false,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Creating D0 Alphas with Social Media Data",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/18426096096407-Creating-D0-Alphas-with-Social-Media-Data"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 65: News Diffusion in Social Networks and Stock Market Reactions",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611170320791-Research-Paper-65-News-Diffusion-in-Social-Networks-and-Stock-Market-Reactions"
+        },
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 01: The Momentum of News",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/13954113156503-Research-Paper-01-The-Momentum-of-News"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 02: Tomorrow's Fish and Chip Paper? Slowly incorporated News and the Cross-section of Stock Returns",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/14302034193687-Research-Paper-02-Tomorrow-s-Fish-and-Chip-Paper-Slowly-incorporated-News-and-the-Cross-section-of-Stock-Returns"
+        }
+      ]
+    },
+    {
+      "id": "univ1",
+      "name": "Universe Dataset",
+      "description": "No dataset description",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "dateCoverage": 1.0,
+      "coverage": 0.89,
+      "valueScore": 5.0,
+      "userCount": 3,
+      "alphaCount": 4,
+      "fieldCount": 3,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2024-07-01",
+      "underutilized": true,
+      "researchPapers": []
+    }
+  ]
+}

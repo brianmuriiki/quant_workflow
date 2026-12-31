@@ -1,0 +1,705 @@
+{
+  "count": 1052,
+  "results": [
+    {
+      "id": "anl10_analyst_innovation_sal_innovation_score_fy1",
+      "description": "Innovation score for fiscal year 1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.556,
+      "userCount": 3,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_innovation_score_fy2",
+      "description": "Innovation score for fiscal year 2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5507,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_normal_decrease_fy1",
+      "description": "Normal decrease in data for fiscal year 1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.556,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_normal_decrease_fy2",
+      "description": "Normal decrease in sales estimates for FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5507,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_normal_increase_fy1",
+      "description": "Normal increase in sales estimates for FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.556,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_normal_increase_fy2",
+      "description": "Normal increase forecast for fiscal year 2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5507,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_revise_ratio_to_close_fy1",
+      "description": "Revised ratio to close in fiscal year 1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5559,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_revise_ratio_to_close_fy2",
+      "description": "Revised ratio to close in fiscal year 2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5507,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_revise_ratio_to_consensus_fy1",
+      "description": "Revision ratio to consensus forecast for the first fiscal year",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5559,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_revise_ratio_to_consensus_fy2",
+      "description": "Revision ratio to consensus forecast for the second fiscal year",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5507,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_revise_value_fy1",
+      "description": "Revised value in fiscal year 1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5559,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_analyst_innovation_sal_revise_value_fy2",
+      "description": "Revised value in fiscal year 2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5507,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsff_4316",
+      "description": "Ff 4316 for book value per share",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 6,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy1_consensus_4306",
+      "description": "Consensus estimate value for book value per share FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.951,
+      "userCount": 7,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy1_pred_surps_v0_4328",
+      "description": "Predicted surprise version 0 for book value per share for FY1 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.951,
+      "userCount": 9,
+      "alphaCount": 25,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy1_pred_surps_v1_4334",
+      "description": "Predicted surprise version 1 for book value per share for FY1 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.951,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy1_pred_surps_v2_4304",
+      "description": "Predicted surprise version 2 for book value per share for FY1 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.951,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy1_smart_ests_v0_4327",
+      "description": "Smart estimates version 0 value for book value per share for FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.951,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy1_smart_ests_v1_4330",
+      "description": "Smart estimates version 1 value for book value per share for FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.951,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy1_smart_ests_v2_4319",
+      "description": "Smart estimates version 2 value for book value per share for FY1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.951,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy2_consensus_4336",
+      "description": "Consensus estimate value for book value per share FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8637,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy2_pred_surps_v0_4329",
+      "description": "Predicted surprise version 0 for book value per share for FY2 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8637,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy2_pred_surps_v1_4317",
+      "description": "Predicted surprise version 1 for book value per share for FY2 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8637,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy2_pred_surps_v2_4331",
+      "description": "Predicted surprise version 2 for book value per share for FY2 (calculated as (smart_ests - consensus)/consensus)",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8637,
+      "userCount": 3,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_bpsfy2_smart_ests_v0_4315",
+      "description": "Smart estimates version 0 value for book value per share for FY2",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8637,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    }
+  ]
+}

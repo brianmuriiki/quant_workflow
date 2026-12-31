@@ -1,0 +1,705 @@
+{
+  "count": 1052,
+  "results": [
+    {
+      "id": "anl10_smartest_grm_fy1_pred_surps_v0",
+      "description": "Raw predicted surprise for Fiscal Year 1 normalized to the D1 consensus version v0",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.813,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy1_pred_surps_v1",
+      "description": "Core-stage predicted surprise for Fiscal Year 1 normalized to the D1 consensus version v1",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.813,
+      "userCount": 6,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy1_pred_surps_v2",
+      "description": "Predicted surprise for Fiscal Year 1 (version 2), aligned to the D1 regime within SmartEstimates",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.813,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy1_smart_ests_v0",
+      "description": "Proprietary SmartEstimate forecast for Fiscal Year 1 (version 0, raw), D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.813,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy1_smart_ests_v1",
+      "description": "Proprietary SmartEstimate for next fiscal year (FY1), stabilized version v1, aligned to the D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.813,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy1_smart_ests_v2",
+      "description": "Proprietary SmartEstimate for next fiscal year (FY1), version 2 refined, aligned to the D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.813,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy2_consensus",
+      "description": "IBES consensus estimate for fiscal year 2 at the as-of-date under the D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7581,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy2_nums",
+      "description": "Analyst coverage count for Fiscal Year 2 at the as-of-date",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8246,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy2_pred_surps_v0",
+      "description": "Predicted surprise for Fiscal Year 2 (version 0, raw), aligned to the D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7581,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy2_pred_surps_v1",
+      "description": "Predicted surprise for Fiscal Year 2, version v1 (stabilized), aligned to the D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7581,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy2_pred_surps_v2",
+      "description": "Predicted surprise for Fiscal Year 2 (version 2), aligned to the D1 regime within SmartEstimates",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7581,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy2_smart_ests_v0",
+      "description": "Proprietary SmartEstimate forecast for Fiscal Year 2 (version 0, raw), D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7581,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy2_smart_ests_v1",
+      "description": "Proprietary SmartEstimate forecast for Fiscal Year 2 (version 1, stabilized), D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7581,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_grm_fy2_smart_ests_v2",
+      "description": "Proprietary SmartEstimate forecast (version v2 refined) for fiscal year 2 as-of-date under the D1 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7581,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_ff",
+      "description": "First-flash snapshot of estimates at regime start (D0) for the covered period",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 1.0,
+      "userCount": 15,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fq1_nums",
+      "description": "Number of analysts covering fiscal quarter 1 as of the D0 regime snapshot",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6715,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fq2_nums",
+      "description": "Number of analysts covering fiscal quarter 2 as of the D0 regime snapshot",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6715,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fy1_consensus",
+      "description": "IBES consensus estimate for the first forward fiscal year (FY1) as of D0",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6611,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fy1_nums",
+      "description": "Number of analysts covering fiscal year 1 (coverage count), aligned to the D0 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6715,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fy1_pred_surps_v0",
+      "description": "Predicted surprise for fiscal year 1 (version v0, initial) as of the D0 regime snapshot",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6611,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fy1_pred_surps_v1",
+      "description": "Stabilized-stage predicted surprise for fiscal year 1, aligned to the D0 regime",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6611,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fy1_pred_surps_v2",
+      "description": "Predicted surprise for fiscal year 1 (version v2, refined) as of the D0 regime snapshot",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6611,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fy1_smart_ests_v0",
+      "description": "Proprietary SmartEstimate for fiscal year 1 (version v0, raw) as of the D0 regime snapshot",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6611,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fy1_smart_ests_v1",
+      "description": "Proprietary SmartEstimate for fiscal year 1 (version v1, stabilized) as of the D0 regime snapshot",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6611,
+      "userCount": 3,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl10_smartest_nav_fy1_smart_ests_v2",
+      "description": "Proprietary SmartEstimate for fiscal year 1 (version v2, refined) as of the D0 regime snapshot",
+      "dataset": {
+        "id": "analyst10",
+        "name": "Performance-Weighted Analyst Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "CHN",
+      "delay": 1,
+      "universe": "TOP2000U",
+      "type": "MATRIX",
+      "dateCoverage": 0.6777,
+      "coverage": 0.6611,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.8,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    }
+  ]
+}

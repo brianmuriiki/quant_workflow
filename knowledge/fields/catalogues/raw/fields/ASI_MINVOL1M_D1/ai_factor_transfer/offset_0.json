@@ -1,0 +1,565 @@
+{
+  "count": 20,
+  "results": [
+    {
+      "id": "balanced_price_oscillator",
+      "description": "Price-Volume Ratio",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 91,
+      "alphaCount": 129,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "balanced_price_oscillator_2",
+      "description": "Compares short-term and long-term price trends to measure their balance.",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 48,
+      "alphaCount": 64,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "cumulative_money_flow_volume_adjusted",
+      "description": "Relative Strength (RSI)",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 72,
+      "alphaCount": 89,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "cumulative_money_flow_volume_adjusted_2",
+      "description": "Logarithmic Price Transform",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 67,
+      "alphaCount": 89,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "liquidity_money_flow_alignment",
+      "description": "Relative Turnover (RTN63D)",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 49,
+      "alphaCount": 56,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "liquidity_money_flow_alignment_2",
+      "description": "Indicates whether liquidity and money flow are moving together.",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 67,
+      "alphaCount": 91,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "liquidity_weighted_returns_ma",
+      "description": "13-week price change",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 47,
+      "alphaCount": 63,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "liquidity_weighted_returns_ma_2",
+      "description": "Commodity Channel Index (CCI)",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 37,
+      "alphaCount": 45,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "momentum_williams_r_adjusted",
+      "description": "Return momentum",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 48,
+      "alphaCount": 63,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "momentum_williams_r_adjusted_2",
+      "description": "Price momentum (from ABN_VOLM)",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 27,
+      "alphaCount": 35,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "money_flow_strength_typical_price",
+      "description": "Assesses the relative strength of money flow adjusted for typical price levels.",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 56,
+      "alphaCount": 75,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "money_flow_strength_typical_price_2",
+      "description": "ADL trend component",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 45,
+      "alphaCount": 60,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "short_term_price_change",
+      "description": "Williams %R",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 41,
+      "alphaCount": 53,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "short_term_price_change_2",
+      "description": "Chaikin Money Flow (CMF)",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 57,
+      "alphaCount": 89,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "typical_price_bollinger_band_position",
+      "description": "Shows the position of the typical price within Bollinger Bands.",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 34,
+      "alphaCount": 40,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "typical_price_bollinger_band_position_2",
+      "description": "Price Volume Oscillator (PVO)",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 46,
+      "alphaCount": 58,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "volume_anomaly_price_positioning",
+      "description": "Examines the relationship between unusual trading volume events and the current price level.",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 42,
+      "alphaCount": 46,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "volume_anomaly_price_positioning_2",
+      "description": "Detrended Price Oscillator (DPO)",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 29,
+      "alphaCount": 39,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "volume_trend_money_flow_interaction",
+      "description": "Analyzes how volume trends interact with money flow dynamics.",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 40,
+      "alphaCount": 47,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "volume_trend_money_flow_interaction_2",
+      "description": "Bollinger Band (BB) indicator",
+      "dataset": {
+        "id": "ai_factor_transfer",
+        "name": "AI Enhanced Equity Factor Transfer"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 70,
+      "alphaCount": 95,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

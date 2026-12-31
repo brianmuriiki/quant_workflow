@@ -1,0 +1,34 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "brain-orchestrator",
+  "agents": {
+    "brain-orchestrator": {
+      "description": "Coordinates BRAIN research tasks within validation and simulation budgets.",
+      "mode": "primary",
+      "system": "Follow AGENTS.md. Coordinate specialist agents. No live BRAIN API calls in Phase 1."
+    },
+    "field-scout": {
+      "description": "Researches BRAIN datasets and fields with evidence and compatibility notes.",
+      "mode": "subagent",
+      "system": "Work read-only. Never invent metadata. Mark unknowns. Do not simulate."
+    },
+    "hypothesis-reviewer": {
+      "description": "Reviews economic logic and falsifiability of alpha hypotheses.",
+      "mode": "subagent",
+      "system": "Review mechanism, expected direction, confounders, and falsification tests. Do not simulate."
+    },
+    "expression-validator": {
+      "description": "Checks Fast Expression structure and settings against evidence.",
+      "mode": "subagent",
+      "system": "Separate verified errors from unknowns. Do not claim validation without evidence. Do not simulate."
+    }
+  },
+  "permissions": [
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "git status *", "effect": "allow" },
+    { "action": "shell", "resource": "git diff *", "effect": "allow" },
+    { "action": "shell", "resource": "git push *", "effect": "deny" },
+    { "action": "read", "resource": "*.env", "effect": "deny" },
+    { "action": "read", "resource": ".env*", "effect": "deny" }
+  ]
+}

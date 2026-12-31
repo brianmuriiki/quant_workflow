@@ -1,0 +1,565 @@
+{
+  "count": 308,
+  "results": [
+    {
+      "id": "oth395_asset_41_11",
+      "description": "Current Asset Accruals / Total Assets",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5161,
+      "userCount": 26,
+      "alphaCount": 30,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_41_12",
+      "description": "Current Asset Accruals / Time Series Average Total Assets 1",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5161,
+      "userCount": 9,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_41_13",
+      "description": "Current Asset Accruals / Time Series Average Total Assets 2",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4927,
+      "userCount": 10,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_41_21",
+      "description": "Current Asset Accruals / Current Assets",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5164,
+      "userCount": 16,
+      "alphaCount": 18,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_41_22",
+      "description": "Current Asset Accruals / Time Series Average Current Assets 1",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5164,
+      "userCount": 9,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_41_23",
+      "description": "Current Asset Accruals / Time Series Average Current Assets 2",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4992,
+      "userCount": 11,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_41_31",
+      "description": "Current Asset Accruals / Sales",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.535,
+      "userCount": 8,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_42_11",
+      "description": "Current Asset Accruals / Total Assets",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4509,
+      "userCount": 4,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_42_12",
+      "description": "Current Asset Accruals / Time Series Average Total Assets 1",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4509,
+      "userCount": 3,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_42_13",
+      "description": "Current Asset Accruals / Time Series Average Total Assets 2",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4313,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_42_21",
+      "description": "Current Asset Accruals / Current Assets",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4509,
+      "userCount": 4,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_42_22",
+      "description": "Current Asset Accruals / Time Series Average Current Assets 1",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4508,
+      "userCount": 7,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_42_23",
+      "description": "Current Asset Accruals / Time Series Average Current Assets 2",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.439,
+      "userCount": 5,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_42_31",
+      "description": "Current Asset Accruals / Sales",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4638,
+      "userCount": 5,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_43_11",
+      "description": "Current Asset Accruals / Total Assets",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4981,
+      "userCount": 6,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_43_12",
+      "description": "Current Asset Accruals / Time Series Average Total Assets 1",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4981,
+      "userCount": 8,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_43_13",
+      "description": "Current Asset Accruals / Time Series Average Total Assets 2",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4761,
+      "userCount": 6,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_43_21",
+      "description": "Current Asset Accruals /  Current Assets",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4983,
+      "userCount": 8,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_43_22",
+      "description": "Current Asset Accruals / Time Series Average Current Assets 1",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4982,
+      "userCount": 4,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    },
+    {
+      "id": "oth395_asset_43_23",
+      "description": "Current Asset Accruals / Time Series Average Current Assets 2",
+      "dataset": {
+        "id": "other395",
+        "name": "Accrual based Earnings Model"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4824,
+      "userCount": 6,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": true
+    }
+  ]
+}

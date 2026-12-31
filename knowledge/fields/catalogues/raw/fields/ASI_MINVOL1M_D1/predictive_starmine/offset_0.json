@@ -1,0 +1,565 @@
+{
+  "count": 645,
+  "results": [
+    {
+      "id": "actual_last_year_earnings_2",
+      "description": "Actual earnings reported for the last fiscal year",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7873,
+      "userCount": 13,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_last_year_earnings_3",
+      "description": "Actual earnings reported for the last fiscal year",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9339,
+      "userCount": 11,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_last_year_earnings_6",
+      "description": "Actual earnings reported for the last fiscal year",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9339,
+      "userCount": 30,
+      "alphaCount": 32,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_last_year_ebitda_2",
+      "description": "Actual EBITDA reported for the last fiscal year",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8862,
+      "userCount": 14,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_last_year_ebitda_7",
+      "description": "Actual EBITDA reported for the last fiscal year",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8862,
+      "userCount": 8,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_last_year_revenue_2",
+      "description": "Actual revenue reported for the most recently completed fiscal year",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9351,
+      "userCount": 17,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_last_year_revenue_3",
+      "description": "Actual revenue reported in the last fiscal year",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7887,
+      "userCount": 8,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_last_year_revenue_4",
+      "description": "Actual revenue reported for the last fiscal year",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9351,
+      "userCount": 13,
+      "alphaCount": 13,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_14d_2",
+      "description": "Number of analyst rating downgrades aggregated over the last 14 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9555,
+      "userCount": 10,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_14d_21",
+      "description": "Number of analyst downgrades in the past 14 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8111,
+      "userCount": 4,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_14d_5",
+      "description": "Number of analyst downgrades over the last 14 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9555,
+      "userCount": 8,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_30d_3",
+      "description": "Number of analyst downgrades in the past 30 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8111,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_30d_4",
+      "description": "Number of analyst downgrades over the last 30 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9555,
+      "userCount": 3,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_30d_5",
+      "description": "Number of analyst recommendation downgrades over the last 30 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9555,
+      "userCount": 11,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_60d_2",
+      "description": "Number of analyst downgrades over the last 60 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8111,
+      "userCount": 4,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_60d_3",
+      "description": "Number of analyst recommendation downgrades over the last 60 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9555,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_60d_4",
+      "description": "Number of analyst recommendation downgrades over the last 60 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9555,
+      "userCount": 8,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_7d_3",
+      "description": "Number of analyst recommendation downgrades over the last 7 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8111,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_7d_4",
+      "description": "Number of analyst recommendation downgrades over the last 7 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9559,
+      "userCount": 2,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_downgrade_count_7d_7",
+      "description": "Number of analyst recommendation downgrades over the last 7 days",
+      "dataset": {
+        "id": "predictive_starmine",
+        "name": "Predictive Analyst-Company Signal Set"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9555,
+      "userCount": 15,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

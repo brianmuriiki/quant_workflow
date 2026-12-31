@@ -1,0 +1,565 @@
+{
+  "count": 1026,
+  "results": [
+    {
+      "id": "actual_earnings_last_quarter_long_3",
+      "description": "Actual earnings for the last reported quarter, on the long horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5196,
+      "userCount": 21,
+      "alphaCount": 25,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_quarter_long_term",
+      "description": "Actual earnings for the most recent quarter, long-horizon version",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.532,
+      "userCount": 23,
+      "alphaCount": 28,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_quarter_medium_3",
+      "description": "Actual reported earnings for the most recently reported quarter, medium-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5196,
+      "userCount": 5,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_quarter_medium_term",
+      "description": "Actual reported earnings for the last fiscal quarter, on the medium horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.532,
+      "userCount": 10,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_quarter_short_3",
+      "description": "Actual reported earnings for the most recently reported quarter, short-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5196,
+      "userCount": 11,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_quarter_short_term",
+      "description": "Actual earnings for the most recent quarter, short-horizon version",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.532,
+      "userCount": 14,
+      "alphaCount": 17,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_year_long_3",
+      "description": "Actual reported earnings for the most recent fiscal year, long horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7493,
+      "userCount": 10,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_year_long_term",
+      "description": "Actual reported earnings for the most recent fiscal year, over a long horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7704,
+      "userCount": 23,
+      "alphaCount": 27,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_year_medium_3",
+      "description": "Actual earnings for the last fiscal year, on the medium horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7493,
+      "userCount": 6,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_year_medium_term",
+      "description": "Reported earnings for the most recent fiscal year, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7704,
+      "userCount": 8,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_year_short_3",
+      "description": "Actual reported earnings for the most recent fiscal year, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7493,
+      "userCount": 12,
+      "alphaCount": 13,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_last_year_short_term",
+      "description": "Actual reported earnings for the most recent fiscal year, over a short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7704,
+      "userCount": 18,
+      "alphaCount": 20,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_surprise_pct_lastq_medium",
+      "description": "Actual percentage difference between reported and expected earnings for last quarter, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4379,
+      "userCount": 12,
+      "alphaCount": 13,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_surprise_pct_lastq_short",
+      "description": "Actual percentage difference between reported and expected earnings for last quarter, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4379,
+      "userCount": 5,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_surprise_pct_lasty_medium",
+      "description": "Actual percentage difference between reported and expected earnings for last year, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.728,
+      "userCount": 26,
+      "alphaCount": 36,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_surprise_pct_lasty_short",
+      "description": "Actual percentage difference between reported and expected earnings for last year, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.728,
+      "userCount": 9,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_surprise_year_long",
+      "description": "Actual percentage difference between reported and expected earnings for the last fiscal year (long horizon).",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.728,
+      "userCount": 19,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_ebitda_last_year_long_3",
+      "description": "Actual EBITDA for the last fiscal year, on the long horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6326,
+      "userCount": 11,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_ebitda_last_year_medium_3",
+      "description": "Actual EBITDA reported for the last fiscal year, medium-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6326,
+      "userCount": 6,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_ebitda_last_year_short_3",
+      "description": "Actual EBITDA for the most recently completed fiscal year, short-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6326,
+      "userCount": 16,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

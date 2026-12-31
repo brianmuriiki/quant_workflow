@@ -1,0 +1,341 @@
+{
+  "count": 12,
+  "results": [
+    {
+      "id": "fnd44_cashflow_accruals",
+      "description": "Accruals computed based on the difference between accounting earnings and cash flow from operations, scaled by total assets, to reflect non-cash adjustments to earnings",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 69,
+      "alphaCount": 131,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd44_factor_benford",
+      "description": "Benford forensic score measuring deviations from expected digit frequency distributions (per Benford’s Law) in financial statement data, indicating possible data manipulation if the deviation is high",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 79,
+      "alphaCount": 239,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd44_fscore",
+      "description": "A composite model-derived score predicting the likelihood of accounting misstatements by aggregating signals from accruals, performance, and other metrics, tailored to detect probable misconduct",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 69,
+      "alphaCount": 126,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "fnd44_jones_cf_accruals",
+      "description": "Accruals calculated using the (original) Jones Model, a standard approach to estimate discretionary and non-discretionary accruals, helping flag earnings management risk",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 37,
+      "alphaCount": 73,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "fnd44_modified_jones_cf_accruals",
+      "description": "Accruals calculated using the Modified Jones Model, which isolates discretionary accruals by assuming only credit sales are discretionary, refining the measurement compared to the standard Jones Model",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 33,
+      "alphaCount": 77,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "fnd44_mscore",
+      "description": "Beneish M-Score: a statistical score derived to assess the likelihood of earnings manipulation by analyzing key financial ratios and accounting indices",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 66,
+      "alphaCount": 169,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd44_perc_accruals",
+      "description": "Net Accruals / Percentage Accruals",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 51,
+      "alphaCount": 131,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd44_probability_restatement",
+      "description": "A machine learning-based metric indicating the probability that a company will issue a financial statement restatement, trained mainly on U.S. data to detect restatement risk, which is often associated with subsequent negative stock performance",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 40,
+      "alphaCount": 112,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd44_probability_restatement_global",
+      "description": "Proprietary model-based probability, region-adjusted, estimating the likelihood that the company will restate its financials due to accounting quality issues",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 48,
+      "alphaCount": 173,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd44_score",
+      "description": "An overall, equally weighted composite score assessing a company's accounting quality, aggregating metrics from various accounting models in the wolfe_csi framework",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 44,
+      "alphaCount": 124,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd44_working_capital_accruals",
+      "description": "Working capital accruals, typically calculated as the accrual component of working capital, scaled by total assets as an indicator of potential earnings manipulation",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 53,
+      "alphaCount": 270,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd44_yoon_wc_accruals",
+      "description": "Working capital accruals estimated via the Yoon model, which incorporates more comprehensive factors (e.g., cash sales, cash/noncash expenses) for improved detection of discretionary accruals",
+      "dataset": {
+        "id": "fundamental44",
+        "name": "Accounting Quality Models"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.875,
+      "userCount": 41,
+      "alphaCount": 155,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    }
+  ]
+}

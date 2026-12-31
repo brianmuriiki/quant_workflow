@@ -1,0 +1,1405 @@
+{
+  "count": 1026,
+  "results": [
+    {
+      "id": "anticipated_revenue_surprise_pct_q1_short",
+      "description": "Predicted percentage difference between forecasted and consensus revenue for current fiscal quarter, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4697,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "anticipated_revenue_surprise_q1_long",
+      "description": "Predicted difference between forecasted and consensus revenue for current fiscal quarter, long horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4697,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "anticipated_revenue_surprise_q1_medium",
+      "description": "Predicted difference between forecasted and consensus revenue for current fiscal quarter, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4697,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "anticipated_revenue_surprise_q1_short",
+      "description": "Predicted difference between forecasted and consensus revenue for current fiscal quarter, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4697,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_estimate_change_pct_f12m_ebitda_7d_long_term",
+      "description": "Average percentage change in analyst EBITDA estimates for the forward 12 months over the past 7 days, using a long-term horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6701,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_analyst_recommendation_change_14d_short",
+      "description": "Average change in analyst recommendations over the past 14 days, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7594,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_analyst_recommendation_change_30d_medium",
+      "description": "Average change in analyst recommendations over the past 30 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7571,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_analyst_recommendation_change_90d_medium",
+      "description": "Average change in analyst recommendations over the past 90 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7475,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_analyst_recommendation_change_90d_short",
+      "description": "Average change in analyst recommendations over the past 90 days, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7475,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_quarter_profit_14d_short",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal quarter over 14 days, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.444,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_quarter_profit_30d_long",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal quarter over 30 days, long horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.439,
+      "userCount": 3,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_quarter_profit_30d_medium",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal quarter over 30 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.439,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_quarter_profit_7d_long",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal quarter over 7 days, long horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4458,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_quarter_profit_90d_medium",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal quarter over 90 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4168,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_quarter_sales_30d_medium",
+      "description": "Average percent change in analyst revenue estimates for the current fiscal quarter over 30 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4708,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_quarter_sales_30d_short",
+      "description": "Average percent change in analyst revenue estimates for the current fiscal quarter over 30 days, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4708,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_quarter_sales_7d_long",
+      "description": "Average percent change in analyst revenue estimates for the current fiscal quarter over 7 days, long horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4785,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_ebitda_14d_short",
+      "description": "Mean percentage change in the consensus mean FY1 EBITDA estimate over the past 14 days; short-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.676,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_ebitda_60d_long",
+      "description": "Percentage change in the consensus mean estimate for current fiscal year EBITDA over the past 60 days, long-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6669,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_ebitda_60d_short",
+      "description": "Percentage change in the consensus mean estimate for current fiscal year (FY1) EBITDA over the past 60 days, short-term horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6669,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_ebitda_7d_short",
+      "description": "Mean percentage change in analysts’ consensus current fiscal year EBITDA estimates over the past 7 days, short‑horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6771,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_ebitda_90d_short",
+      "description": "Percentage change in the consensus mean estimate for current fiscal year (FY1) EBITDA over the past 90 days, short-term horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6609,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_eps_14d_long",
+      "description": "Average percentage change in analyst earnings estimates for the current fiscal year over the past 14 days (long horizon).",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7709,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_eps_14d_short",
+      "description": "Mean percentage change in current fiscal year (FY1) earnings estimates over 14 days, short horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7709,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_eps_60d_long",
+      "description": "Average percentage change in analyst earnings estimates for the current fiscal year over the past 60 days (long horizon).",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7626,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_eps_7d_medium",
+      "description": "Mean percentage change in the consensus mean FY1 earnings estimate over the past 7 days; medium-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7719,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_eps_90d_long",
+      "description": "Mean percentage change in analysts' current fiscal year (FY1) earnings estimates over the past 90 days (long-term horizon)",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7571,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_operating_14d_medium",
+      "description": "Average percent change in analyst EBITDA estimates for the current fiscal year over 14 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.676,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_operating_30d_long",
+      "description": "Average percent change in analyst EBITDA estimates for the current fiscal year over 30 days, long horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.673,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_operating_30d_medium",
+      "description": "Average percent change in analyst EBITDA estimates for the current fiscal year over 30 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.673,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_operating_60d_medium",
+      "description": "Average percent change in analyst EBITDA estimates for the current fiscal year over 60 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.6669,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_profit_60d_medium",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal year over 60 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7626,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_profit_60d_short",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal year over 60 days, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7626,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_profit_90d_medium",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal year over 90 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7571,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_profit_90d_short",
+      "description": "Average percent change in analyst earnings estimates for the current fiscal year over 90 days, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7571,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_14d_short",
+      "description": "Mean percentage change in analysts’ revenue estimates for the current fiscal year (FY1) over the past 14 days, short-term horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7676,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_30d_long",
+      "description": "Percentage change in the consensus mean estimate for current fiscal year (FY1) revenue over the past 30 days, long-term horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7649,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_30d_short",
+      "description": "Mean percentage change in analysts’ revenue estimate for the current fiscal year (FY1) over the past 30 days, short-term horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7649,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_60d_long",
+      "description": "Percentage change in the consensus mean estimate for current fiscal year revenue over the past 60 days, long-horizon signal",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7592,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_60d_short",
+      "description": "Average percentage change in analyst revenue estimates for the current fiscal year over the past 60 days (short horizon).",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7592,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_7d_medium",
+      "description": "Average percentage change in analyst revenue estimates for the current fiscal year over the past 7 days (medium horizon).",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7685,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_90d_long",
+      "description": "Average percentage change in analyst revenue estimates for the current fiscal year over the past 90 days (long horizon).",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7536,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_90d_medium",
+      "description": "Percentage change in the consensus mean estimate for current fiscal year (FY1) revenue over the past 90 days, medium-term horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7536,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_revenue_90d_short",
+      "description": "Mean percentage change in the consensus mean FY1 revenue estimate over the past 90 days; short-horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7536,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_sales_14d_medium",
+      "description": "Average percent change in analyst revenue estimates for the current fiscal year over 14 days, medium horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7676,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_sales_7d_long",
+      "description": "Average percent change in analyst revenue estimates for the current fiscal year over 7 days, long horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7685,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_current_year_sales_7d_short",
+      "description": "Average percent change in analyst revenue estimates for the current fiscal year over 7 days, short horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7685,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_f12m_earnings_14d_medium_4",
+      "description": "Average percentage change in analyst estimates for forward 12-month earnings over the past 14 days, medium-term horizon.",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7562,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_f12m_earnings_14d_short_4",
+      "description": "Mean percentage change in analysts’ consensus forward 12‑month earnings estimates over the past 14 days, short‑horizon component",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7562,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_estimate_change_pct_f12m_earnings_30d_long_4",
+      "description": "Mean percentage change in the consensus forward 12-month earnings estimate (F12M) over the past 30 days, long horizon",
+      "dataset": {
+        "id": "analyst_revision_horizons",
+        "name": "Multi Horizon Analyst Revision Signals"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-reversion-models",
+        "name": "Reversion Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7528,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

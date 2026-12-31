@@ -1,0 +1,565 @@
+{
+  "count": 59,
+  "results": [
+    {
+      "id": "eps_actual_q1_qoq_growth",
+      "description": "Actual reported Q1 EPS growth quarter over quarter",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3385,
+      "userCount": 24,
+      "alphaCount": 25,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_actual_q1_yoy_growth",
+      "description": "Actual EPS growth for fiscal Q1, year-over-year",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.2595,
+      "userCount": 12,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_estimate_trend_slope_1yr",
+      "description": "Slope of the 1-year consensus EPS forecast time series (quarterly)",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3962,
+      "userCount": 18,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_estimate_trend_slope_2yr",
+      "description": "Slope of the combined consensus forecast and actual EPS series (quarterly)",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.2757,
+      "userCount": 6,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_estimate_trend_slope_3yr",
+      "description": "Slope of the current actual EPS series over the past year (quarterly)",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.2756,
+      "userCount": 5,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_q1_estimate_change_1mo",
+      "description": "Change in consensus EPS forecast for fiscal Q1 over the past 1 month",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3883,
+      "userCount": 40,
+      "alphaCount": 71,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_q1_estimate_qoq_growth",
+      "description": "Forecast Q1 EPS growth quarter over quarter",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3683,
+      "userCount": 7,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_q1_estimate_sequential",
+      "description": "Difference between sequentially forecast and actual EPS growth for Q1",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.2592,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_q1_estimate_skewness",
+      "description": "Pearson skewness of the Q1 EPS forecast distribution",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.396,
+      "userCount": 7,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_q1_estimate_yoy_growth",
+      "description": "Forecast Q1 EPS growth year over year",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.2755,
+      "userCount": 10,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_q2_estimate_qoq_growth",
+      "description": "Forecast Q2 EPS growth quarter over quarter",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.396,
+      "userCount": 7,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_q2_estimate_skewness",
+      "description": "Pearson's skewness of the forecast Q2 EPS estimate distribution",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3958,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_revision_magnitude",
+      "description": "Scaled magnitude of revisions to FY1 EPS (Street revision magnitude)",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.81,
+      "userCount": 45,
+      "alphaCount": 56,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_surprise_mean_diff",
+      "description": "Difference in EPS surprise between Q1 and Q2 (Q1 minus Q2)",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3115,
+      "userCount": 10,
+      "alphaCount": 24,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_surprise_stddev",
+      "description": "Standard deviation of EPS surprises",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3211,
+      "userCount": 10,
+      "alphaCount": 17,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_trailing_4q_estimate",
+      "description": "Forecast trailing-twelve-month EPS growth",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3685,
+      "userCount": 4,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_y1_cagr_2yr",
+      "description": "Forecast FY1 EPS growth CAGR over 2 years",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7314,
+      "userCount": 18,
+      "alphaCount": 21,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_y1_cagr_3yr",
+      "description": "Forecast FY1 EPS growth CAGR over 3 years",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6826,
+      "userCount": 7,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_y1_cagr_4yr",
+      "description": "Forecast FY1 EPS growth CAGR over 4 years",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6412,
+      "userCount": 10,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eps_y1_cagr_5yr",
+      "description": "Forecast FY1 EPS growth CAGR over 5 years",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6021,
+      "userCount": 9,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

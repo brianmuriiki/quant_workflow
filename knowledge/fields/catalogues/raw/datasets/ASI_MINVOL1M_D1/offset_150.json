@@ -1,0 +1,276 @@
+{
+  "count": 158,
+  "results": [
+    {
+      "id": "sentiment7",
+      "name": "Webpage Views  Data",
+      "description": "This dataset tracks daily Wikipedia page views for a global universe of companies, including both parent entities and their subsidiaries. By aggregating user interest across multiple languages and linking subsidiary activity to parent companies, it provides a unique measure of public attention and sentiment. Spikes or changes in page views can signal increased market interest, news events, or shifts in company visibility, which may precede trading activity or price movements. The dataset is especially useful for generating alternative sentiment signals and for event-driven trading strategies, as it captures real-time shifts in public focus that are not reflected in traditional financial data.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "dateCoverage": 1.0,
+      "coverage": 0.4154,
+      "valueScore": 3.0,
+      "userCount": 164,
+      "alphaCount": 234,
+      "fieldCount": 4,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Creating D0 Alphas with Social Media Data",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/18426096096407-Creating-D0-Alphas-with-Social-Media-Data"
+        }
+      ]
+    },
+    {
+      "id": "shortinterest5",
+      "name": "Daily Price Limit Data",
+      "description": "This dataset provides daily information on stock trading halts and price limits for equities listed on the Shanghai, Shenzhen, and Hong Kong exchanges, including constituents of the CSI 300 index. It contains fields such as security identifiers, exchange codes, trade dates, and the maximum and minimum allowable prices for each stock on a given day. By tracking when stocks hit their limit up or limit down prices, as well as when trading is halted, the dataset helps identify periods of abnormal market activity, liquidity constraints, and potential price reversals. Such insights are valuable for predicting short-term price movements, managing trading risk, and developing quantitative strategies sensitive to market imbalances.",
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9624,
+      "valueScore": 3.0,
+      "userCount": 167,
+      "alphaCount": 360,
+      "fieldCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateUpdated": "2025-10-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Short Interest Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25195878621975-Getting-started-with-Short-Interest-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "socialmedia12",
+      "name": "Sentiment Data for Equity",
+      "description": "This dataset aggregates and analyzes social media posts and news articles related to financial markets, covering thousands of sources and several years of historical data. It quantifies market sentiment and buzz for individual assets, sectors, and indices using advanced natural language processing and machine learning techniques. The data includes sentiment scores, buzz indicators, and trading signals, which are statistically validated and can be used to identify shifts in market mood, anticipate volatility, and generate actionable buy/sell signals. By monitoring real-time and historical sentiment, traders and analysts can enhance their price movement predictions and improve portfolio performance through timely, data-driven decisions.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "dateCoverage": 0.9507,
+      "coverage": 0.2837,
+      "valueScore": 2.0,
+      "userCount": 212,
+      "alphaCount": 471,
+      "fieldCount": 6,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateUpdated": "2025-11-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Creating D0 Alphas with Social Media Data",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/18426096096407-Creating-D0-Alphas-with-Social-Media-Data"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 65: News Diffusion in Social Networks and Stock Market Reactions",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611170320791-Research-Paper-65-News-Diffusion-in-Social-Networks-and-Stock-Market-Reactions"
+        },
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 01: The Momentum of News",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/13954113156503-Research-Paper-01-The-Momentum-of-News"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 02: Tomorrow's Fish and Chip Paper? Slowly incorporated News and the Cross-section of Stock Returns",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/14302034193687-Research-Paper-02-Tomorrow-s-Fish-and-Chip-Paper-Slowly-incorporated-News-and-the-Cross-section-of-Stock-Returns"
+        }
+      ]
+    },
+    {
+      "id": "socialmedia15",
+      "name": "Sentiment Indicators",
+      "description": "This dataset provides real-time sentiment indicators for a wide range of financial assets, including individual companies, company groups, currencies, commodities, and countries. It leverages advanced natural language processing to analyze news and social media content, generating minutely and daily scores for various behavioral and thematic factors such as sentiment, optimism, fear, trust, volatility, and more. The dataset includes both the volume of media coverage (\"buzz\") and a rich set of sentiment and event-based metrics, enabling users to track shifts in market mood and behavioral signals. These indicators can be used to enhance quantitative models, inform trading strategies, and anticipate price movements by capturing the collective psychology and reactions of market participants in near real-time.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "dateCoverage": 0.9507,
+      "coverage": 0.1891,
+      "valueScore": 1.0,
+      "userCount": 410,
+      "alphaCount": 2149,
+      "fieldCount": 32,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "socialmedia32",
+      "name": "socialmedia discussion",
+      "description": "This dataset compiles user-generated comments, popularity rankings, and stock-specific discussion metrics for publicly traded Japanese securities. By aggregating daily data on likes, dislikes, comment counts, and unique user participation, it provides a comprehensive view of investor sentiment and engagement around individual stocks. The dataset is valuable for identifying shifts in market mood, tracking trending securities, and generating sentiment-based alpha signals. Analysts can leverage this information to anticipate price movements driven by retail investor activity and social sentiment, making it a useful tool for short-term trading strategies and market monitoring.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3284,
+      "valueScore": 2.0,
+      "userCount": 227,
+      "alphaCount": 397,
+      "fieldCount": 12,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateUpdated": "2026-04-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "socialmedia39",
+      "name": "Investor views",
+      "description": "This dataset tracks the co-search behavior of users on a major financial platform, capturing which companies are most frequently searched together by retail investors. By analyzing the top co-searched tickers for each focal stock, the data reveals patterns of investor attention, perceived relationships between companies, and potential information diffusion across stocks. Such insights can be valuable for predicting price movements, as spikes in co-search activity may signal increased investor interest, sector rotation, or anticipation of news events, all of which can lead to short-term price pressure or comovement among related stocks.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "dateCoverage": 0.2656,
+      "coverage": 0.9414,
+      "valueScore": 1.0,
+      "userCount": 237,
+      "alphaCount": 740,
+      "fieldCount": 1,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateUpdated": "2024-12-01",
+      "underutilized": false,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "univ1",
+      "name": "Universe Dataset",
+      "description": "No dataset description",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "valueScore": 4.0,
+      "userCount": 17,
+      "alphaCount": 74,
+      "fieldCount": 3,
+      "pyramidMultiplier": 1.0,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "univ2",
+      "name": "Universe Dataset",
+      "description": "No dataset description",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "coverage": 0.67,
+      "valueScore": 4.0,
+      "userCount": 11,
+      "alphaCount": 12,
+      "fieldCount": 1,
+      "pyramidMultiplier": 1.0,
+      "themes": [],
+      "dateUpdated": "2024-06-01",
+      "underutilized": true,
+      "researchPapers": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "CHN": {
+    "region": "CHN",
+    "observed_delays": [
+      1
+    ],
+    "observed_universes": [
+      "TOP2000U"
+    ]
+  },
+  "ASI": {
+    "region": "ASI",
+    "observed_delays": [
+      1
+    ],
+    "observed_universes": [
+      "TOP500",
+      "MINVOL1M",
+      "MINVOL10M"
+    ]
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "count": 611,
+  "results": [
+    {
+      "id": "analyst_recommendation_score_5",
+      "description": "Score reflecting changes in analyst buy, hold, or sell recommendations.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 21,
+      "alphaCount": 35,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_revision_composite_score",
+      "description": "Composite score summarizing analyst estimate revisions across all components.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 99,
+      "alphaCount": 115,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_revision_model_score",
+      "description": "Overall score from the analyst revision model for a security.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 42,
+      "alphaCount": 60,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_revision_percentile_rank",
+      "description": "Percentile rank of a security based on analyst revision model output.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 19,
+      "alphaCount": 21,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_revisions_preferred_score",
+      "description": "Score reflecting analyst estimate revisions and predicted surprises for preferred earnings measures.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 20,
+      "alphaCount": 43,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_revisions_revenue_score",
+      "description": "Score reflecting analyst estimate revisions and predicted surprises for revenue.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 36,
+      "alphaCount": 43,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "analyst_revisions_secondary_score",
+      "description": "Score reflecting analyst estimate revisions for secondary earnings measures such as EBITDA.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 15,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "buyback_yield_percentile",
+      "description": "Percentile ranking for share buyback yield.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9545,
+      "userCount": 35,
+      "alphaCount": 40,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "buyback_yield_percentile_float",
+      "description": "Percentile ranking for share buyback yield as a float.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9545,
+      "userCount": 20,
+      "alphaCount": 34,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "buyback_yield_relative_score_float_2",
+      "description": "Relative score for share buyback yield as a floating-point value.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9545,
+      "userCount": 23,
+      "alphaCount": 26,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "cagr_base_year_4",
+      "description": "Base year used for calculating compound annual growth rates in projections.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8056,
+      "userCount": 11,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "country_credit_risk_percentile",
+      "description": "Percentile rank of a company's credit risk compared to country peers.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 6,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "credit_risk_default_probability_percent",
+      "description": "Estimated probability of default for a company over the next year, expressed as a percent.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 8,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "discount_rate_valuation_model",
+      "description": "Discount rate used in intrinsic value calculation.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8058,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "discounted_dividends_sum_projection_currency",
+      "description": "Sum of discounted future dividends in the currency used for projections.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8058,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "dividend_yield_relative_score_2",
+      "description": "Relative score for dividend yield compared to global peers.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8158,
+      "userCount": 34,
+      "alphaCount": 43,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "dividend_yield_relative_score_backfill",
+      "description": "Relative score for dividend yield compared to global peers (backfill version).",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8158,
+      "userCount": 49,
+      "alphaCount": 92,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "earnings_quality_score_change_1_day",
+      "description": "Change in the earnings quality region rank over one day.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9857,
+      "userCount": 15,
+      "alphaCount": 18,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "earnings_quality_score_current",
+      "description": "Current region-relative percentile ranking for earnings quality.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9821,
+      "userCount": 16,
+      "alphaCount": 23,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    },
+    {
+      "id": "earnings_quality_score_raw",
+      "description": "Raw region-relative percentile ranking for earnings quality before normalization.",
+      "dataset": {
+        "id": "model25",
+        "name": "Earnings Quality"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-revisions-models",
+        "name": "Revisions Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.977,
+      "userCount": 10,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": true
+    }
+  ]
+}

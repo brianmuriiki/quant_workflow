@@ -1,0 +1,565 @@
+{
+  "count": 64,
+  "results": [
+    {
+      "id": "d1_fq1_period_end_date",
+      "description": "Period end date for first fiscal quarter in d1 module.",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "SYMBOL",
+      "dateCoverage": 1.0,
+      "coverage": 0.7963,
+      "userCount": 8,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "d1_fq2_period_end_date",
+      "description": "Period end date for second fiscal quarter in d1 module.",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "SYMBOL",
+      "dateCoverage": 1.0,
+      "coverage": 0.7961,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "d1_fy1_period_end_date",
+      "description": "Period end date for first fiscal year in d1 module.",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "SYMBOL",
+      "dateCoverage": 1.0,
+      "coverage": 0.8076,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "d1_fy2_period_end_date",
+      "description": "Period end date for second fiscal year in d1 module.",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "SYMBOL",
+      "dateCoverage": 1.0,
+      "coverage": 0.8074,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "is_parent_company_flag",
+      "description": "Indicator whether the entity is a parent company (1 = parent, 0 = otherwise)",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7918,
+      "userCount": 3,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_numnly_fq1_eps",
+      "description": "Number of analysts included in the StarMine SmartEstimate for EPS for Fiscal Quarter 1",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8094,
+      "userCount": 14,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_numnly_fq2_eps",
+      "description": "Number of analysts included in the StarMine SmartEstimate for EPS for Fiscal Quarter 2",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8094,
+      "userCount": 11,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_numnly_fy1_eps",
+      "description": "Number of analysts included in the StarMine SmartEstimate for EPS for Fiscal Year 1",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8094,
+      "userCount": 4,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_numnly_fy2_eps",
+      "description": "Number of analysts included in the StarMine SmartEstimate for EPS for Fiscal Year 2",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8094,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_parent_flag",
+      "description": "Parent Flag",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8781,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-01-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_parent_flag_d1",
+      "description": "Indicator if the entity is a parent company where 1 indicates parent and 0 otherwise",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8175,
+      "userCount": 114,
+      "alphaCount": 443,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl30_psprise_pct_f12m_eps",
+      "description": "Predicted percent surprise in EPS for forward 12 months (SmartEstimate versus consensus mean)",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7568,
+      "userCount": 15,
+      "alphaCount": 17,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_psprise_pct_fq1_eps",
+      "description": "Predicted percent surprise in EPS for Fiscal Quarter 1 (SmartEstimate versus consensus mean)",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3317,
+      "userCount": 13,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_psprise_pct_fq2_eps",
+      "description": "Predicted percent surprise in EPS for Fiscal Quarter 2 (SmartEstimate versus consensus mean)",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3167,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_psprise_pct_fy1_eps",
+      "description": "Predicted percent surprise in EPS for Fiscal Year 1 (SmartEstimate versus consensus mean)",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.772,
+      "userCount": 15,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_psprise_pct_fy2_eps",
+      "description": "Predicted percent surprise in EPS for Fiscal Year 2 (SmartEstimate versus consensus mean)",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7596,
+      "userCount": 9,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_smartestimate_f12m_eps",
+      "description": "StarMine SmartEstimate (analyst-weighted) EPS forecast for Forward 12 Months",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7568,
+      "userCount": 12,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_smartestimate_fq1_eps",
+      "description": "StarMine SmartEstimate (analyst-weighted) EPS forecast for Fiscal Quarter 1",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3317,
+      "userCount": 7,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_smartestimate_fq2_eps",
+      "description": "StarMine SmartEstimate (analyst-weighted) EPS forecast for Fiscal Quarter 2",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.3167,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl30_smartestimate_fy1_eps",
+      "description": "StarMine SmartEstimate (analyst-weighted) EPS forecast for Fiscal Year 1",
+      "dataset": {
+        "id": "model30",
+        "name": "EPS Estimate Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.772,
+      "userCount": 14,
+      "alphaCount": 24,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    }
+  ]
+}

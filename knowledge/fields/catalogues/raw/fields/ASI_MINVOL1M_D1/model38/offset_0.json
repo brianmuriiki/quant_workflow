@@ -1,0 +1,565 @@
+{
+  "count": 120,
+  "results": [
+    {
+      "id": "buyback_yield_relative_score",
+      "description": "Percentile rank (1-100) of the stock’s valuation attractiveness based solely on its buyback yield",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9223,
+      "userCount": 74,
+      "alphaCount": 106,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "buyback_yield_relative_score_float",
+      "description": "Percentile rank (floating-point) of buyback yield’s contribution to relative valuation within peer group",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9223,
+      "userCount": 74,
+      "alphaCount": 229,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "dividend_yield_relative_score",
+      "description": "Global percentile rank (integer 1-100) of the stock for Dividend Yield component of the Relative Valuation model — higher value = better value on this measure",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7932,
+      "userCount": 141,
+      "alphaCount": 274,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "dividend_yield_relative_score_float",
+      "description": "Percentile rank (floating-point) for dividend yield’s contribution to relative valuation within peer group",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7932,
+      "userCount": 100,
+      "alphaCount": 140,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "earnings_measure_type_float",
+      "description": "Indicator (floating-point) specifying the type of earnings measure used (e.g., EPS, FFO) in the intrinsic valuation",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7795,
+      "userCount": 15,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "ev_ebitda_relative_score_float",
+      "description": "Floating-point normalized score showing the contribution of the EV/EBITDA ratio to the relative valuation component",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8771,
+      "userCount": 66,
+      "alphaCount": 108,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "ev_ebitda_relative_score_main",
+      "description": "Global percentile rank (integer 1-100) of the stock for the EV/EBITDA component in the Relative Valuation model — higher value means better value on this measure",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8771,
+      "userCount": 53,
+      "alphaCount": 79,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "ev_sales_relative_score",
+      "description": "Percentile rank (1-100) of the stock’s valuation attractiveness based solely on its EV/Sales ratio",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8195,
+      "userCount": 35,
+      "alphaCount": 43,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "ev_sales_relative_score_float",
+      "description": "Percentile rank (floating-point, global) for valuation based on EV/Sales component in the Relative Valuation Model",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8195,
+      "userCount": 29,
+      "alphaCount": 33,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "forward_10yr_eps_growth_rate",
+      "description": "Compound annual growth rate of EPS from last reported EPS to fiscal year 10, projected by StarMine SmartGrowth model",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7794,
+      "userCount": 24,
+      "alphaCount": 27,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "forward_5yr_eps_growth_rate",
+      "description": "Compound annual growth rate of EPS from last reported EPS to fiscal year 5, projected by StarMine SmartGrowth model",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7794,
+      "userCount": 19,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_relative_valuation_rank_main",
+      "description": "Current global 1–100 percentile rank of the security’s valuation attractiveness in the Relative Valuation Model, combining all measures, with higher scores indicating better value",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9528,
+      "userCount": 83,
+      "alphaCount": 101,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_relative_valuation_score",
+      "description": "Current global percentile rank (floating-point) in the StarMine Relative Valuation Model, reflecting overall valuation attractiveness compared to all global peers",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9528,
+      "userCount": 110,
+      "alphaCount": 181,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_rank_price_intrinsic_value",
+      "description": "A 1-100 percentile score ranking the stock’s price/intrinsic value ratio among stocks in its industry within the same region, higher scores indicating greater undervaluation",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.5285,
+      "userCount": 50,
+      "alphaCount": 82,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_rank_price_to_intrinsic_value",
+      "description": "Percentile rank (floating-point) of a stock’s price-to-intrinsic value ratio within its industry; higher scores suggest more undervaluation",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.5285,
+      "userCount": 43,
+      "alphaCount": 53,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_relative_valuation_rank_main",
+      "description": "Industry percentile rank (1-100) of the stock's valuation attractiveness within its industry, higher is better",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.923,
+      "userCount": 50,
+      "alphaCount": 76,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_relative_valuation_score",
+      "description": "Floating-point percentile rank of the stock in the relative valuation model within its industry; higher scores signal more attractive valuation",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.923,
+      "userCount": 104,
+      "alphaCount": 286,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "intrinsic_value_in_currency",
+      "description": "Intrinsic value of the security (fair value estimate) calculated by StarMine, expressed in the chosen projection currency",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7795,
+      "userCount": 21,
+      "alphaCount": 27,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "justified_forward_pe_ratio_2",
+      "description": "Forward 12-month P/E ratio warranted by the intrinsic valuation model, calculated as intrinsic value divided by year-ahead EPS projection",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7791,
+      "userCount": 59,
+      "alphaCount": 75,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "long_term_assumed_annual_dividends",
+      "description": "Year in which the company is projected to reach steady state dividend payout",
+      "dataset": {
+        "id": "model38",
+        "name": "Growth Valuation Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7795,
+      "userCount": 21,
+      "alphaCount": 23,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    }
+  ]
+}

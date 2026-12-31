@@ -1,0 +1,10 @@
+{
+  "CHN": [
+    "TOP2000U"
+  ],
+  "ASI": [
+    "TOP500",
+    "MINVOL1M",
+    "MINVOL10M"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "count": 59,
+  "results": [
+    {
+      "id": "revenue_y1_cagr_4yr",
+      "description": "Forecast compound annual growth rate to FY1 revenue measured over a 4-year horizon",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6325,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "revenue_y1_cagr_5yr",
+      "description": "Forecast compound annual growth rate to FY1 revenue measured over a 5-year horizon",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.5921,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "revenue_y1_consensus_value",
+      "description": "Forecast growth for FY1 revenue",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7886,
+      "userCount": 15,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "revenue_y1_estimate_asymmetry",
+      "description": "Asymmetry measure of the forecast FY1 revenue estimate distribution from analysts",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6603,
+      "userCount": 5,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "revenue_y1_estimate_change_3mo",
+      "description": "Change in FY1 revenue consensus forecast over the past 3 months",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8101,
+      "userCount": 11,
+      "alphaCount": 21,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "revenue_y1_estimate_coeff_var",
+      "description": "Coefficient of variation (std/mean) of FY1 revenue estimates",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6603,
+      "userCount": 12,
+      "alphaCount": 13,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "revenue_y2_consensus_value",
+      "description": "Forecast growth for FY2 revenue",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8195,
+      "userCount": 84,
+      "alphaCount": 99,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "revenue_y2_estimate_change_3mo",
+      "description": "Change in consensus forecast for FY2 revenue over the past 3 months",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8105,
+      "userCount": 14,
+      "alphaCount": 20,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "revenue_y2_estimate_coeff_var",
+      "description": "Coefficient of variation (std/mean) of FY2 revenue estimates",
+      "dataset": {
+        "id": "analyst_factor_signals",
+        "name": "Global Analyst Factor Signals"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6509,
+      "userCount": 9,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

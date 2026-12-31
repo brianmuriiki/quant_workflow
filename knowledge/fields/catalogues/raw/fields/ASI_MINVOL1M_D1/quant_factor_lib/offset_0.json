@@ -1,0 +1,565 @@
+{
+  "count": 32,
+  "results": [
+    {
+      "id": "qfl_cassie_convention_cng_longdebt_equity",
+      "description": "Change in the ratio of long-term debt to equity over a period.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8147,
+      "userCount": 23,
+      "alphaCount": 46,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_convention_current_ratio",
+      "description": "Current ratio measuring a company's ability to pay short-term liabilities.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8347,
+      "userCount": 21,
+      "alphaCount": 52,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_convention_debt_capital",
+      "description": "Ratio of total debt to total capital for a company.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.6677,
+      "userCount": 9,
+      "alphaCount": 30,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_convention_debt_equity",
+      "description": "Ratio of total debt to total equity for a company.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.6786,
+      "userCount": 9,
+      "alphaCount": 30,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_convention_debt_mktcapital",
+      "description": "Ratio of total debt to market capitalization.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8364,
+      "userCount": 23,
+      "alphaCount": 40,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_convention_longdebt_capital",
+      "description": "Ratio of long-term debt to total capital.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.6753,
+      "userCount": 10,
+      "alphaCount": 31,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_convention_longdebt_equity",
+      "description": "Ratio of long-term debt to equity for a company.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8313,
+      "userCount": 27,
+      "alphaCount": 66,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_convention_ocf_currliab",
+      "description": "Ratio of operating cash flow to current liabilities.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8283,
+      "userCount": 31,
+      "alphaCount": 85,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_convention_quick_ratio",
+      "description": "Quick ratio measuring a company's ability to meet short-term obligations.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8339,
+      "userCount": 24,
+      "alphaCount": 59,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_mktcap",
+      "description": "Total market value of a company's outstanding shares.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8364,
+      "userCount": 6,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_model_altman_zscore",
+      "description": "Altman Z-Score indicating probability of bankruptcy.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8177,
+      "userCount": 37,
+      "alphaCount": 58,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_model_chs_default",
+      "description": "Score from the CHS model predicting likelihood of default.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8004,
+      "userCount": 13,
+      "alphaCount": 48,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_model_merton",
+      "description": "Distance to default as estimated by the Merton model.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8018,
+      "userCount": 34,
+      "alphaCount": 78,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_model_ohlson_oscore",
+      "description": "Ohlson O-Score indicating probability of default or bankruptcy.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.8134,
+      "userCount": 21,
+      "alphaCount": 45,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_qes_alter_debt_weighted_duration",
+      "description": "Average maturity of debt, weighted by principal amounts.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.7704,
+      "userCount": 11,
+      "alphaCount": 42,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_qes_alter_debt_weighted_interest_rate",
+      "description": "Average interest rate on debt, weighted by principal amounts.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.6776,
+      "userCount": 13,
+      "alphaCount": 24,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_qes_alter_distance_insolvency_1y",
+      "description": "Distance to insolvency threshold projected one year ahead.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.6622,
+      "userCount": 15,
+      "alphaCount": 41,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_qes_alter_extreme_insolvency_stress_1y",
+      "description": "Score indicating extreme insolvency risk projected one year ahead.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.6766,
+      "userCount": 14,
+      "alphaCount": 18,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_qes_alter_extreme_insolvency_stress_9m",
+      "description": "Score indicating extreme insolvency risk projected nine months ahead.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.6766,
+      "userCount": 11,
+      "alphaCount": 30,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "qfl_cassie_qes_alter_growth_shortterm_debt",
+      "description": "Growth rate of short-term debt over a specified period.",
+      "dataset": {
+        "id": "quant_factor_lib",
+        "name": "Multi-Domain Quantitative Factor Library"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "ASI",
+      "delay": 1,
+      "universe": "MINVOL1M",
+      "type": "VECTOR",
+      "dateCoverage": 0.3672,
+      "coverage": 0.6723,
+      "userCount": 18,
+      "alphaCount": 38,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

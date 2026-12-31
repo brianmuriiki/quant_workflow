@@ -1,0 +1,1319 @@
+[
+  {
+    "id": "analyst",
+    "name": "Analyst",
+    "datasetCount": 37,
+    "fieldCount": 26775,
+    "alphaCount": 2309931,
+    "userCount": 61152,
+    "valueScore": 5.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates",
+        "datasetCount": 23,
+        "fieldCount": 23896,
+        "alphaCount": 2143648,
+        "userCount": 61065,
+        "valueScore": 3.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "analyst-analyst-ratings",
+        "name": "Analyst Ratings",
+        "datasetCount": 4,
+        "fieldCount": 25,
+        "alphaCount": 4060,
+        "userCount": 1032,
+        "valueScore": 8.0,
+        "region": [
+          "EUR",
+          "HKG",
+          "IND",
+          "KOR"
+        ]
+      },
+      {
+        "id": "analyst-crowdsourced-estimates",
+        "name": "Crowdsourced Estimates",
+        "datasetCount": 6,
+        "fieldCount": 1949,
+        "alphaCount": 117793,
+        "userCount": 7985,
+        "valueScore": 6.0,
+        "region": [
+          "AMR",
+          "ASI",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "analyst-esg",
+        "name": "ESG",
+        "datasetCount": 4,
+        "fieldCount": 905,
+        "alphaCount": 78746,
+        "userCount": 7051,
+        "valueScore": 6.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "broker",
+    "name": "Broker",
+    "datasetCount": 1,
+    "fieldCount": 12,
+    "alphaCount": 4733,
+    "userCount": 1447,
+    "valueScore": 10.0,
+    "region": [
+      "ASI"
+    ],
+    "children": [
+      {
+        "id": "broker-broker-estimates",
+        "name": "Broker Estimates",
+        "datasetCount": 1,
+        "fieldCount": 12,
+        "alphaCount": 4733,
+        "userCount": 1447,
+        "valueScore": 10.0,
+        "region": [
+          "ASI"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "earnings",
+    "name": "Earnings",
+    "datasetCount": 10,
+    "fieldCount": 855,
+    "alphaCount": 157640,
+    "userCount": 9133,
+    "valueScore": 5.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates",
+        "datasetCount": 10,
+        "fieldCount": 855,
+        "alphaCount": 157640,
+        "userCount": 9133,
+        "valueScore": 3.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fundamental",
+    "name": "Fundamental",
+    "datasetCount": 40,
+    "fieldCount": 26643,
+    "alphaCount": 2103860,
+    "userCount": 103258,
+    "valueScore": 3.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "fundamental-china-fundamental-data",
+        "name": "China Fundamental Data",
+        "datasetCount": 1,
+        "fieldCount": 613,
+        "alphaCount": 92,
+        "userCount": 56,
+        "valueScore": 8.0,
+        "region": [
+          "CHN"
+        ]
+      },
+      {
+        "id": "fundamental-footnotes",
+        "name": "Footnotes",
+        "datasetCount": 1,
+        "fieldCount": 766,
+        "alphaCount": 181660,
+        "userCount": 43805,
+        "valueScore": 2.0,
+        "region": [
+          "USA"
+        ]
+      },
+      {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data",
+        "datasetCount": 26,
+        "fieldCount": 22561,
+        "alphaCount": 1927076,
+        "userCount": 101706,
+        "valueScore": 2.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "fundamental-fundamental-models",
+        "name": "Fundamental Models",
+        "datasetCount": 12,
+        "fieldCount": 2703,
+        "alphaCount": 74903,
+        "userCount": 8117,
+        "valueScore": 5.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "imbalance",
+    "name": "Imbalance",
+    "datasetCount": 1,
+    "fieldCount": 2,
+    "alphaCount": 100899,
+    "userCount": 6694,
+    "valueScore": 4.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "DEU",
+      "EUR",
+      "GBR",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "imbalance-imbalance-models",
+        "name": "Imbalance Models",
+        "datasetCount": 1,
+        "fieldCount": 2,
+        "alphaCount": 100899,
+        "userCount": 6694,
+        "valueScore": 4.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "DEU",
+          "EUR",
+          "GBR",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "insiders",
+    "name": "Insiders",
+    "datasetCount": 7,
+    "fieldCount": 275,
+    "alphaCount": 88358,
+    "userCount": 5336,
+    "valueScore": 7.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "insiders-insider-data",
+        "name": "Insider Data",
+        "datasetCount": 7,
+        "fieldCount": 275,
+        "alphaCount": 88358,
+        "userCount": 5336,
+        "valueScore": 5.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "institutions",
+    "name": "Institutions",
+    "datasetCount": 7,
+    "fieldCount": 140,
+    "alphaCount": 161773,
+    "userCount": 7398,
+    "valueScore": 6.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "institutions-ownership-models",
+        "name": "Ownership Models",
+        "datasetCount": 7,
+        "fieldCount": 140,
+        "alphaCount": 161773,
+        "userCount": 7398,
+        "valueScore": 5.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "macro",
+    "name": "Macro",
+    "datasetCount": 11,
+    "fieldCount": 341,
+    "alphaCount": 81495,
+    "userCount": 6129,
+    "valueScore": 8.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities",
+        "datasetCount": 11,
+        "fieldCount": 341,
+        "alphaCount": 81495,
+        "userCount": 6129,
+        "valueScore": 6.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "model",
+    "name": "Model",
+    "datasetCount": 111,
+    "fieldCount": 40547,
+    "alphaCount": 2383232,
+    "userCount": 32243,
+    "valueScore": 7.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "model-consumer-models",
+        "name": "Consumer Models",
+        "datasetCount": 2,
+        "fieldCount": 133,
+        "alphaCount": 4172,
+        "userCount": 987,
+        "valueScore": 9.0,
+        "region": [
+          "AMR",
+          "HKG",
+          "IND",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-estimates-models",
+        "name": "Estimates Models",
+        "datasetCount": 26,
+        "fieldCount": 11611,
+        "alphaCount": 305208,
+        "userCount": 11170,
+        "valueScore": 7.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models",
+        "datasetCount": 22,
+        "fieldCount": 12146,
+        "alphaCount": 973229,
+        "userCount": 13733,
+        "valueScore": 5.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-momentum-models",
+        "name": "Momentum Models",
+        "datasetCount": 1,
+        "fieldCount": 17,
+        "alphaCount": 2187,
+        "userCount": 329,
+        "valueScore": 10.0,
+        "region": [
+          "AMR",
+          "DEU",
+          "EUR",
+          "GBR"
+        ]
+      },
+      {
+        "id": "model-nlp-models",
+        "name": "NLP Models",
+        "datasetCount": 7,
+        "fieldCount": 253,
+        "alphaCount": 48105,
+        "userCount": 5314,
+        "valueScore": 7.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-reversion-models",
+        "name": "Reversion Models",
+        "datasetCount": 3,
+        "fieldCount": 3539,
+        "alphaCount": 36899,
+        "userCount": 5179,
+        "valueScore": 9.0,
+        "region": [
+          "ALL",
+          "ASI",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-revisions-models",
+        "name": "Revisions Models",
+        "datasetCount": 3,
+        "fieldCount": 2279,
+        "alphaCount": 558800,
+        "userCount": 11541,
+        "valueScore": 4.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models",
+        "datasetCount": 10,
+        "fieldCount": 1705,
+        "alphaCount": 138653,
+        "userCount": 9770,
+        "valueScore": 6.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-risk-models",
+        "name": "Risk Models",
+        "datasetCount": 2,
+        "fieldCount": 173,
+        "alphaCount": 66542,
+        "userCount": 14923,
+        "valueScore": 3.0,
+        "region": [
+          "USA"
+        ]
+      },
+      {
+        "id": "model-sentiment",
+        "name": "Sentiment",
+        "datasetCount": 3,
+        "fieldCount": 30,
+        "alphaCount": 6227,
+        "userCount": 1786,
+        "valueScore": 8.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-technical-models",
+        "name": "Technical Models",
+        "datasetCount": 15,
+        "fieldCount": 5632,
+        "alphaCount": 101069,
+        "userCount": 8206,
+        "valueScore": 8.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-valuation-models",
+        "name": "Valuation Models",
+        "datasetCount": 15,
+        "fieldCount": 2723,
+        "alphaCount": 850286,
+        "userCount": 22272,
+        "valueScore": 3.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "model-volatility-models",
+        "name": "Volatility Models",
+        "datasetCount": 2,
+        "fieldCount": 306,
+        "alphaCount": 347,
+        "userCount": 165,
+        "valueScore": 9.0,
+        "region": [
+          "DEU",
+          "EUR",
+          "GBR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "news",
+    "name": "News",
+    "datasetCount": 37,
+    "fieldCount": 3689,
+    "alphaCount": 525119,
+    "userCount": 45235,
+    "valueScore": 3.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "news-news",
+        "name": "News",
+        "datasetCount": 19,
+        "fieldCount": 2345,
+        "alphaCount": 344405,
+        "userCount": 41165,
+        "valueScore": 2.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment",
+        "datasetCount": 18,
+        "fieldCount": 1344,
+        "alphaCount": 194763,
+        "userCount": 17239,
+        "valueScore": 2.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "option",
+    "name": "Option",
+    "datasetCount": 11,
+    "fieldCount": 772,
+    "alphaCount": 492022,
+    "userCount": 48767,
+    "valueScore": 6.0,
+    "region": [
+      "AMR",
+      "DEU",
+      "GBR",
+      "IND",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "option-option",
+        "name": "Option",
+        "datasetCount": 3,
+        "fieldCount": 67,
+        "alphaCount": 52192,
+        "userCount": 3316,
+        "valueScore": 7.0,
+        "region": [
+          "AMR",
+          "IND",
+          "USA"
+        ]
+      },
+      {
+        "id": "option-option-analytics",
+        "name": "Option Analytics",
+        "datasetCount": 4,
+        "fieldCount": 413,
+        "alphaCount": 144364,
+        "userCount": 30824,
+        "valueScore": 3.0,
+        "region": [
+          "USA"
+        ]
+      },
+      {
+        "id": "option-option-volatility",
+        "name": "Option Volatility",
+        "datasetCount": 4,
+        "fieldCount": 292,
+        "alphaCount": 389760,
+        "userCount": 45606,
+        "valueScore": 4.0,
+        "region": [
+          "AMR",
+          "DEU",
+          "GBR",
+          "IND",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "other",
+    "name": "Other",
+    "datasetCount": 96,
+    "fieldCount": 21529,
+    "alphaCount": 982432,
+    "userCount": 21718,
+    "valueScore": 9.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data",
+        "datasetCount": 37,
+        "fieldCount": 12935,
+        "alphaCount": 650693,
+        "userCount": 16648,
+        "valueScore": 7.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "other-analyst-models",
+        "name": "Analyst Models",
+        "datasetCount": 15,
+        "fieldCount": 1321,
+        "alphaCount": 118840,
+        "userCount": 13535,
+        "valueScore": 7.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "other-dividend-models",
+        "name": "Dividend Models",
+        "datasetCount": 8,
+        "fieldCount": 5107,
+        "alphaCount": 32183,
+        "userCount": 4621,
+        "valueScore": 9.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "other-employee-data",
+        "name": "Employee Data",
+        "datasetCount": 9,
+        "fieldCount": 487,
+        "alphaCount": 159159,
+        "userCount": 8354,
+        "valueScore": 5.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "other-etf-models",
+        "name": "ETF Models",
+        "datasetCount": 4,
+        "fieldCount": 185,
+        "alphaCount": 8085,
+        "userCount": 1623,
+        "valueScore": 10.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "other-event-data",
+        "name": "Event Data",
+        "datasetCount": 23,
+        "fieldCount": 1494,
+        "alphaCount": 80406,
+        "userCount": 6496,
+        "valueScore": 9.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pv",
+    "name": "Price Volume",
+    "datasetCount": 43,
+    "fieldCount": 20957,
+    "alphaCount": 5869776,
+    "userCount": 105560,
+    "valueScore": 2.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "pv-price-volume",
+        "name": "Price Volume",
+        "datasetCount": 30,
+        "fieldCount": 17701,
+        "alphaCount": 5778496,
+        "userCount": 105004,
+        "valueScore": 1.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "pv-relationship",
+        "name": "Relationship",
+        "datasetCount": 13,
+        "fieldCount": 3256,
+        "alphaCount": 282859,
+        "userCount": 27572,
+        "valueScore": 4.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "risk",
+    "name": "Risk",
+    "datasetCount": 11,
+    "fieldCount": 2229,
+    "alphaCount": 738504,
+    "userCount": 11181,
+    "valueScore": 3.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "risk-risk-factors",
+        "name": "Risk Factors",
+        "datasetCount": 3,
+        "fieldCount": 797,
+        "alphaCount": 593280,
+        "userCount": 9977,
+        "valueScore": 2.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      },
+      {
+        "id": "risk-risk-models",
+        "name": "Risk Models",
+        "datasetCount": 8,
+        "fieldCount": 1432,
+        "alphaCount": 165074,
+        "userCount": 8744,
+        "valueScore": 4.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sentiment",
+    "name": "Sentiment",
+    "datasetCount": 12,
+    "fieldCount": 3000,
+    "alphaCount": 149735,
+    "userCount": 9337,
+    "valueScore": 8.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment",
+        "datasetCount": 12,
+        "fieldCount": 3000,
+        "alphaCount": 149735,
+        "userCount": 9337,
+        "valueScore": 6.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shortinterest",
+    "name": "Short Interest",
+    "datasetCount": 14,
+    "fieldCount": 276,
+    "alphaCount": 85078,
+    "userCount": 5586,
+    "valueScore": 9.0,
+    "region": [
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "GBR",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models",
+        "datasetCount": 14,
+        "fieldCount": 276,
+        "alphaCount": 85078,
+        "userCount": 5586,
+        "valueScore": 8.0,
+        "region": [
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "GBR",
+          "HKG",
+          "IND",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "socialmedia",
+    "name": "Social Media",
+    "datasetCount": 9,
+    "fieldCount": 326,
+    "alphaCount": 145335,
+    "userCount": 33682,
+    "valueScore": 2.0,
+    "region": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "KOR",
+      "USA"
+    ],
+    "children": [
+      {
+        "id": "socialmedia-social-media",
+        "name": "Social Media",
+        "datasetCount": 9,
+        "fieldCount": 326,
+        "alphaCount": 145335,
+        "userCount": 33682,
+        "valueScore": 1.0,
+        "region": [
+          "ALL",
+          "AMR",
+          "ASI",
+          "CHN",
+          "DEU",
+          "EUR",
+          "GBR",
+          "GLB",
+          "HKG",
+          "KOR",
+          "USA"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "timestamp": "2026-12-31T14:11:25.176338+00:00",
+    "mode": "local_observation_sync",
+    "network_requests": 0,
+    "changes": {
+      "compatibility": {
+        "status": "created",
+        "fingerprint": "adc57b2d4de4a8e363cbde44947c7ffd5d97c9b9f2617622eef9580249e40f55"
+      },
+      "regions": {
+        "status": "created",
+        "fingerprint": "9f13bac5c5f3f5119435c8f71c519a016a54b46b2c3a64d45f4b7b72b23167f3"
+      },
+      "universes": {
+        "status": "created",
+        "fingerprint": "198bb143d98f38556f8191a0ff25fbc0b8b3f2d5fd19f1f88eb2df27807b4ed9"
+      },
+      "delays": {
+        "status": "created",
+        "fingerprint": "ee541088601692400a94ec7af6a5462f2dddd4a3d9d9f81bafd4679dba112112"
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "last_sync": "2026-12-31T14:11:25.177391+00:00",
+  "network_discovery_enabled": false,
+  "simulation_submission_enabled": false,
+  "regions": [
+    "CHN",
+    "ASI"
+  ],
+  "observed_delay": 1,
+  "complete_catalogue": false
+}
