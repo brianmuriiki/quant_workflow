@@ -168,6 +168,11 @@ def main(argv=None):
     # run/resume
     dry_run = bool(args.dry_run or policy.dry_run)
     adapter = None
+    if dry_run and not args.as_json:
+        print(
+            "Dry run: nothing will be sent to BRAIN (--dry-run, "
+            "simulation_policy.dry_run or BRAIN_DRY_RUN is set)."
+        )
     if not dry_run:
         try:
             adapter = build_live_adapter(policy)
@@ -197,6 +202,9 @@ def main(argv=None):
         once=args.once,
         status_path=status_path,
     )
+    if result.get("lock_error"):
+        print(f"Error: {result['lock_error']}", file=sys.stderr)
+        return 1
     if args.as_json:
         print(json.dumps(result, indent=2, ensure_ascii=False))
     else:

@@ -6,10 +6,11 @@ mutates configuration; enabling simulation is an explicit user action.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, asdict
 from pathlib import Path
 
-from brain_research.config import load_config, ROOT
+from brain_research.config import ROOT, dry_run_forced, load_config
 from brain_research.simulation.exceptions import (
     SimulationDisabledError,
     SimulationDryRunError,
@@ -23,6 +24,9 @@ DEFAULT_TARGET_SHARPE = 2.2
 DEFAULT_TARGET_FITNESS = 1.0
 DEFAULT_ALLOWED_DISTINCT_FIELD_COUNTS = (2, 3)
 DEFAULT_MAX_OPERATORS = 8
+DEFAULT_MIN_TEST_SHARPE = 1.0
+# ISO-8601 duration in years, months and days, e.g. "P1Y" or "P1Y6M".
+TEST_PERIOD_PATTERN = re.compile(r"P(?=\d)(\d+Y)?(\d+M)?(\d+D)?")
 
 
 def _as_bool(value, default=False):
@@ -144,6 +148,11 @@ class SimulationPolicy:
     allow_live_trading: bool = False
     polling_interval_seconds: float = DEFAULT_POLLING_INTERVAL_SECONDS
     max_wait_seconds: float = DEFAULT_MAX_WAIT_SECONDS
+    # Evidence beyond in-sample Sharpe/Fitness. Off for direct construction;
+    # config/research.yaml turns both on.
+    require_correlation_checks: bool = False
+    test_period: str = ""
+    min_test_sharpe: float = DEFAULT_MIN_TEST_SHARPE
 
     def to_dict(self):
         return asdict(self)
@@ -170,7 +179,7 @@ class SimulationPolicy:
         if self.dry_run:
             raise SimulationDryRunError(
                 "Simulation policy is in dry-run mode "
-                "(simulation_policy.dry_run=true)."
+                "(simulation_policy.dry_run=true or BRAIN_DRY_RUN is set)."
             )
         if not self.allow_automatic_submission:
             raise SimulationPolicyError(
@@ -255,7 +264,7 @@ def policy_from_config(config):
 
     policy = SimulationPolicy(
         enabled=_as_bool(raw.get("enabled"), False),
-        dry_run=_as_bool(raw.get("dry_run"), True),
+        dry_run=_as_bool(raw.get("dry_run"), True) or dry_run_forced(),
         max_submissions_per_run=run_limit,
         max_submissions_per_batch=batch_limit,
         max_submissions_per_day=_as_int(
@@ -334,7 +343,22 @@ def policy_from_config(config):
         max_wait_seconds=_as_float(
             raw.get("max_wait_seconds"), DEFAULT_MAX_WAIT_SECONDS
         ),
+        require_correlation_checks=_as_bool(
+            raw.get("require_correlation_checks"), False
+        ),
+        test_period=str(raw.get("test_period") or "").strip().upper(),
+        min_test_sharpe=_as_float(
+            raw.get("min_test_sharpe"), DEFAULT_MIN_TEST_SHARPE
+        ),
     )
+
+    if policy.test_period and not TEST_PERIOD_PATTERN.fullmatch(
+        policy.test_period
+    ):
+        raise SimulationPolicyError(
+            f"Invalid test_period: {policy.test_period!r}; "
+            "use a duration such as 'P1Y'."
+        )
 
     if policy.max_wait_seconds <= 0:
         raise SimulationPolicyError("max_wait_seconds must be positive.")

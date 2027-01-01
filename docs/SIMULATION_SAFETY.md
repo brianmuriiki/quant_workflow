@@ -122,6 +122,10 @@ and the first proposed payload in writing.
 | Poll malformed response | `MalformedResponseError`; job preserved, stop |
 | Poll wait exceeds `max_wait_seconds` | `SimulationTimeoutError`; job left for later inspection |
 | No final state after `autonomous.max_job_runtime_seconds` | Autonomous loop marks the job `failed` / `stalled` and frees its slot, only after BRAIN answers a poll past the deadline; no result stored, no resubmission |
+| Daily limit reached with work in flight | No new submissions; running simulations and requested checks are collected, then the loop stops |
+| Second instance started | Exits with `lock_held`; the running instance's status and stop request are untouched |
+| Submission check still computing | Asked again after `Retry-After`; marked `failed` after an hour |
+| Submission check network/malformed error | Retried up to 3 times 30 s apart, then `failed`; `429`/`401`/`403` stop the loop |
 | Catalogue sync HTTP `429` / `401` / `403` | Loop stops before submitting |
 | Alpha details still computing (`503` + `Retry-After`) | Stay pending; retry polling later |
 | Terminal simulation failure | Result stored as `ERROR` with factual message; no fabricated metrics |
@@ -163,6 +167,15 @@ PYTHONPATH=src .venv/bin/python scripts/simulation_queue.py reconcile --job-id 1
 # Cannot tell, or no longer wanted: give up without resubmitting
 PYTHONPATH=src .venv/bin/python scripts/simulation_queue.py reconcile --job-id 12 --abandon
 ```
+
+Ask again for an alpha's submission checks after they were marked `failed`:
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/simulation_queue.py recheck --alpha-id ALPHA_ID
+```
+
+Checks are requested with `GET /alphas/<id>/check`, which evaluates an alpha
+without submitting it. Alpha submission stays unimplemented.
 
 A `stalled` job was accepted by BRAIN, so only `--accepted` with its own
 simulation ID applies.

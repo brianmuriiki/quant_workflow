@@ -344,6 +344,10 @@ def validate_candidate_for_simulation(
             })
 
         try:
+            # The test period changes what BRAIN reports, not the candidate, so
+            # it stays out of the fingerprint.
+            if policy.test_period and isinstance(settings, dict):
+                settings = {"testPeriod": policy.test_period, **settings}
             payload = build_simulation_payload(expression, settings)
             validate_simulation_payload(payload)
         except (SimulationPolicyError, ValueError) as exc:

@@ -55,7 +55,7 @@ mocks; it does not call the BRAIN network or require live credentials.
 | `BRAIN_USERNAME` | BRAIN account username/email (keep local) |
 | `BRAIN_PASSWORD` | BRAIN account password (keep local) |
 | `BRAIN_BASE_URL` | API base URL; default `https://api.worldquantbrain.com` |
-| `BRAIN_DRY_RUN` | Dry-run flag for the base API client; default `true` |
+| `BRAIN_DRY_RUN` | `true` blocks all simulation submission and polling, whatever the config says. `false` or unset leaves the decision to `simulation_policy.dry_run` |
 
 `.gitignore` excludes `.env`, `.env.*` (except `.env.example`), and `state/`.
 Authenticated cookies are stored at `state/brain.cookies` with mode `0600`.
@@ -627,7 +627,7 @@ checks before treating a candidate as high-conviction.
 | `AuthenticationExpiredError` / HTTP 401 or 403 | Session expired or invalid. Re-run `scripts/authenticate.py`; rerun the failed command. Queued jobs/monitoring state is preserved. |
 | `RateLimitError` / HTTP 429 | Stop; wait as instructed by headers/limits. Do not blind-retry submission POSTs. Ingestion reuses cached pages; queued jobs remain queued. |
 | `SimulationDisabledError` | `simulation_policy.enabled` is false. Enable only deliberately if live submission is intended; otherwise use `--dry-run` and local tools. |
-| `SimulationDryRunError` | `simulation_policy.dry_run` is true. For previews this is expected; live requires `dry_run: false`. |
+| `SimulationDryRunError` | `simulation_policy.dry_run` is true or `BRAIN_DRY_RUN` is set. For previews this is expected; live requires `dry_run: false` and `BRAIN_DRY_RUN` false or unset. |
 | `SimulationPolicyError` | One or more policy gates are missing/invalid (e.g. `allow_automatic_submission` false, alpha/live flags true, bad limits). Fix `config/research.yaml`. |
 | `LiveConfirmationRequired` | Missing `--confirm-live`. Review the dry-run payload first, then pass it only if you intend a live run. |
 | Job stays `queued`, `Stopped: Concurrent simulation limit reached` | Four simulations are already active (`max_concurrent_simulations: 4`). Monitor the active jobs; submit remaining queued jobs after a slot frees. |

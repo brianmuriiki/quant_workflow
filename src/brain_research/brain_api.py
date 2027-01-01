@@ -591,12 +591,32 @@ class BrainSimulationAdapter:
 
     def get_alpha(self, alpha_id):
         """GET /alphas/<id> for simulation metrics (read-only)."""
+        return self._get_alpha_resource(alpha_id)
+
+    def get_alpha_checks(self, alpha_id):
+        """GET /alphas/<id>/check: run BRAIN's submission checks (read-only).
+
+        Returns the checks, including the correlation ones that simulation
+        results leave PENDING. This never submits the alpha. While BRAIN is
+        still computing, ``AlphaDetailsUnavailableError`` is raised.
+        """
+        result = self._get_alpha_resource(alpha_id, "/check")
+        is_block = result["body"].get("is")
+        checks = is_block.get("checks") if isinstance(is_block, dict) else None
+        if not isinstance(checks, list) or not checks:
+            raise MalformedResponseError(
+                "Alpha check response has no checks.",
+                metadata=result["response_metadata"],
+            )
+        return {**result, "checks": checks}
+
+    def _get_alpha_resource(self, alpha_id, suffix=""):
         self._require_live_session()
 
         if not isinstance(alpha_id, str) or not ALPHA_ID_PATTERN.match(alpha_id):
             raise MalformedResponseError("Invalid alpha id.")
 
-        url = f"{self.config.base_url}/alphas/{alpha_id}"
+        url = f"{self.config.base_url}/alphas/{alpha_id}{suffix}"
         self._record("GET", url)
 
         try:

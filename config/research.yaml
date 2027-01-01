@@ -93,6 +93,11 @@ simulation_policy:
   max_qualifying_alphas: 10
   target_sharpe: 2.2
   target_fitness: 1.0
+  # Evidence beyond in-sample results, required before an alpha qualifies.
+  # test_period holds back the last year for an out-of-sample test ("" = off).
+  require_correlation_checks: true
+  test_period: P1Y
+  min_test_sharpe: 1.0
   allowed_distinct_field_counts: [2, 3]
   max_operators: 8
   enforce_operator_limit: true

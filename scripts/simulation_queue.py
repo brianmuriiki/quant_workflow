@@ -27,6 +27,7 @@ from brain_research.ledger import (
     get_tags,
     list_experiments_by_tag,
 )
+from brain_research.simulation.checks import reset_submission_check
 from brain_research.simulation.exceptions import SimulationError
 from brain_research.simulation.policy import policy_from_config, policy_status
 from brain_research.simulation.queue import (
@@ -155,6 +156,15 @@ def build_parser():
         help="Give up on the job; it is never resubmitted.",
     )
 
+    recheck_parser = subparsers.add_parser(
+        "recheck",
+        help=(
+            "Ask BRAIN for an alpha's submission checks again on the next "
+            "live run (no network now)."
+        ),
+    )
+    recheck_parser.add_argument("--alpha-id", required=True)
+
     tag_parser = subparsers.add_parser(
         "tag", help="Add a canonical local tag to an experiment."
     )
@@ -235,6 +245,11 @@ def main(argv=None):
                 print(json.dumps(job, indent=2, ensure_ascii=False))
             else:
                 print(f"Job {job['id']} is now {job['status']}.")
+            return 0
+
+        if args.command == "recheck":
+            reset_submission_check(conn, args.alpha_id)
+            print(f"Checks for {args.alpha_id} will be requested again.")
             return 0
 
         if args.command == "tag":

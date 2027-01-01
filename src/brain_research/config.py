@@ -1,5 +1,8 @@
+import os
 from pathlib import Path
+
 import yaml
+from dotenv import dotenv_values
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -10,6 +13,20 @@ def load_config(path=None):
     if not isinstance(data, dict) or "profiles" not in data:
         raise ValueError("Invalid research configuration")
     return data
+
+def dry_run_forced():
+    """Return True when ``BRAIN_DRY_RUN`` asks for a dry run.
+
+    The environment wins over ``.env``. The switch can only make a run safer:
+    unset or false leaves the decision to ``simulation_policy.dry_run``, and
+    an unrecognised value counts as a dry run.
+    """
+    value = os.environ.get("BRAIN_DRY_RUN")
+    if value is None:
+        value = dotenv_values(ROOT / ".env").get("BRAIN_DRY_RUN")
+    return str(value or "").strip().lower() not in {
+        "", "0", "false", "no", "off"
+    }
 
 def get_profile(region, config=None):
     data = config or load_config()

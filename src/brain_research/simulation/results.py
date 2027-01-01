@@ -302,7 +302,19 @@ def list_simulation_results(conn, experiment_id=None, classification=None):
         f"SELECT * FROM simulation_results {where} ORDER BY id",
         arguments,
     ).fetchall()
-    return [_result_row_to_dict(row) for row in rows]
+    results = [_result_row_to_dict(row) for row in rows]
+    # Checks requested after the simulation. The stored result itself stays
+    # immutable, so they are attached rather than merged into it.
+    completed = {
+        row["alpha_id"]: json.loads(row["checks_json"])
+        for row in conn.execute(
+            "SELECT alpha_id, checks_json FROM submission_checks "
+            "WHERE status = 'completed'"
+        )
+    }
+    for item in results:
+        item["submission_checks"] = completed.get(item["alpha_id"])
+    return results
 
 
 def store_simulation_result(

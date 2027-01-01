@@ -19,9 +19,11 @@ from brain_research.ingestion.datasets import (
     ingest_datasets,
 )
 from brain_research.ingestion.fields import (
+    FIELD_CATALOGUE_PATH,
     FieldAuthenticationError,
     FieldIngestionError,
     FieldRateLimitError,
+    configuration_key,
     ingest_fields,
 )
 from brain_research.regional_intelligence import load_regional_intelligence
@@ -77,6 +79,28 @@ def _atomic_json(path, data):
     )
     temporary.replace(path)
     return path
+
+
+def _datasets_to_sync(datasets, target, catalogue_path, refresh):
+    """Order datasets so each bounded pass continues where the last stopped.
+
+    Never-synced datasets come first, then the least recently synced. Complete
+    ones are left out unless refreshing.
+    """
+    try:
+        with Path(catalogue_path).open(encoding="utf-8") as file:
+            state = json.load(file).get("ingestion_state") or {}
+    except (OSError, ValueError):
+        state = {}
+    prefix = configuration_key(
+        target.get("region"), target.get("universe"), target.get("delay", 1)
+    )
+    pending = []
+    for dataset in datasets:
+        known = state.get(f"{prefix}/{dataset.get('id')}") or {}
+        if refresh or not known.get("configuration_complete"):
+            pending.append((known.get("last_updated") or "", dataset))
+    return [dataset for _, dataset in sorted(pending, key=lambda x: x[0])]
 
 
 def _stop_kind(exc):
@@ -173,9 +197,12 @@ def synchronize_configurations(
             break
 
         if max_datasets_per_configuration is not None:
-            datasets_for_config = datasets_for_config[
-                : max_datasets_per_configuration
-            ]
+            datasets_for_config = _datasets_to_sync(
+                datasets_for_config,
+                target,
+                field_catalogue_path or FIELD_CATALOGUE_PATH,
+                refresh,
+            )[:max_datasets_per_configuration]
 
         for dataset in datasets_for_config:
             dataset_id = dataset.get("id")
