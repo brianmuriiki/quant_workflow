@@ -1,0 +1,705 @@
+{
+  "count": 46,
+  "results": [
+    {
+      "id": "pv104_63000_intv_sum",
+      "description": "Sum Of Interval Volume I.E. Sum(Shares))",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.8379,
+      "coverage": 1.0,
+      "userCount": 96,
+      "alphaCount": 1543,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_abde_mean",
+      "description": "Daily mean of the per-minute sum of absolute deviations from the median trade price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 68,
+      "alphaCount": 1015,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_hask_mean",
+      "description": "Daily mean of the per-minute highest ask price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 53,
+      "alphaCount": 630,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_hasz_mean",
+      "description": "Daily mean of the per-minute highest ask size",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 71,
+      "alphaCount": 578,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_hbid_mean",
+      "description": "Daily mean of the per-minute highest bid price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 65,
+      "alphaCount": 685,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_hbsz_mean",
+      "description": "Daily mean of the per-minute highest bid size",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 137,
+      "alphaCount": 1318,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_hlts_mean",
+      "description": "Daily mean of the per-minute highest last trade size",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 69,
+      "alphaCount": 1765,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_inam_mean",
+      "description": "Daily mean of the per-minute number of trades executed above the mid-quote",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 73,
+      "alphaCount": 1164,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_insm_mean",
+      "description": "Daily mean of the per-minute smflow ratio: sum of bid size increases with bid price unchanged divided by sum of ask size increases with ask price unchanged",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 113,
+      "alphaCount": 2603,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_intf_mean",
+      "description": "Daily mean of the first trade price in each minute",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 57,
+      "alphaCount": 764,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_inth_mean",
+      "description": "Daily mean of the per-minute high trade price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 55,
+      "alphaCount": 659,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_intl_mean",
+      "description": "Daily mean of the per-minute low trade price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 50,
+      "alphaCount": 615,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_intv_mean",
+      "description": "Daily mean of the per-minute traded share volume",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 90,
+      "alphaCount": 909,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_intv_sum",
+      "description": "Total shares traded during the US premarket session for the day, computed as the sum of 1-minute interval volumes (irregular premarket pattern)",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.8379,
+      "coverage": 1.0,
+      "userCount": 69,
+      "alphaCount": 1440,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_ivam_mean",
+      "description": "Daily mean of the per-minute volume of trades executed above the mid-quote",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 86,
+      "alphaCount": 1127,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lask_mean",
+      "description": "Daily mean of the per-minute lowest ask price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 45,
+      "alphaCount": 623,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lasz_mean",
+      "description": "Daily mean of the per-minute lowest ask size",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 44,
+      "alphaCount": 571,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lbid_mean",
+      "description": "Daily mean of the per-minute lowest bid price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 52,
+      "alphaCount": 697,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lbsz_mean",
+      "description": "Daily mean of the per-minute lowest bid size",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 41,
+      "alphaCount": 910,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lilp_last_all",
+      "description": "Lit Iso Last Trade Price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.8379,
+      "coverage": 0.7514,
+      "userCount": 47,
+      "alphaCount": 818,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lolp_mean",
+      "description": "Last Trade Price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.716,
+      "coverage": 0.6525,
+      "userCount": 50,
+      "alphaCount": 559,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lsas_mean",
+      "description": "Daily mean of the per-minute last ask size",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 37,
+      "alphaCount": 600,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lsbs_mean",
+      "description": "Daily mean of the per-minute last bid size",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 50,
+      "alphaCount": 1155,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lsta_mean",
+      "description": "Daily mean of the per-minute last ask price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 42,
+      "alphaCount": 748,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv104_lstb_mean",
+      "description": "Daily mean of the per-minute last bid price",
+      "dataset": {
+        "id": "pv104",
+        "name": "Market Microstructure Data"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 46,
+      "alphaCount": 610,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-09-01",
+      "underutilized": false
+    }
+  ]
+}

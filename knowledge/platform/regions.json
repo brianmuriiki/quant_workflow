@@ -55,6 +55,7 @@
       "authenticated_options_schema",
       "category_metadata",
       "compatibility",
+      "dataset",
       "field"
     ],
     "notes": []
@@ -239,7 +240,9 @@
     ],
     "sources": [
       "authenticated_options_schema",
-      "category_metadata"
+      "category_metadata",
+      "dataset",
+      "field"
     ],
     "notes": []
   }

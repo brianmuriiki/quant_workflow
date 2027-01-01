@@ -1,0 +1,705 @@
+{
+  "count": 64,
+  "results": [
+    {
+      "id": "implied_volatility_mean_20",
+      "description": "The average of IvCall20 and IvPut20",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9688,
+      "userCount": 2716,
+      "alphaCount": 5809,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_270",
+      "description": "The average of IvCall270 and IvPut270",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9688,
+      "userCount": 2319,
+      "alphaCount": 4209,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_30",
+      "description": "The average of IvCall30 and IvPut30",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9688,
+      "userCount": 4375,
+      "alphaCount": 9014,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_360",
+      "description": "The average of IvCall360 and IvPut360",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9688,
+      "userCount": 2396,
+      "alphaCount": 4516,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_60",
+      "description": "The average of IvCall60 and IvPut60",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9688,
+      "userCount": 4403,
+      "alphaCount": 7955,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_720",
+      "description": "The average of IvCall720 and IvPut720",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9688,
+      "userCount": 2376,
+      "alphaCount": 4280,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_90",
+      "description": "The average of IvCall90 and IvPut90",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9688,
+      "userCount": 4435,
+      "alphaCount": 9453,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_10",
+      "description": "Skew steepness for the implied volatility duration of 10 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 627,
+      "alphaCount": 1080,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_1080",
+      "description": "Skew steepness for the implied volatility duration of 1080 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 1086,
+      "alphaCount": 1738,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_120",
+      "description": "Skew steepness for the implied volatility duration of 120 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 1038,
+      "alphaCount": 1545,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_150",
+      "description": "Skew steepness for the implied volatility duration of 150 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 944,
+      "alphaCount": 1323,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_180",
+      "description": "Skew steepness for the implied volatility duration of 180 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 1170,
+      "alphaCount": 1797,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_20",
+      "description": "Skew steepness for the implied volatility duration of 20 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 664,
+      "alphaCount": 1030,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_270",
+      "description": "Skew steepness for the implied volatility duration of 270 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 1488,
+      "alphaCount": 2094,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_30",
+      "description": "Skew steepness for the implied volatility duration of 30 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 1255,
+      "alphaCount": 1951,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_360",
+      "description": "Skew steepness for the implied volatility duration of 360 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 1380,
+      "alphaCount": 2204,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_60",
+      "description": "Skew steepness for the implied volatility duration of 60 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 801,
+      "alphaCount": 1503,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_720",
+      "description": "Skew steepness for the implied volatility duration of 720 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 1073,
+      "alphaCount": 1508,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_mean_skew_90",
+      "description": "Skew steepness for the implied volatility duration of 90 calendar days by subtracting the mean implied volatility of the call and put options with strikes at 110% of the money from the mean implied volatility of the call and put options with strikes at 90% of the money",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9508,
+      "userCount": 1459,
+      "alphaCount": 2080,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_put_10",
+      "description": "At-the-money implied volatility of put options with 10 calendar days to expiration, annualized decimal",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9727,
+      "userCount": 3696,
+      "alphaCount": 10005,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_put_1080",
+      "description": "At-the-money implied volatility of put options with 1080 calendar days to expiration, annualized decimal",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9727,
+      "userCount": 3432,
+      "alphaCount": 8810,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_put_120",
+      "description": "At-the-money implied volatility of put options with 120 calendar days to expiration, annualized decimal",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9727,
+      "userCount": 10629,
+      "alphaCount": 35441,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_put_150",
+      "description": "At-the-money implied volatility of put options with 150 calendar days to expiration, annualized decimal",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9727,
+      "userCount": 6537,
+      "alphaCount": 24161,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_put_180",
+      "description": "At-the-money implied volatility of put options with 180 calendar days to expiration, annualized decimal",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9727,
+      "userCount": 9146,
+      "alphaCount": 24920,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "implied_volatility_put_20",
+      "description": "At-the-money implied volatility of put options with 20 calendar days to expiration, annualized decimal",
+      "dataset": {
+        "id": "option8",
+        "name": "Volatility Data"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9727,
+      "userCount": 2613,
+      "alphaCount": 6391,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    }
+  ]
+}

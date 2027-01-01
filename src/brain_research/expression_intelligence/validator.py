@@ -275,6 +275,80 @@ def expression_fingerprint(expression):
     return hashlib.sha256(raw).hexdigest()
 
 
+def _canonical_ast(node):
+    """Canonicalize an AST node for structural equivalence checks.
+
+    Commutative binary/call ops sort child representations so
+    ``add(a, b)`` and ``add(b, a)`` share the same canonical AST fingerprint.
+    """
+    kind = node[0]
+    if kind == "number":
+        return ("num", round(float(node[1]), 10))
+    if kind == "string":
+        return ("str", node[1])
+    if kind == "constant":
+        return ("const", node[1])
+    if kind == "ident":
+        return ("id", node[1])
+    if kind == "unary":
+        return ("un", node[1], _canonical_ast(node[2]))
+    if kind == "bin":
+        op = node[1]
+        left = _canonical_ast(node[2])
+        right = _canonical_ast(node[3])
+        if op in {"+", "*", "==", "!=", "&&", "||"}:
+            ordered = tuple(sorted((left, right), key=repr))
+            return ("bin", op, ordered[0], ordered[1])
+        return ("bin", op, left, right)
+    if kind == "ternary":
+        return ("tern", _canonical_ast(node[1]), _canonical_ast(node[2]), _canonical_ast(node[3]))
+    if kind == "call":
+        name = node[1].lower()
+        pos = []
+        named = []
+        for arg_name, arg_node in node[2]:
+            canon = _canonical_ast(arg_node)
+            if arg_name is None:
+                pos.append(canon)
+            else:
+                named.append((arg_name.lower(), canon))
+        if name in {"add", "multiply", "max", "min", "and", "or", "equal", "not_equal"} and not named:
+            pos = sorted(pos, key=repr)
+        named = sorted(named, key=lambda pair: (pair[0], repr(pair[1])))
+        return ("call", name, tuple(pos), tuple(named))
+    return (kind,)
+
+
+def canonical_ast_fingerprint(expression):
+    """Return a SHA-256 fingerprint of the canonicalized expression AST."""
+    if not isinstance(expression, str) or not expression.strip():
+        return hashlib.sha256(b"ast:empty").hexdigest()
+    try:
+        ast = Parser(tokenize(expression)).parse()
+    except ExpressionSyntaxError:
+        return expression_fingerprint(expression)
+    payload = repr(_canonical_ast(ast)).encode("utf-8")
+    return hashlib.sha256(b"ast:" + payload).hexdigest()
+
+
+def ast_operator_sequence(expression):
+    """Return ordered list of function call operator names in an expression."""
+    if not isinstance(expression, str) or not expression.strip():
+        return []
+    try:
+        ast = Parser(tokenize(expression)).parse()
+    except ExpressionSyntaxError:
+        return []
+    calls = []
+
+    def _collect(node):
+        if node[0] == "call":
+            calls.append(node[1].lower())
+
+    _walk(ast, _collect)
+    return calls
+
+
 def _walk(node, callback):
     callback(node)
     kind = node[0]
@@ -325,14 +399,16 @@ def validate_expression(
     operator_index,
     *,
     field_count_rule=None,
+    max_operators=None,
 ):
     """Validate an expression against the local field/operator catalogues.
 
-    ``field_count_rule`` is opt-in for backward compatibility with archived
-    Phase 1 expressions. Phase 2 generation, candidate preparation and the
-    configured simulation queue pass ``"2_or_3"`` so expressions must use
-    exactly two or three distinct data fields. Duplicate references to the
-    same field count once because fields are collected into a set.
+    ``field_count_rule`` enforces distinct data-field count (e.g. ``"2_or_3"``).
+    ``max_operators`` enforces the maximum count of verified BRAIN function
+    operators in the AST (default ``None`` for backward compatibility with
+    archived expressions; strict callers pass ``8``). Raw arithmetic symbols
+    (``+``, ``-``, ``*``, ``/``) are syntax aliases and are NOT counted as
+    BRAIN function operators against ``max_operators``.
     """
     original = expression
     errors = []
@@ -350,12 +426,16 @@ def validate_expression(
 
     fingerprint = expression_fingerprint(original)
     count_rule = _parse_field_count_rule(field_count_rule)
+    op_limit = int(max_operators) if max_operators is not None else None
 
     if not isinstance(original, str) or not original.strip():
         return {
             "valid": False,
+            "validation_result": "invalid",
+            "rejection_reason": "Expression must not be empty.",
             "expression": original,
             "fingerprint": fingerprint,
+            "canonical_ast_fingerprint": canonical_ast_fingerprint(original),
             "errors": [{
                 "code": "empty_expression",
                 "message": "Expression must not be empty.",
@@ -365,7 +445,11 @@ def validate_expression(
             "function_operators": [],
             "symbol_operators": [],
             "operator_count": 0,
+            "unique_operator_count": 0,
+            "symbol_operator_count": 0,
             "operator_usage_count": 0,
+            "max_operators": op_limit,
+            "operator_limit_compliant": True,
             "operator_families": {},
             "unknown_operators": [],
             "fields": [],
@@ -385,8 +469,11 @@ def validate_expression(
     except ExpressionSyntaxError as exc:
         return {
             "valid": False,
+            "validation_result": "invalid",
+            "rejection_reason": exc.message,
             "expression": original,
             "fingerprint": fingerprint,
+            "canonical_ast_fingerprint": canonical_ast_fingerprint(original),
             "errors": [{
                 "code": "syntax_error",
                 "message": exc.message,
@@ -397,7 +484,11 @@ def validate_expression(
             "function_operators": [],
             "symbol_operators": [],
             "operator_count": 0,
+            "unique_operator_count": 0,
+            "symbol_operator_count": 0,
             "operator_usage_count": 0,
+            "max_operators": op_limit,
+            "operator_limit_compliant": True,
             "operator_families": {},
             "unknown_operators": [],
             "fields": [],
@@ -629,7 +720,26 @@ def validate_expression(
     all_operators = sorted(
         set(function_operators) | set(symbol_operators)
     )
-    operator_usage_count = len(function_operators) + len(symbol_operators)
+    # Strictly count verified BRAIN operator function calls in the AST.
+    # Raw infix arithmetic/logical symbols (+, -, *, /, <, >, etc.) are
+    # syntax aliases and are NOT counted against max_operators.
+    brain_operator_count = len(function_operators)
+    unique_operator_count = len(set(function_operators))
+    symbol_operator_count = len(symbol_operators)
+    operator_usage_count = brain_operator_count + symbol_operator_count
+
+    operator_limit_compliant = True
+    if op_limit is not None and brain_operator_count > op_limit:
+        operator_limit_compliant = False
+        errors.append({
+            "code": "operator_limit_exceeded",
+            "message": (
+                f"Expression contains {brain_operator_count} BRAIN operator "
+                f"calls, exceeding maximum allowed ({op_limit})."
+            ),
+            "operator_count": brain_operator_count,
+            "max_operators": op_limit,
+        })
 
     distinct_field_count = len(fields_used)
     field_count_compliant = True
@@ -674,19 +784,36 @@ def validate_expression(
             "compatibility": field.get("compatibility", []),
         })
 
+    canon_fp = hashlib.sha256(
+        b"ast:" + repr(_canonical_ast(ast)).encode("utf-8")
+    ).hexdigest()
+    is_valid = len(errors) == 0
+    rejection_reason = (
+        "; ".join(error["message"] for error in errors[:5])
+        if errors else None
+    )
+
     return {
-        "valid": len(errors) == 0,
+        "valid": is_valid,
+        "validation_result": "valid" if is_valid else "invalid",
+        "rejection_reason": rejection_reason,
         "expression": original,
         "normalized_expression": re.sub(r"\s+", "", original),
         "fingerprint": fingerprint,
+        "canonical_ast_fingerprint": canon_fp,
         "errors": errors,
         "warnings": warnings,
         "operators": all_operators,
         "function_operators": sorted(set(function_operators)),
         "symbol_operators": sorted(set(symbol_operators)),
         "unary_symbols": sorted(set(unary_symbols)),
-        "operator_count": len(all_operators),
+        "operator_count": brain_operator_count,
+        "brain_operator_count": brain_operator_count,
+        "unique_operator_count": unique_operator_count,
+        "symbol_operator_count": symbol_operator_count,
         "operator_usage_count": operator_usage_count,
+        "max_operators": op_limit,
+        "operator_limit_compliant": operator_limit_compliant,
         "operator_families": dict(sorted(operator_families.items())),
         "unknown_operators": sorted(unknown_operators),
         "fields": sorted(fields_used),

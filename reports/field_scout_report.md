@@ -1,6 +1,6 @@
 # Field Scout Report
 
-Generated: 2027-01-01T04:30:23.612376+00:00
+Generated: 2027-01-01T10:52:34.455942+00:00
 
 
 Scores rank metadata quality, research relevance, coverage and compatibility evidence. They are NOT alpha return predictions.

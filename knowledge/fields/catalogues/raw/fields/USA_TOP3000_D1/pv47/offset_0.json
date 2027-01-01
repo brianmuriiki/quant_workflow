@@ -1,0 +1,61 @@
+{
+  "count": 2,
+  "results": [
+    {
+      "id": "pv47_for_statssimple_only_spret",
+      "description": "Residual (specific/idiosyncratic) daily return for each Asia-region security from the UBER risk model, scaled as a fraction of 1 (e.g., 0.015 = +1.5%)",
+      "dataset": {
+        "id": "pv47",
+        "name": "Specific Return Dataset"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 226,
+      "alphaCount": 661,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv47_spret",
+      "description": "Daily specific (idiosyncratic) residual return from the UBER risk model for each US security; D1 (next-day) variant, values expressed in percentage terms (e.g., 1.5 means +1.5%)",
+      "dataset": {
+        "id": "pv47",
+        "name": "Specific Return Dataset"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 396,
+      "alphaCount": 892,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    }
+  ]
+}

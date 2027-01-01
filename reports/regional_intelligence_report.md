@@ -1,6 +1,6 @@
 # Regional Intelligence Report
 
-Generated: 2027-01-01T04:30:23.632136+00:00
+Generated: 2027-01-01T10:52:34.468166+00:00
 
 
 Evidence states distinguish verified API/metadata observations from metadata-only, unchecked, unsupported and temporarily unavailable regions. Absence of evidence is not proof of unsupported status.
@@ -15,7 +15,7 @@ Evidence states distinguish verified API/metadata observations from metadata-onl
 | Region | Status | Evidence level | Universes | Sources |
 | --- | --- | --- | --- | --- |
 | CHN | verified | authenticated_simulation_options | TOP2000U D0,1 (ds=75, fields=1052) | authenticated_options_schema, category_metadata, compatibility, dataset, field |
-| ASI | verified | authenticated_simulation_options | MINVOL10M D1 (ds=158, fields=0); MINVOL1M D1 (ds=158, fields=6); TOP500 D1 (ds=158, fields=0) | authenticated_options_schema, category_metadata, compatibility, field |
+| ASI | verified | authenticated_simulation_options | MINVOL10M D1 (ds=158, fields=0); MINVOL1M D1 (ds=158, fields=751); TOP500 D1 (ds=158, fields=0) | authenticated_options_schema, category_metadata, compatibility, dataset, field |
 | USA | verified | authenticated_simulation_options | TOP1000 D0,1 (ds=0, fields=0); TOP200 D0,1 (ds=0, fields=0); TOP2000 D0,1 (ds=0, fields=0); TOP3000 D0,1 (ds=0, fields=0); TOP500 D0,1 (ds=0, fields=0); TOPSP500 D0,1 (ds=0, fields=0) | authenticated_options_schema, category_metadata |
 | GLB | verified | authenticated_simulation_options | MINVOL10M D1 (ds=0, fields=0); MINVOL1M D1 (ds=0, fields=0); TOP3000 D1 (ds=0, fields=0); TOPDIV3000 D1 (ds=0, fields=0) | authenticated_options_schema, category_metadata |
 | GBR | verified | authenticated_simulation_options | TOP700 D0,1 (ds=0, fields=0) | authenticated_options_schema, category_metadata |

@@ -1,0 +1,831 @@
+{
+  "count": 105,
+  "results": [
+    {
+      "id": "average_negative_sentiment_score_1",
+      "description": "Average (mean) negative sentiment score across all mapped Dow Jones Newswires stories for the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 10,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_negative_sentiment_score_2",
+      "description": "Average (mean) negative sentiment polarity score across Dow Jones Newswires stories linked to the stock on that day (GLOBAL, variant 2, D1)",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 11,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_negative_sentiment_score_3",
+      "description": "Mean negative polarity score across Dow Jones Newswires stories linked to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 32,
+      "alphaCount": 46,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_negative_sentiment_score_4",
+      "description": "Mean negative sentiment (polarity) score across stories mapped to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 7,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_negative_sentiment_score_5",
+      "description": "Average negative sentiment score (0–1) across Dow Jones Newswires stories linked to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_neutral_sentiment_score_1",
+      "description": "Average (mean) neutral sentiment score across all mapped Dow Jones Newswires stories for the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_neutral_sentiment_score_2",
+      "description": "Average (mean) neutral sentiment polarity score across Dow Jones Newswires stories linked to the stock on that day (GLOBAL, variant 2, D1)",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 6,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_neutral_sentiment_score_3",
+      "description": "Mean neutral polarity score across Dow Jones Newswires stories linked to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_neutral_sentiment_score_4",
+      "description": "Mean neutral sentiment (polarity) score across stories mapped to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_neutral_sentiment_score_5",
+      "description": "Average neutral sentiment score (0–1) across Dow Jones Newswires stories linked to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_positive_sentiment_score_1",
+      "description": "Average (mean) positive sentiment score across all mapped Dow Jones Newswires stories for the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 9,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_positive_sentiment_score_2",
+      "description": "Average (mean) positive sentiment polarity score across Dow Jones Newswires stories linked to the stock on that day (GLOBAL, variant 2, D1)",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 11,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_positive_sentiment_score_3",
+      "description": "Mean positive polarity score across Dow Jones Newswires stories linked to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 29,
+      "alphaCount": 40,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_positive_sentiment_score_4",
+      "description": "Mean positive sentiment (polarity) score across stories mapped to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 6,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_positive_sentiment_score_5",
+      "description": "Average positive sentiment score (0–1) across Dow Jones Newswires stories linked to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_negative_sentiment_1",
+      "description": "Lower 95% confidence bound for the daily mean negative sentiment score (polarity in [0,1]) across Dow Jones Newswires stories linked to the stock",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_negative_sentiment_2",
+      "description": "Lower 95% confidence bound for the mean negative sentiment polarity score for the stock on that day (GLOBAL, variant 2, D1)",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_negative_sentiment_3",
+      "description": "Lower 95% confidence bound for the mean negative polarity score for the stock that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_negative_sentiment_4",
+      "description": "Lower bound of the 95% confidence interval for the mean negative sentiment (polarity) score across stories mapped to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_negative_sentiment_5",
+      "description": "Lower 95% confidence bound for the mean negative sentiment score (0–1) for a given stock and day, computed from Dow Jones Newswires stories linked to the stock",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_neutral_sentiment_1",
+      "description": "Lower 95% confidence bound for the daily mean neutral sentiment score (polarity in [0,1]) across Dow Jones Newswires stories linked to the stock",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_neutral_sentiment_2",
+      "description": "Lower 95% confidence bound for the mean neutral sentiment polarity score for the stock on that day (GLOBAL, variant 2, D1)",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_neutral_sentiment_3",
+      "description": "Lower 95% confidence bound for the mean neutral polarity score for the stock that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_neutral_sentiment_4",
+      "description": "Lower bound of the 95% confidence interval for the mean neutral sentiment (polarity) score across stories mapped to the stock on that day",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "lower_confidence_neutral_sentiment_5",
+      "description": "Lower 95% confidence bound for the mean neutral sentiment score (0–1) for a given stock and day, computed from Dow Jones Newswires stories linked to the stock",
+      "dataset": {
+        "id": "finnews_nlp_scores",
+        "name": "Transformer Based Financial News Scores"
+      },
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9001,
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

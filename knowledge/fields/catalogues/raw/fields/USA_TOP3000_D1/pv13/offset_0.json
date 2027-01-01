@@ -1,0 +1,696 @@
+{
+  "count": 165,
+  "results": [
+    {
+      "id": "primary_sector_focused_company_count",
+      "description": "Number of companies primarily focused in a given sector.",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.3508,
+      "userCount": 338,
+      "alphaCount": 437,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "pv13_1l_scibr",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9385,
+      "userCount": 1752,
+      "alphaCount": 3831,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2024-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_2l_scibr",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9385,
+      "userCount": 259,
+      "alphaCount": 453,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2024-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_3l_scibr",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9385,
+      "userCount": 980,
+      "alphaCount": 1742,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2024-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_4l_scibr",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9385,
+      "userCount": 576,
+      "alphaCount": 842,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2024-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_5l_scibr",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9385,
+      "userCount": 735,
+      "alphaCount": 1116,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2024-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_6l_scibr",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9385,
+      "userCount": 542,
+      "alphaCount": 858,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2024-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_com_page_rank",
+      "description": "the PageRank of competitors",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9051,
+      "userCount": 2066,
+      "alphaCount": 3696,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_com_rk_au",
+      "description": "the HITS authority score of competitors",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9051,
+      "userCount": 2116,
+      "alphaCount": 3899,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_custretsig_retsig",
+      "description": "Sign of customer return",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9276,
+      "userCount": 2883,
+      "alphaCount": 7215,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2024-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_di_5l",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 0.8261,
+      "coverage": 1.0,
+      "userCount": 15,
+      "alphaCount": 18,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "pv13_di_6l",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 0.8261,
+      "coverage": 1.0,
+      "userCount": 15,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "pv13_h2_min2_1k_sector",
+      "description": "Grouping fields for top 1000",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.3681,
+      "userCount": 1227,
+      "alphaCount": 2228,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h2_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 1.0,
+      "userCount": 1560,
+      "alphaCount": 3335,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h_f1_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9989,
+      "userCount": 1686,
+      "alphaCount": 5596,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h_f3_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9989,
+      "userCount": 301,
+      "alphaCount": 878,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h_min10_all_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.9995,
+      "userCount": 289,
+      "alphaCount": 963,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h_min10_top3000_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 1.0,
+      "userCount": 447,
+      "alphaCount": 1184,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h_min20_top3000_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 1.0,
+      "userCount": 415,
+      "alphaCount": 1256,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h_min22_1000_sector",
+      "description": "Grouping fields for top 1000",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.3673,
+      "userCount": 565,
+      "alphaCount": 1266,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": true
+    },
+    {
+      "id": "pv13_h_min24_500_sector",
+      "description": "Grouping fields for top 500",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.186,
+      "userCount": 582,
+      "alphaCount": 983,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": true
+    },
+    {
+      "id": "pv13_h_min2_3000_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 1.0,
+      "userCount": 5299,
+      "alphaCount": 23954,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h_min2_focused_pureplay_3000_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 1.0,
+      "userCount": 2831,
+      "alphaCount": 12738,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    },
+    {
+      "id": "pv13_h_min2_focused_sector",
+      "description": "Grouping fields for top 200",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 0.1832,
+      "userCount": 930,
+      "alphaCount": 1650,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": true
+    },
+    {
+      "id": "pv13_h_min30_3000_mapped_sector",
+      "description": "grouping fields",
+      "dataset": {
+        "id": "pv13",
+        "name": "Relationship Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-relationship",
+        "name": "Relationship"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "coverage": 1.0,
+      "userCount": 195,
+      "alphaCount": 572,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-08-01",
+      "underutilized": false
+    }
+  ]
+}

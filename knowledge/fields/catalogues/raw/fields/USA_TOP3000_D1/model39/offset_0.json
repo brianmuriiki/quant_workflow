@@ -1,0 +1,747 @@
+{
+  "count": 40,
+  "results": [
+    {
+      "id": "global_price_momentum_percentile",
+      "description": "Floating-point global percentile rank (1–100) based on the Price Momentum model, where higher values indicate more attractive momentum",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_price_momentum_percentile_2",
+      "description": "The current global 1-100 percentile rank of the security based on the Price Momentum Model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 7,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_price_momentum_percentile_3",
+      "description": "Global percentile rank (1–100) of the security based on the Price Momentum model; higher values indicate stronger momentum relative to the global universe",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_value_momentum_rank",
+      "description": "The current global 1-100 percentile rank of the security based on the Value-Momentum Model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9662,
+      "userCount": 54,
+      "alphaCount": 74,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_value_momentum_rank_float",
+      "description": "Float (non-integer) value of the global 1-100 percentile rank for the Value-Momentum Model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9662,
+      "userCount": 37,
+      "alphaCount": 54,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_value_momentum_rank_float_2",
+      "description": "Float 0–100 percentile rank of the Value-Momentum composite within the global universe",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9662,
+      "userCount": 8,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_price_momentum_score",
+      "description": "A percentile rank that reflects only the industry aspect of the Price Momentum Model. Scores of 100 indicate the highest rated stocks; scores of 1 indicate the lowest rated stocks.",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9703,
+      "userCount": 16,
+      "alphaCount": 17,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_price_momentum_score_2",
+      "description": "A percentile rank reflecting only the industry aspect of the Price Momentum Model; scores of 100 indicate the highest rated stocks and 1 the lowest",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9703,
+      "userCount": 13,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_price_momentum_score_3",
+      "description": "Percentile rank (1–100) reflecting only the industry-relative component of the Price Momentum model; 100 indicates strongest momentum and 1 the weakest within the industry",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9703,
+      "userCount": 12,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_value_momentum_rank",
+      "description": "The current industry 1-100 percentile rank of the security based on the Value-Momentum Model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9645,
+      "userCount": 32,
+      "alphaCount": 45,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_value_momentum_rank_float",
+      "description": "Float (non-integer) value of the industry 1-100 percentile rank for the Value-Momentum Model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9645,
+      "userCount": 22,
+      "alphaCount": 51,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "industry_value_momentum_rank_float_2",
+      "description": "Float 0–100 percentile rank of the Value-Momentum composite within the industry group",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9645,
+      "userCount": 5,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "long_term_price_momentum_score",
+      "description": "A percentile rank that reflects only the long term aspect of the Price Momentum Model. Scores of 100 indicate the highest rated stocks; scores of 1 indicate the lowest rated stocks.",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 4,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "long_term_price_momentum_score_2",
+      "description": "A percentile rank reflecting only the long term aspect of the Price Momentum Model; scores of 100 indicate the highest rated stocks and 1 the lowest",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 9,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "long_term_price_momentum_score_3",
+      "description": "Percentile rank (1–100) capturing only the long-term (~12 months) component of the Price Momentum model; 100 indicates strongest and 1 weakest",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 4,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl39_1_price_mo_global_rank",
+      "description": "Global-relative 1–100 percentile rank of the Price Momentum model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 34,
+      "alphaCount": 107,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl39_1_price_mo_industry_component",
+      "description": "Global 1–100 percentile rank of the industry price momentum component of the Price Momentum model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9703,
+      "userCount": 48,
+      "alphaCount": 148,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl39_1_price_mo_long_term_component",
+      "description": "Global 1–100 percentile rank of the long-term price momentum component of the Price Momentum model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 18,
+      "alphaCount": 47,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl39_1_price_mo_mid_term_component",
+      "description": "Global 1–100 percentile rank of the mid-term price momentum component of the Price Momentum model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9704,
+      "userCount": 42,
+      "alphaCount": 137,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl39_1_price_mo_region_rank",
+      "description": "Region-relative 1–100 percentile rank of the Price Momentum model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9492,
+      "userCount": 17,
+      "alphaCount": 43,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl39_1_price_mo_short_term_component",
+      "description": "Global 1–100 percentile rank of the short-term price momentum component of the Price Momentum model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9712,
+      "userCount": 91,
+      "alphaCount": 263,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl39_1_val_mo_global_rank",
+      "description": "Global-relative 1–100 percentile rank of the Val-Mo model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9662,
+      "userCount": 52,
+      "alphaCount": 182,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl39_1_val_mo_industry_rank",
+      "description": "Industry-relative 1–100 percentile rank of the Val-Mo model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9645,
+      "userCount": 45,
+      "alphaCount": 132,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl39_1_val_mo_region_rank",
+      "description": "Region-relative 1–100 percentile rank of the Val-Mo model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9662,
+      "userCount": 58,
+      "alphaCount": 201,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl39_1_val_mo_sector_rank",
+      "description": "Sector-relative 1–100 percentile rank of the Val-Mo model",
+      "dataset": {
+        "id": "model39",
+        "name": "Valuation Momentum Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-valuation-models",
+        "name": "Valuation Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9662,
+      "userCount": 47,
+      "alphaCount": 142,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    }
+  ]
+}

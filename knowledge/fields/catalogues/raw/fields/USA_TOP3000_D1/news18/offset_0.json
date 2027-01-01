@@ -1,0 +1,735 @@
+{
+  "count": 121,
+  "results": [
+    {
+      "id": "composite_sentiment_score_2",
+      "description": "A combined sentiment score for a news story using multiple analysis techniques.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 133,
+      "alphaCount": 192,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "corporate_action_sentiment",
+      "description": "A sentiment score for news stories about corporate action announcements.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 107,
+      "alphaCount": 204,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "earnings_evaluation_sentiment",
+      "description": "A sentiment score for news stories about earnings evaluations.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 111,
+      "alphaCount": 258,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "editorial_commentary_sentiment_2",
+      "description": "A sentiment score for short commentary and editorials on equity markets.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 63,
+      "alphaCount": 131,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "entity_country_iso_code_4",
+      "description": "The two-letter ISO code representing the country associated with the entity.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 128,
+      "alphaCount": 151,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "equity_sentiment_score",
+      "description": "A sentiment score indicating the tone of news about global equities.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 100,
+      "alphaCount": 178,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "event_end_date_utc",
+      "description": "The UTC date when the event concludes.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.842,
+      "userCount": 212,
+      "alphaCount": 278,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "event_end_date_utc_fast_d1",
+      "description": "The UTC date when the event concludes.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9496,
+      "userCount": 308,
+      "alphaCount": 429,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "event_end_time_utc",
+      "description": "The UTC timestamp when the event concludes.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9507,
+      "userCount": 34,
+      "alphaCount": 39,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "event_novelty_score_2",
+      "description": "A score indicating how new or unique a news event is within a 24-hour window.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 79,
+      "alphaCount": 132,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "event_sentiment_score",
+      "description": "A granular score representing the sentiment of a news event.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 78,
+      "alphaCount": 125,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "event_start_date_utc",
+      "description": "The UTC date when the event begins.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9507,
+      "userCount": 236,
+      "alphaCount": 295,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "event_start_time_utc",
+      "description": "The UTC timestamp when the event begins.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.842,
+      "userCount": 35,
+      "alphaCount": 72,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "event_start_time_utc_fast_d1",
+      "description": "The UTC timestamp when the event begins.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.0,
+      "coverage": 0.8403,
+      "userCount": 64,
+      "alphaCount": 88,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_event_novelty_score_2",
+      "description": "A score indicating how novel an event is across all news providers within a 24-hour window.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 55,
+      "alphaCount": 102,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "global_novelty_chain_elapsed_ms",
+      "description": "Milliseconds elapsed between the first and current event in a global novelty chain.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 185,
+      "alphaCount": 205,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_composite_sentiment_score",
+      "description": "The average composite sentiment score for news stories.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 367,
+      "alphaCount": 569,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_corporate_action_sentiment",
+      "description": "The average sentiment score for news about corporate action announcements.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 164,
+      "alphaCount": 415,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_earnings_evaluation_sentiment",
+      "description": "The average sentiment score for earnings evaluation news stories.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 277,
+      "alphaCount": 657,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_editorial_commentary_sentiment",
+      "description": "The average sentiment score for editorials and commentary on equity markets.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 173,
+      "alphaCount": 259,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_entity_relevance_score",
+      "description": "The average relevance score indicating how central an entity is to news stories.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 159,
+      "alphaCount": 272,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_equity_sentiment_score",
+      "description": "The average sentiment score for news about global equities.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 257,
+      "alphaCount": 441,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_event_novelty_score",
+      "description": "The average novelty score for events over a specified period.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 194,
+      "alphaCount": 501,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_event_sentiment_score",
+      "description": "The average sentiment score for events over a specified period.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 157,
+      "alphaCount": 327,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_merger_acquisition_sentiment",
+      "description": "The average sentiment score for news about mergers, acquisitions, and takeovers.",
+      "dataset": {
+        "id": "news18",
+        "name": "Ravenpack News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news-sentiment",
+        "name": "News Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 296,
+      "alphaCount": 610,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

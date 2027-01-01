@@ -1,0 +1,843 @@
+{
+  "count": 110,
+  "results": [
+    {
+      "id": "daily_option_contracts_traded",
+      "description": "Total number of option contracts traded in a day.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9422,
+      "userCount": 6,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_2",
+      "description": "Total number of option contracts traded in a day.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8375,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_3",
+      "description": "Trailing 5-day notional option trading volume in USD, used for liquidity gating",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.855,
+      "userCount": 2,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_365",
+      "description": "Trailing 5-day actual option notional volume in USD used for liquidity gating",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8043,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_4",
+      "description": "Trailing 5-day, as-of-date notional option volume in USD used for liquidity gating",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8135,
+      "userCount": 1,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_5",
+      "description": "Total number of option contracts traded in a day.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9329,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_6",
+      "description": "Total number of option contracts traded in a day.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9498,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_7",
+      "description": "Total number of option contracts traded in a day.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9581,
+      "userCount": 8,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_8",
+      "description": "Total number of option contracts traded in a day.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9538,
+      "userCount": 1,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_option_contracts_traded_9",
+      "description": "Trailing 5-day as-of-date total notional option trading volume, used for liquidity assessment at 91-day horizon",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8365,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change",
+      "description": "Estimated downward price move using a log-normal model.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.79,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_10",
+      "description": "Model-implied expected down-move in USD over 365-day horizon based on lognormal distribution",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.804,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_2",
+      "description": "Model-implied downward absolute price move (lognormal, always negative/tail) over a 60-day horizon",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8372,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_3",
+      "description": "Model-implied expected downward price move (lognormal distribution, down tail) over the 30-day horizon in absolute USD terms",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8548,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_4",
+      "description": "Model-implied lognormal expected downward absolute price move in USD over the 182-day horizon",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8132,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_5",
+      "description": "Estimated downward price move using a log-normal model.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.2503,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_6",
+      "description": "Estimated downward price move using a log-normal model.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9327,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_7",
+      "description": "Estimated downward price move using a log-normal model.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9501,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_8",
+      "description": "Estimated downward price move using a log-normal model.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9216,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_expected_change_9",
+      "description": "Lognormal model-implied expected absolute down-move in USD over 91 days",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8362,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_move_percent",
+      "description": "Expected downward move as percent of price using log-normal model.",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.79,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_move_percent_2",
+      "description": "Model-implied expected downward price move over 60 days as a percentage of the current stock price",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8372,
+      "userCount": 4,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_move_percent_3",
+      "description": "Percent of spot price representing the model-implied expected downward price move over a 30-day horizon for US stocks, based on a lognormal model",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8548,
+      "userCount": 4,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_move_percent_365",
+      "description": "Model-implied expected down-move as a percentage of spot price over 365-day horizon",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.804,
+      "userCount": 3,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "downward_lognorm_move_percent_4",
+      "description": "Percent of spot representing model-implied lognormal downward expected move over the 182-day horizon",
+      "dataset": {
+        "id": "expected_move",
+        "name": "Equity Expected Move Metrics"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-volatility-models",
+        "name": "Volatility Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8132,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

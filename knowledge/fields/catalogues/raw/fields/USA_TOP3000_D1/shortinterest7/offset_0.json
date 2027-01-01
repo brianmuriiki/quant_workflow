@@ -1,0 +1,453 @@
+{
+  "count": 16,
+  "results": [
+    {
+      "id": "shrt7_combo_age",
+      "description": "Normalized average age in days of loans",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9763,
+      "userCount": 62,
+      "alphaCount": 204,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_crossdeltaactivity",
+      "description": "Normalized cross-sectional difference in units, tickets, and utilization between overnight and standard contracts",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9762,
+      "userCount": 31,
+      "alphaCount": 200,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_deltaactivity",
+      "description": "Normalized time series difference in units, tickets, and utilization of contracts",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9732,
+      "userCount": 66,
+      "alphaCount": 243,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_deltacrossdelta",
+      "description": "Normalized cross-sectional difference in units, tickets, and utilization between loans",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9759,
+      "userCount": 83,
+      "alphaCount": 316,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_deltarate",
+      "description": "Normalized time series difference in loan rate of contracts",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9742,
+      "userCount": 59,
+      "alphaCount": 183,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_loanrate1",
+      "description": "Normalized aggregated loan cash collateral rate",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9761,
+      "userCount": 108,
+      "alphaCount": 311,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_loanrate2",
+      "description": "Normalized aggregated loan non-cash collateral rate",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9763,
+      "userCount": 59,
+      "alphaCount": 174,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_ltdelta",
+      "description": "Normalized long-term difference in units, tickets, and utilization between overnight and standard contracts",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9673,
+      "userCount": 55,
+      "alphaCount": 157,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_tickets",
+      "description": "Normalized aggregation for ticket data",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9763,
+      "userCount": 65,
+      "alphaCount": 170,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_utilisation",
+      "description": "Normalized utilization data",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9684,
+      "userCount": 88,
+      "alphaCount": 240,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_combo_utilisation_x_rate",
+      "description": "Normalized aggregation of utilization multiplied by loan rate",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9684,
+      "userCount": 86,
+      "alphaCount": 224,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_gvkey",
+      "description": "main company identifier",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9782,
+      "userCount": 40,
+      "alphaCount": 79,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_isin",
+      "description": "ISIN security identifier",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9782,
+      "userCount": 33,
+      "alphaCount": 88,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_shortlasso1d",
+      "description": "Model score using current day's data",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 113,
+      "alphaCount": 262,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_shortlasso30d",
+      "description": "Model score using last 30 days of data",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 160,
+      "alphaCount": 655,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "shrt7_shortlasso92d",
+      "description": "Model score using last 92 days of data",
+      "dataset": {
+        "id": "shortinterest7",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 195,
+      "alphaCount": 520,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    }
+  ]
+}

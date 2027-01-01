@@ -1,0 +1,723 @@
+{
+  "count": 32,
+  "results": [
+    {
+      "id": "credit_risk_coverage_score",
+      "description": "Numeric component score for coverage (e.g., interest coverage); higher indicates stronger ability to service obligations",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 8,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "credit_risk_growth_score",
+      "description": "Numeric component score for growth/stability factors used in the SmartRatios model; higher indicates a stronger growth profile supportive of credit quality",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 9,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "credit_risk_leverage_score",
+      "description": "Percentile score reflecting leverage factors in credit risk assessment.",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 19,
+      "alphaCount": 20,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "credit_risk_liquidity_score",
+      "description": "Numeric component score for liquidity factors; higher indicates stronger liquidity and financial flexibility",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 10,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "credit_risk_profitability_score",
+      "description": "Numeric component score for profitability factors; higher indicates stronger profitability",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 9,
+      "alphaCount": 11,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "creditworthiness_letter_rating_numeric",
+      "description": "Continuous implied rating score mapped from the SmartRatios default probability; higher values indicate lower 1-year default risk",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 10,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "default_risk_country_percentile_2",
+      "description": "Float percentile rank (0–100) of financial health within the company’s country; higher is better/safer",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 7,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "default_risk_global_percentile_2",
+      "description": "Float percentile rank (0–100) of financial health relative to global peers; higher is better/safer",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 7,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "default_risk_industry_percentile_2",
+      "description": "Float percentile rank (0–100) of financial health within the TRBC industry; higher is better/safer",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 9,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "default_risk_region_percentile_2",
+      "description": "Float percentile rank (0–100) of financial health within the company’s region; higher is better/safer",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 6,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "default_risk_sector_percentile_2",
+      "description": "Float percentile rank (0–100) of financial health within the TRBC sector; higher is better/safer",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl36_index_rating",
+      "description": "Financial health rating",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8195,
+      "userCount": 86,
+      "alphaCount": 636,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_country_rank",
+      "description": "Financial health rank in this country",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8124,
+      "userCount": 14,
+      "alphaCount": 63,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_coverage",
+      "description": "Financial health score: coverage",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8115,
+      "userCount": 14,
+      "alphaCount": 89,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_global_rank",
+      "description": "Financial health rank",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8124,
+      "userCount": 37,
+      "alphaCount": 121,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_growth",
+      "description": "Financial health score: growth",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8091,
+      "userCount": 25,
+      "alphaCount": 109,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_industr_rank",
+      "description": "Financial health rank in this industry",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8109,
+      "userCount": 19,
+      "alphaCount": 46,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_leverage",
+      "description": "Financial health score: leverage",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8124,
+      "userCount": 25,
+      "alphaCount": 86,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_liquidity",
+      "description": "Financial health score: liquidity",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8115,
+      "userCount": 21,
+      "alphaCount": 102,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_profitability",
+      "description": "Financial health score: profitability",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8124,
+      "userCount": 15,
+      "alphaCount": 53,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_region_rank",
+      "description": "Financial health rank in this region",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8124,
+      "userCount": 13,
+      "alphaCount": 34,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_sr_sector_rank",
+      "description": "Financial health rank in this sector",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.812,
+      "userCount": 11,
+      "alphaCount": 39,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_v14_sr_country_rank",
+      "description": "Integer percentile rank (1–100) of financial health within the company’s country; higher is better/safer",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 67,
+      "alphaCount": 546,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_v14_sr_coverage",
+      "description": "Component score for coverage; higher indicates better ability to meet debt service",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 79,
+      "alphaCount": 683,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "star_v14_sr_global_rank",
+      "description": "Integer percentile rank (1–100) of financial health relative to global peers; higher is better/safer",
+      "dataset": {
+        "id": "model36",
+        "name": "SmartRatios Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 77,
+      "alphaCount": 617,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    }
+  ]
+}

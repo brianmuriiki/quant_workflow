@@ -1,0 +1,807 @@
+{
+  "count": 875,
+  "results": [
+    {
+      "id": "actual_earnings_per_share_2",
+      "description": "Actual earnings per share value reported in the news",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.7121,
+      "userCount": 64,
+      "alphaCount": 90,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_per_share_3",
+      "description": "Actual Earnings Per Share value conveyed by the news release",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.4467,
+      "userCount": 12,
+      "alphaCount": 13,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_per_share_4",
+      "description": "Actual Earnings Per Share reported for day 1 in 'All Filter' module",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.8294,
+      "userCount": 61,
+      "alphaCount": 79,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_per_share_value",
+      "description": "Actual Earnings Per Share reported in the news release",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.8912,
+      "userCount": 44,
+      "alphaCount": 65,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_per_share_value_2_1555",
+      "description": "Actual Earnings Per Share value reported in the news",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.8865,
+      "userCount": 31,
+      "alphaCount": 65,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_earnings_per_share_value_afterhours",
+      "description": "The actual Earnings Per Share (EPS) value reported and mentioned in the news release",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.4467,
+      "userCount": 12,
+      "alphaCount": 13,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_eps_value",
+      "description": "Actual reported Earnings Per Share on Day 1",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.8294,
+      "userCount": 86,
+      "alphaCount": 205,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_eps_value_2",
+      "description": "The actual Earnings Per Share value released in the news event",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.7121,
+      "userCount": 70,
+      "alphaCount": 114,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "advantageous_position_flag",
+      "description": "Indicator of whether a long or short position would have been more favorable.",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 90,
+      "alphaCount": 137,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "advantageous_position_flag_pre_filter",
+      "description": "Indicator for whether a long (1), neutral (0), or short (-1) position would have been more advantageous, based on move after the news in session",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9427,
+      "userCount": 18,
+      "alphaCount": 26,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "after_hours_vwap_2",
+      "description": "Volume-Weighted Average Price after trade or post-market session on Day 1",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 33,
+      "alphaCount": 54,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "after_hours_vwap_value",
+      "description": "Post session volume weighted average price",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.3426,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "after_session_vwap",
+      "description": "Volume weighted average price in the post-session",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9664,
+      "userCount": 22,
+      "alphaCount": 28,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "afterhours_volume_weighted_avg_price",
+      "description": "Post-market Volume Weighted Average Price for the session",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 42,
+      "alphaCount": 58,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "aggregate_session_vwap_2",
+      "description": "Volume weighted average price for all sessions combined throughout the day",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.3533,
+      "userCount": 7,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "aggregate_sessions_vwap",
+      "description": "Volume Weighted Average Price across all periods in the session",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 115,
+      "alphaCount": 140,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "all_sessions_volume_weighted_avg_price",
+      "description": "Volume Weighted Average Price for all trades during the session",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.3552,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "all_sessions_vwap",
+      "description": "Volume Weighted Average Price calculated over all trades within the event window or current day (D1) for the \"All\" session",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 28,
+      "alphaCount": 33,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annual_dividend_percent",
+      "description": "Dividend yield percentage for the stock",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.4837,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annual_dividend_percent_2_1555",
+      "description": "Dividend yield percentage (annual dividend divided by stock price)",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.4808,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annual_dividend_percent_of_share_price",
+      "description": "Dividend yield percentage for Day 1 in the filter module",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.487,
+      "userCount": 11,
+      "alphaCount": 18,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annual_dividend_yield",
+      "description": "Dividend yield (annual dividend / stock price) for the security on Day 1",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.487,
+      "userCount": 4,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annual_dividend_yield_pct",
+      "description": "Dividend yield percentage for the stock in After Hours Day 1",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.4327,
+      "userCount": 8,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annual_dividend_yield_pct_2",
+      "description": "Dividend yield ratio (annual dividend divided by stock price, in percentage)",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.4327,
+      "userCount": 4,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annual_dividend_yield_percent",
+      "description": "Dividend yield percentage for the security on the session day",
+      "dataset": {
+        "id": "news12",
+        "name": "US News Data"
+      },
+      "category": {
+        "id": "news",
+        "name": "News"
+      },
+      "subcategory": {
+        "id": "news-news",
+        "name": "News"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.4315,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

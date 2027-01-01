@@ -1,0 +1,704 @@
+{
+  "count": 133,
+  "results": [
+    {
+      "id": "opt6_1000dorhv",
+      "description": "1000-day realized historical intraday volatility based on open-high-low-close prices",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 295,
+      "alphaCount": 834,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_10dorhv",
+      "description": "10-day realized historical intraday volatility based on open-high-low-close prices",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 103,
+      "alphaCount": 341,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_120dorhv",
+      "description": "120-day open-high-low-close realized historical volatility",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 139,
+      "alphaCount": 295,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_1dorhv",
+      "description": "The 1-day historical intraday volatility",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 80,
+      "alphaCount": 312,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_20div",
+      "description": "20-day interpolated implied at-the-money volatility (calendar day)",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.976,
+      "userCount": 96,
+      "alphaCount": 327,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_20dorhv",
+      "description": "20-day historical intraday volatility based on open-high-low-close prices",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 102,
+      "alphaCount": 427,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_252dorhv",
+      "description": "The 252-day historical intraday volatility",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 103,
+      "alphaCount": 260,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_2rtscf",
+      "description": "Goodness of fit metric for the 20-day volatility forecast compared to the actual future 20-day realized volatility",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 124,
+      "alphaCount": 424,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_30div",
+      "description": "The 20-day interpolated implied volatility.",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.976,
+      "userCount": 105,
+      "alphaCount": 379,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_500dorhv",
+      "description": "The 500-day historical intraday volatility",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 87,
+      "alphaCount": 264,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_5dorhv",
+      "description": "5-day historical realized volatility using open-high-low-close prices",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 60,
+      "alphaCount": 331,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_60div",
+      "description": "Interpolated implied volatility for a 60-day expiry",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9759,
+      "userCount": 106,
+      "alphaCount": 221,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_60dorhv",
+      "description": "The 60-day historical intraday volatility",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 90,
+      "alphaCount": 422,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_90div",
+      "description": "90-day interpolated implied volatility",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9758,
+      "userCount": 83,
+      "alphaCount": 173,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_90dorhv",
+      "description": "The 90-day historical intraday volatility.",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 69,
+      "alphaCount": 137,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_absavgernmv",
+      "description": "Average percentage absolute stock price move associated with the next earnings announcement",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.7996,
+      "coverage": 0.9817,
+      "userCount": 131,
+      "alphaCount": 672,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_am002vi",
+      "description": "The 200-day moving average of the vendor 20-day ex-earn implied volatility.",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9778,
+      "userCount": 70,
+      "alphaCount": 277,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_asset_type",
+      "description": "Classification of stock type indicating easy-to-borrow, hard-to-borrow, dividend paying status, or security type such as ETF or index using predefined codes",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9781,
+      "userCount": 53,
+      "alphaCount": 154,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_bestetf",
+      "description": "The closest SPDR Sector ETF (default to SPY or RUT if none).",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.834,
+      "userCount": 76,
+      "alphaCount": 221,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_beta1m",
+      "description": "Short term price beta with SPY for 30 calendar days",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.7996,
+      "coverage": 0.9817,
+      "userCount": 81,
+      "alphaCount": 347,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_beta1y",
+      "description": "One-year price beta measuring sensitivity to market movements over 365 calendar days",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.7996,
+      "coverage": 0.9817,
+      "userCount": 108,
+      "alphaCount": 245,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_correletf1m",
+      "description": "Vendor 30-day implied volatility ex-earnings correlation with the best ETF 30-day IV over the last month.",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.7996,
+      "coverage": 0.9817,
+      "userCount": 64,
+      "alphaCount": 172,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_correletf1y",
+      "description": "One-year rolling correlation between vendor 30-day implied volatility excluding earnings of the asset and the SPDR sector ETF 30-day implied volatility",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.7996,
+      "coverage": 0.9817,
+      "userCount": 114,
+      "alphaCount": 316,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_correlspy1m",
+      "description": "Vendor 30-day implied volatility ex-earnings correlation with SPY one month.",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.7996,
+      "coverage": 0.9817,
+      "userCount": 67,
+      "alphaCount": 276,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "opt6_correlspy1y",
+      "description": "One-year correlation of 30-day ex-earnings implied volatility of the asset with that of SPY",
+      "dataset": {
+        "id": "option6",
+        "name": "Forecasted Volatility for Equity Options"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-volatility",
+        "name": "Option Volatility"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.7996,
+      "coverage": 0.9817,
+      "userCount": 125,
+      "alphaCount": 290,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "count": 2,
+  "results": [
+    {
+      "id": "imb5_mktcap",
+      "description": "Market capitalization of security in regional currency units",
+      "dataset": {
+        "id": "imbalance5",
+        "name": "Oil Price Resilience Scores"
+      },
+      "category": {
+        "id": "imbalance",
+        "name": "Imbalance"
+      },
+      "subcategory": {
+        "id": "imbalance-imbalance-models",
+        "name": "Imbalance Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8669,
+      "userCount": 592,
+      "alphaCount": 1094,
+      "pyramidMultiplier": 1.0,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "imb5_score",
+      "description": "SHIELD-OIL composite score (0-1) indicating resilience/advantage in oil shock regimes",
+      "dataset": {
+        "id": "imbalance5",
+        "name": "Oil Price Resilience Scores"
+      },
+      "category": {
+        "id": "imbalance",
+        "name": "Imbalance"
+      },
+      "subcategory": {
+        "id": "imbalance-imbalance-models",
+        "name": "Imbalance Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8669,
+      "userCount": 1631,
+      "alphaCount": 4481,
+      "pyramidMultiplier": 1.0,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    }
+  ]
+}

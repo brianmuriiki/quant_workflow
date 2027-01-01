@@ -1,0 +1,106 @@
+project:
+  name: brain-research-intelligence-system
+  timezone: Africa/Nairobi
+  dry_run: true
+profiles:
+  CHN:
+    region: CHN
+    universe: TOP2000U
+    delay: 1
+    research_tracks: [fundamental, analyst_estimates, valuation, predictive_models, technical_price_volume, alternative_data]
+  ASI:
+    region: ASI
+    universe: TOP500
+    delay: 1
+    research_tracks: [fundamental, analyst_estimates, valuation, predictive_models, technical_price_volume, alternative_data]
+regions:
+  requested:
+    - CHN
+    - ASI
+    - USA
+    - GLB
+    - GBR
+    - EUR
+    - TWN
+    - AMR
+    - HKG
+    - DEU
+    - IND
+    - ALL
+  aliases:
+    Twn: TWN
+  discovery:
+    simulation_options_endpoint: /simulations
+    probe_universes: [TOP3000, TOP2500, TOP2000U, TOP2000, TOP1000, TOP500, MINVOL1M, MINVOL10M, LARGE, MEDIUM, SMALL]
+    probe_delay: 1
+    max_429_retries: 2
+    backoff_seconds: [1, 2]
+alpha_generation:
+  min_distinct_fields: 2
+  max_distinct_fields: 3
+  require_two_or_three_fields: true
+  require_verified_compatibility: true
+  max_candidates_per_configuration: 8
+  forbid_duplicate_field_sets: true
+  default_decay: 5
+  default_neutralization: SUBINDUSTRY
+targets:
+  sharpe_aspiration: 3.0
+  fitness_aspiration: 2.0
+  turnover_min: 0.02
+  turnover_max: 0.35
+  self_correlation_max: 0.70
+  production_correlation_max: 0.65
+  note: Aspirational targets, not universal pass/fail gates.
+simulation_policy:
+  # Unattended autonomous research is explicitly authorized by the user.
+  # Alpha submission and live trading remain hard-disabled.
+  enabled: true
+  dry_run: false
+  require_human_approval: false
+  max_submissions_per_batch: 5
+  max_submissions_per_run: 5
+  max_submissions_per_day: 100
+  max_concurrent_simulations: 4
+  max_qualifying_alphas: 5
+  target_sharpe: 2.0
+  target_fitness: 1.0
+  allowed_distinct_field_counts: [2, 3]
+  require_validated_expression: true
+  require_compatible_fields: true
+  require_verified_fields: true
+  require_compatible_configuration: true
+  require_unique_fingerprint: true
+  prevent_duplicate_active_jobs: true
+  prevent_duplicate_submissions: true
+  require_two_or_three_fields: true
+  use_submission_unknown_state: true
+  automatic_monitoring: true
+  automatic_result_collection: true
+  automatic_research_feedback: true
+  allow_automatic_submission: true
+  allow_alpha_submission: false
+  allow_live_trading: false
+  polling_interval_seconds: 10
+  max_wait_seconds: 600
+autonomous:
+  enabled: true
+  poll_interval_seconds: 10
+  idle_sleep_seconds: 20
+  max_iterations: 0
+  max_consecutive_errors: 5
+  max_consecutive_rate_limits: 3
+  queued_candidate_buffer: 8
+  candidates_per_cycle: 4
+  max_submissions_per_iteration: 4
+  fair_scheduling: true
+  sync_enabled: true
+  sync_max_dataset_pages_per_configuration: 1
+  sync_max_field_pages_per_dataset: 1
+  sync_max_datasets_per_configuration: 2
+  sync_interval_seconds: 300
+  status_path: knowledge/autonomous/status.json
+  feedback_path: knowledge/autonomous/feedback.json
+  events_path: knowledge/autonomous/events.jsonl
+  lock_path: knowledge/autonomous/run.lock
+  seed: 20270101

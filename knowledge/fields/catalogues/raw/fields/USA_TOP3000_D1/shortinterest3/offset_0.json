@@ -1,0 +1,705 @@
+{
+  "count": 31,
+  "results": [
+    {
+      "id": "available_market_value_usd",
+      "description": "USD market value of the units reported as available to lend for this group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 67,
+      "alphaCount": 88,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "available_share_count",
+      "description": "Number of units (shares or par value) reported as available to lend for this group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 162,
+      "alphaCount": 289,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "average_loan_duration_days",
+      "description": "Weighted average age of loans in this group, measured in days",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 45,
+      "alphaCount": 63,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_loan_duration_days_main",
+      "description": "The weighted average age of loans in this primary key group, measured in days",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 31,
+      "alphaCount": 48,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "borrow_activity_score",
+      "description": "Demand score from 1 to 10 indicating how high the borrow demand is for the stock (1=low, 10=high), derived from outstanding/new loan fees, new loan volume, and utilization rates",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 97,
+      "alphaCount": 122,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loan_rate_volatility",
+      "description": "The standard deviation of loan rates for all transactions in this primary key group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 183,
+      "alphaCount": 251,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loan_rate_volatility_main",
+      "description": "Standard deviation of loan rates across transactions in this primary key group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 140,
+      "alphaCount": 207,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loan_utilization_ratio",
+      "description": "Ratio of shares on loan to shares available from lending programs for the security (Units divided by AvailableUnits), expressed as a fraction",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 231,
+      "alphaCount": 398,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loan_utilization_ratio_d1",
+      "description": "Share utilization ratio: aggregate shares on loan divided by shares available for lending for the security on the date, across all contract and collateral types",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 110,
+      "alphaCount": 171,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loaned_market_value_usd",
+      "description": "US dollar market value of the units lent in the transactions in this group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 28,
+      "alphaCount": 43,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loaned_market_value_usd_main",
+      "description": "USD market value of the units lent in transactions in this primary key group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 19,
+      "alphaCount": 30,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loaned_share_count",
+      "description": "Number of units (shares or par value) lent in the transactions in this group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 53,
+      "alphaCount": 82,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loaned_share_count_main",
+      "description": "Number of units (shares or par value) lent in transactions in this primary key group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 27,
+      "alphaCount": 53,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loaned_share_count_r2",
+      "description": "Number of units (shares or par value) lent in transactions that fall into this primary key group/rate-dispersion bin",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 18,
+      "alphaCount": 33,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loaned_share_count_r2_d1",
+      "description": "Number of units (shares or par value) lent in transactions that fall into this bin and key group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 16,
+      "alphaCount": 31,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "max_loan_rate",
+      "description": "The maximum loan rate among all transactions in this primary key group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 117,
+      "alphaCount": 177,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "max_loan_rate_main",
+      "description": "Maximum loan rate among transactions in this group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 122,
+      "alphaCount": 177,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mean_loan_rate",
+      "description": "The weighted average loan rate for all transactions in this primary key group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 270,
+      "alphaCount": 441,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "mean_loan_rate_main",
+      "description": "Weighted average loan rate for transactions in this group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 162,
+      "alphaCount": 245,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "min_loan_rate",
+      "description": "The minimum loan rate among all transactions in this primary key group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 149,
+      "alphaCount": 231,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "min_loan_rate_main",
+      "description": "Minimum loan rate among transactions in this group",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 173,
+      "alphaCount": 319,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": false
+    },
+    {
+      "id": "new_loaned_share_count",
+      "description": "Number of units (shares or par value) lent in new loans within this bin; a subset of Units",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 80,
+      "alphaCount": 116,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "new_loaned_share_count_d1",
+      "description": "Number of units (shares or par value) lent in new loans within this bin; subset of Units",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 41,
+      "alphaCount": 76,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "rate_bin_lower_limit",
+      "description": "Lower bound of the loan rate bin (in percent), defining the minimum rate included in this dispersion range",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 77,
+      "alphaCount": 100,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "rate_bin_lower_limit_d1",
+      "description": "Inclusive lower bound of the loan rate bin, expressed in percent (e.g., 1.23 = 1.23%)",
+      "dataset": {
+        "id": "shortinterest3",
+        "name": "Securities Lending Files Data"
+      },
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 53,
+      "alphaCount": 67,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

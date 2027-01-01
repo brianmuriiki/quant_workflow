@@ -1,7 +1,7 @@
 {
-  "last_sync": "2027-01-01T04:04:07.324199+00:00",
-  "network_discovery_enabled": true,
-  "network_requests": 1,
+  "last_sync": "2027-01-01T12:05:16.974731+00:00",
+  "network_discovery_enabled": false,
+  "network_requests": 0,
   "simulation_submission_enabled": false,
   "regions": [
     "CHN",
@@ -51,8 +51,8 @@
   ],
   "complete_catalogue": false,
   "catalogues": {
-    "field_count": 1058,
-    "dataset_count": 75,
+    "field_count": 2300,
+    "dataset_count": 344,
     "operator_count": 103,
     "category_count": 17
   }

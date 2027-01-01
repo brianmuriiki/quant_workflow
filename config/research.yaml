@@ -36,14 +36,42 @@ regions:
     max_429_retries: 2
     backoff_seconds: [1, 2]
 alpha_generation:
+  allowed_distinct_field_counts: [2, 3]
   min_distinct_fields: 2
   max_distinct_fields: 3
+  max_operators: 8
+  reject_invalid_field_count: true
+  reject_operator_limit_exceeded: true
+  enforce_ast_validation: true
+  enforce_before_simulation: true
   require_two_or_three_fields: true
   require_verified_compatibility: true
   max_candidates_per_configuration: 8
   forbid_duplicate_field_sets: true
   default_decay: 5
   default_neutralization: SUBINDUSTRY
+expression_validation:
+  count_unique_field_ids: true
+  use_verified_operator_catalogue: true
+  reject_unknown_operators: true
+  reject_unsupported_parameters: true
+  validate_all_generated_variants: true
+  validate_repaired_expressions: true
+  validate_cross_region_expressions: true
+  validate_region_agnostic_expressions: true
+hypothesis_optimization:
+  max_variations_per_hypothesis: 24
+  max_repairs_per_hypothesis: 12
+  max_cross_region_targets: 6
+  enable_cross_region_validation: true
+  enable_region_agnostic_validation: true
+  prioritize_underutilised_fields: true
+  novelty_min_score: 0.15
+  lookback_candidates: [5, 10, 20, 40, 60, 90, 120, 180, 250]
+  decay_candidates: [0, 2, 4, 5, 6, 8, 10, 12, 16]
+  truncation_candidates: [0.03, 0.05, 0.08]
+  registry_db_path: experiments/brain_research.db
+  reports_dir: reports
 targets:
   sharpe_aspiration: 3.0
   fitness_aspiration: 2.0
@@ -66,6 +94,8 @@ simulation_policy:
   target_sharpe: 2.2
   target_fitness: 1.0
   allowed_distinct_field_counts: [2, 3]
+  max_operators: 8
+  enforce_operator_limit: true
   require_validated_expression: true
   require_compatible_fields: true
   require_verified_fields: true

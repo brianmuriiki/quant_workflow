@@ -178,6 +178,13 @@ def synchronize(
                     region: {"status": status, "message": message}
                     for region in requested_regions
                 }
+    else:
+        cached_options = load_json("simulation_options")
+        if isinstance(cached_options, dict) and isinstance(
+            cached_options.get("parsed"), dict
+        ):
+            simulation_options = cached_options["parsed"]
+            discovery_source = "cached_authenticated_options_schema"
 
     report = regional.build_regional_intelligence(
         requested_regions,

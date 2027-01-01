@@ -1,0 +1,759 @@
+{
+  "count": 30,
+  "results": [
+    {
+      "id": "activity_change_aggregated_metric",
+      "description": "Aggregation of time-series changes in activity proxies including units, tickets, and utilization",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "aggregated_lending_contract_count",
+      "description": "Aggregated count/proxy of borrowing tickets (lending transactions)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 5,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "aggregated_loan_rate_cash_collateral",
+      "description": "Primary aggregated securities-lending borrow rate (annualized)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 7,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "aggregated_loan_rate_non_cash_collateral",
+      "description": "Aggregated secondary or alternative securities-lending borrow rate, monthly",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "average_contract_age_aggregated",
+      "description": "Aggregated average age of loans in days",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "cross_sectional_activity_difference_agg",
+      "description": "Aggregation for current differences between overnight contracts and standard contracts",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "cross_sectional_metric_difference_agg",
+      "description": "aggregation for cross-sectional differences in loan rates, age and tickets",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 4,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "daily_short_interest_model_score",
+      "description": "Machine-learning short crowding or squeeze risk score using the current day’s data (higher = higher risk)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6712,
+      "userCount": 7,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "loan_rate_change_aggregated_metric",
+      "description": "Aggregated time-series change in borrow/loan rates (e.g., day-over-day change)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "long_term_contract_difference_agg",
+      "description": "aggregation for long term differences between overnight contracts and standard contracts",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9967,
+      "userCount": 4,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl239_combo_age",
+      "description": "Normalized average age in days of outstanding loans",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 13,
+      "alphaCount": 17,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl239_combo_crossdeltaactivity",
+      "description": "Normalized cross-sectional measure of changes in activity (units, tickets, utilization) between overnight and standard contracts",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 10,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl239_combo_deltaactivity",
+      "description": "Normalized day-over-day time-series change in activity (units, tickets, utilization) of lending contracts",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 13,
+      "alphaCount": 23,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_combo_deltacrossdelta",
+      "description": "Normalized cross sectional difference in units, tickets and utilization between loans",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 26,
+      "alphaCount": 38,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_combo_deltarate",
+      "description": "Normalized time-series change in loan or borrow rate",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 24,
+      "alphaCount": 44,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_combo_loanrate1",
+      "description": "Normalized aggregated cash collateral borrow rate (annualized)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 44,
+      "alphaCount": 99,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_combo_loanrate2",
+      "description": "Normalized aggregated non-cash collateral borrow rate (annualized)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 22,
+      "alphaCount": 28,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_combo_ltdelta",
+      "description": "Normalized long-term difference in units, tickets, and utilization between overnight and standard contracts",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 14,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl239_combo_tickets",
+      "description": "Normalized aggregation of securities-lending ticket activity or counts",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 24,
+      "alphaCount": 41,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_combo_utilisation",
+      "description": "Normalized utilization ratio (shares on loan divided by lendable shares)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 27,
+      "alphaCount": 40,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_combo_utilisation_x_rate",
+      "description": "Normalized product of utilization and loan rate (interaction metric)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 21,
+      "alphaCount": 27,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_gvkey",
+      "description": "Permanent company identifier (Compustat GVKEY) used for joins/merges",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 13,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_isin",
+      "description": "ISIN Security Identifier",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9782,
+      "userCount": 11,
+      "alphaCount": 19,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl239_shortlasso1d",
+      "description": "Machine-learning short crowding or squeeze risk score using current day’s data (higher implies higher risk)",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 95,
+      "alphaCount": 155,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl239_shortlasso30d",
+      "description": "Machine-learning short crowding or squeeze risk score using the last 30 days of data",
+      "dataset": {
+        "id": "model239",
+        "name": "Short Selling Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 89,
+      "alphaCount": 149,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2024-12-01",
+      "underutilized": false
+    }
+  ]
+}

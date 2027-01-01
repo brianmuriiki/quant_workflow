@@ -1,0 +1,453 @@
+{
+  "count": 16,
+  "results": [
+    {
+      "id": "rsk59_bid_rate",
+      "description": "Market composite lending fee earned by long holders for existing shares on loan, annualized percent",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 495,
+      "alphaCount": 1279,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_crowded_score",
+      "description": "Proprietary score of short-side crowdedness based on short interest, float, and liquidity factors",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 241,
+      "alphaCount": 581,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_daystocover10day",
+      "description": "Estimated days to cover calculated as real-time short interest divided by 10-day average daily trading volume",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 291,
+      "alphaCount": 685,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_daystocover30day",
+      "description": "Estimated days to cover calculated as real-time short interest divided by 30-day average daily trading volume",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 214,
+      "alphaCount": 483,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_daystocover90day",
+      "description": "Estimated days to cover calculated as real-time short interest divided by 90-day average daily trading volume",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 164,
+      "alphaCount": 334,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_dtcdailychg",
+      "description": "Day-over-day percentage change in the number of days to cover all short positions",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 125,
+      "alphaCount": 226,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_dtcweeklychg",
+      "description": "Week-over-week percentage change in the number of days to cover all short positions",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 109,
+      "alphaCount": 298,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_indicativeavailability",
+      "description": "S3 projected available lendable quantity of the security",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 206,
+      "alphaCount": 416,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_last_rate",
+      "description": "Market composite lending fee for incremental shares loaned on that date (spot rate), percent",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 293,
+      "alphaCount": 626,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_offer_rate",
+      "description": "Market composite financing fee paid by shorts for existing positions, annualized percent",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 379,
+      "alphaCount": 921,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_s3utilization",
+      "description": "Ratio of real-time short interest to total lendable quantity (utilization of borrow supply)",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 244,
+      "alphaCount": 449,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_short_interest",
+      "description": "Real-time short interest expressed as number of shares",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 173,
+      "alphaCount": 284,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_short_momentum",
+      "description": "Momentum indicator measuring daily shorting and covering activity relative to market float",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 396,
+      "alphaCount": 922,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_shortinterestnotional",
+      "description": "Real-time short interest multiplied by security price, in USD",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 108,
+      "alphaCount": 304,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_shortinterestpct",
+      "description": "Real-time short interest as a percent of equity float, stored as a decimal; multiply by 100 for percent",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 161,
+      "alphaCount": 257,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "rsk59_squeeze_risk",
+      "description": "S3 proprietary multi-factor score ranking potential short squeezability based on short interest, float, stock loan liquidity, trading liquidity, and P&L; higher means greater risk",
+      "dataset": {
+        "id": "risk59",
+        "name": "Securities Lending and Short Market Dynamics Dataset"
+      },
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9258,
+      "coverage": 0.9303,
+      "userCount": 293,
+      "alphaCount": 594,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-11-01",
+      "underutilized": false
+    }
+  ]
+}

@@ -35,6 +35,38 @@ DB_PATH = ROOT / "experiments/brain_research.db"
 FIELD_PATH = ROOT / "knowledge/fields/field_catalogue.json"
 
 
+def _normalize_argv(argv):
+    """Allow both subcommands (run/resume/stop/status) and shortcut flags."""
+    args = list(sys.argv[1:] if argv is None else argv)
+    known = {"run", "resume", "stop", "status"}
+    if any(token in known for token in args):
+        return args
+    if "--help" in args or "-h" in args:
+        return args
+    command = "run"
+    for flag, target in (("--stop", "stop"), ("--resume", "resume"), ("--status", "status")):
+        if flag in args:
+            args.remove(flag)
+            command = target
+            break
+    parent_value_flags = {"--config", "--db", "--field-catalogue", "--operators"}
+    parent_args = []
+    sub_args = []
+    index = 0
+    while index < len(args):
+        token = args[index]
+        if token in parent_value_flags and index + 1 < len(args):
+            parent_args.extend([token, args[index + 1]])
+            index += 2
+        elif any(token.startswith(flag + "=") for flag in parent_value_flags):
+            parent_args.append(token)
+            index += 1
+        else:
+            sub_args.append(token)
+            index += 1
+    return [*parent_args, command, *sub_args]
+
+
 def build_parser():
     parser = argparse.ArgumentParser(
         description="Autonomous BRAIN simulation research orchestration."
@@ -43,6 +75,15 @@ def build_parser():
     parser.add_argument("--db", type=Path, default=DB_PATH)
     parser.add_argument("--field-catalogue", type=Path, default=FIELD_PATH)
     parser.add_argument("--operators", type=Path, default=DEFAULT_OPERATORS_PATH)
+    parser.add_argument(
+        "--stop", action="store_true", help="Shortcut for the stop subcommand."
+    )
+    parser.add_argument(
+        "--resume", action="store_true", help="Shortcut for the resume subcommand."
+    )
+    parser.add_argument(
+        "--status", action="store_true", help="Shortcut for the status subcommand."
+    )
     sub = parser.add_subparsers(dest="command", required=True)
 
     for name in ("run", "resume"):
@@ -74,7 +115,7 @@ def build_parser():
 
 
 def main(argv=None):
-    args = build_parser().parse_args(argv)
+    args = build_parser().parse_args(_normalize_argv(argv))
     config = load_config(args.config)
     policy = policy_from_config(config)
     autonomous = config.get("autonomous") or {}

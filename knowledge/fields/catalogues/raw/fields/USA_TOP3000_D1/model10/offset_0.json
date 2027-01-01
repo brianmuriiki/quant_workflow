@@ -1,0 +1,849 @@
+{
+  "count": 1224,
+  "results": [
+    {
+      "id": "mdl10_1000_avg_daily_volume",
+      "description": "Trailing 12-month average daily trading volume for the issue",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9972,
+      "userCount": 9,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_call_put_erlanger_ratio",
+      "description": "Volume-weighted average premium ratio of call options to put options for the stock, reflecting market sentiment",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9522,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_call_put_erlanger_ratio_10_day",
+      "description": "10-day median of call-to-put option premium ratio, measuring volume-weighted average price of options",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9507,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_call_put_ratio",
+      "description": "Ratio of call option volume to put option volume for the trading day",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9522,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_call_put_ratio_10_day",
+      "description": "10-day median of call option volume to put option volume ratio",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9507,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_call_volume",
+      "description": "Call option contracts traded for the issue, daily",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9522,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_call_volume_10_day",
+      "description": "10-day median of daily call option contract volume",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9507,
+      "userCount": 3,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_chop",
+      "description": "14-day choppiness index, quantifying the degree of sideways versus trending price action using fractal geometry concepts",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9969,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_close",
+      "description": "Closing price for the trading day",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9977,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_erlanger_option_rank",
+      "description": "A proprietary indicator designed to identify overbought or oversold conditions in a stock based on options trading activity and sentiment",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9452,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_float",
+      "description": "Number of shares outstanding and available for public trading (the free float)",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9925,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_future_juice_10_days",
+      "description": "Difference in the stock's seasonal index projected 10 trading days ahead minus current value, indicating expected seasonal tendency",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9243,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_future_juice_20_days",
+      "description": "Predicted difference in the seasonal cycle value 20 trading days ahead from today; positive means expected seasonal improvement",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9243,
+      "userCount": 0,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_future_juice_40_days",
+      "description": "Predicted difference in the seasonal cycle value 40 trading days ahead from today; positive means expected seasonal improvement",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9243,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_avg_power_rank",
+      "description": "Average Erlanger Power Rank for all issues in the same group, summarizing overall sentiment and momentum",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_avg_short_rank",
+      "description": "Average short interest rank for all securities within the same Erlanger group",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_avg_tech_rank",
+      "description": "Average technical rank score for all securities within the same Erlanger group",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_issue_count",
+      "description": "Number of stocks/issues in the corresponding group",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_issues_above_200_day_avg",
+      "description": "Number of issues in the group with closing price above their 200-day moving average",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_issues_above_50_day_avg",
+      "description": "Number of stocks in the same group whose closing price is above their 50-day moving average",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_long_squeeze_potential",
+      "description": "Sum of percentage of group issues classified as Type 2 or Type 4, indicating group-level long squeeze potential",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_rank",
+      "description": "Relative rank of the industry group among 139 groups, with 1 being highest/most positive",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_short_squeeze_potential",
+      "description": "Sum of the percentage of issues in the group classified as \"Type 1\" (Short Squeeze) and \"Type 3\" (Shorts Are Right), giving a group-level indication of short squeeze potential",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_type_1",
+      "description": "Percentage of issues in the group currently classified as Type 1 (Short Squeeze setup)",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl10_1000_group_type_2",
+      "description": "Percentage of issues in the industry group classified as Type 2 (Recognized Strength)",
+      "dataset": {
+        "id": "model10",
+        "name": "Research Indicators"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9955,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

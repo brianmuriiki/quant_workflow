@@ -1,0 +1,747 @@
+{
+  "count": 138,
+  "results": [
+    {
+      "id": "annualized_pd_10_year",
+      "description": "Annualized probability of default over a 10-year horizon.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8563,
+      "userCount": 49,
+      "alphaCount": 72,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_10_year_jc5",
+      "description": "Annualized probability of default over a 10-year horizon using JC5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 65,
+      "alphaCount": 71,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_10_year_jc7",
+      "description": "Annualized probability of default over a 10-year horizon using JC7 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8792,
+      "userCount": 295,
+      "alphaCount": 553,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_10_year_jm5",
+      "description": "Annualized probability of default over a 10-year horizon using JM5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 43,
+      "alphaCount": 53,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_10_year_ms5",
+      "description": "Annualized probability of default over a 10-year horizon using MS5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9216,
+      "userCount": 37,
+      "alphaCount": 53,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_month",
+      "description": "Annualized probability of default over a 1-month horizon.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8563,
+      "userCount": 30,
+      "alphaCount": 52,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_month_jc5",
+      "description": "Annualized probability of default over a 1-month horizon using JC5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 45,
+      "alphaCount": 49,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_month_jc7",
+      "description": "Annualized probability of default over a 1-month horizon using JC7 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8792,
+      "userCount": 108,
+      "alphaCount": 151,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_month_jm5",
+      "description": "Annualized probability of default over a 1-month horizon using JM5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 20,
+      "alphaCount": 22,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_month_ms5",
+      "description": "Annualized probability of default over a 1-month horizon using MS5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9216,
+      "userCount": 28,
+      "alphaCount": 55,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_year",
+      "description": "Annualized probability of default over a 1-year horizon.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8563,
+      "userCount": 40,
+      "alphaCount": 56,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_year_jc5",
+      "description": "Annualized probability of default over a 1-year horizon using JC5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 53,
+      "alphaCount": 73,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_year_jc7",
+      "description": "Annualized probability of default over a 1-year horizon using JC7 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8792,
+      "userCount": 91,
+      "alphaCount": 119,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_year_jm5",
+      "description": "Annualized probability of default over a 1-year horizon using JM5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 34,
+      "alphaCount": 37,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_1_year_ms5",
+      "description": "Annualized probability of default over a 1-year horizon using MS5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9216,
+      "userCount": 39,
+      "alphaCount": 75,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_2_year",
+      "description": "Annualized probability of default over a 2-year horizon.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8563,
+      "userCount": 34,
+      "alphaCount": 38,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_2_year_jc5",
+      "description": "Annualized probability of default over a 2-year horizon using JC5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 70,
+      "alphaCount": 104,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_2_year_jc7",
+      "description": "Annualized probability of default over a 2-year horizon using JC7 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8792,
+      "userCount": 201,
+      "alphaCount": 283,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_2_year_jm5",
+      "description": "Annualized probability of default over a 2-year horizon using JM5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 66,
+      "alphaCount": 76,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_2_year_ms5",
+      "description": "Annualized probability of default over a 2-year horizon using MS5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9216,
+      "userCount": 20,
+      "alphaCount": 27,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_3_month",
+      "description": "Annualized probability of default over a 3-month horizon.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8563,
+      "userCount": 16,
+      "alphaCount": 32,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_3_month_jc5",
+      "description": "Annualized probability of default over a 3-month horizon using JC5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 101,
+      "alphaCount": 132,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_3_month_jc7",
+      "description": "Annualized probability of default over a 3-month horizon using JC7 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8792,
+      "userCount": 60,
+      "alphaCount": 74,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_3_month_jm5",
+      "description": "Annualized probability of default over a 3-month horizon using JM5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9185,
+      "userCount": 13,
+      "alphaCount": 21,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "annualized_pd_3_month_ms5",
+      "description": "Annualized probability of default over a 3-month horizon using MS5 model.",
+      "dataset": {
+        "id": "model53",
+        "name": "Creditworthiness Risk Measure Model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9216,
+      "userCount": 17,
+      "alphaCount": 31,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

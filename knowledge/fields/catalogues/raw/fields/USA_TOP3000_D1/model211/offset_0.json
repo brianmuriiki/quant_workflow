@@ -1,0 +1,705 @@
+{
+  "count": 488,
+  "results": [
+    {
+      "id": "mdl211_delta_ebtq_q1_mada",
+      "description": "Mean of absolute deviation of scaled actual values for Q1 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5563,
+      "userCount": 80,
+      "alphaCount": 163,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q1_madp",
+      "description": "Mean of absolute deviation of predicted values for Q1 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 73,
+      "alphaCount": 150,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q1_mae",
+      "description": "Mean of absolute error of the model of a particular stock for Q1 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5759,
+      "userCount": 19,
+      "alphaCount": 34,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebtq_q1_predict",
+      "description": "Predicted value of Q1 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 144,
+      "alphaCount": 563,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q2_mada",
+      "description": "Mean of absolute deviation of scaled actual values for Q2 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5557,
+      "userCount": 18,
+      "alphaCount": 55,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q2_madp",
+      "description": "Mean of absolute deviation of predicted values for Q2 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 35,
+      "alphaCount": 63,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q2_mae",
+      "description": "Mean of absolute error of the model of a particular stock for Q2 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5759,
+      "userCount": 18,
+      "alphaCount": 29,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebtq_q2_predict",
+      "description": "Predicted value of Q2 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 42,
+      "alphaCount": 120,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q3_mada",
+      "description": "Mean of absolute deviation of scaled actual values for Q3 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5558,
+      "userCount": 17,
+      "alphaCount": 56,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q3_madp",
+      "description": "Mean of absolute deviation of predicted values for Q3 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 44,
+      "alphaCount": 95,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q3_mae",
+      "description": "Mean of absolute error of the model of a particular stock for Q3 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5759,
+      "userCount": 17,
+      "alphaCount": 29,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebtq_q3_predict",
+      "description": "Predicted value of Q3 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 44,
+      "alphaCount": 103,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q4_mada",
+      "description": "Mean of absolute deviation of scaled actual values for Q4 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5557,
+      "userCount": 23,
+      "alphaCount": 54,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_ebtq_q4_madp",
+      "description": "Mean of absolute deviation of predicted values for Q4 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 24,
+      "alphaCount": 38,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebtq_q4_mae",
+      "description": "Mean of absolute error of the model of a particular stock for Q4 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5759,
+      "userCount": 13,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebtq_q4_predict",
+      "description": "Predicted value of Q4 EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 36,
+      "alphaCount": 72,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebty_y1_mada",
+      "description": "Mean of absolute deviation of scaled actual values for annual EBITDA",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4879,
+      "userCount": 11,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebty_y1_madp",
+      "description": "Mean of Absolute Deviation of Predicted Values for Annual EBITDA (Delay 0)",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 27,
+      "alphaCount": 55,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebty_y1_mae",
+      "description": "Mean of absolute error of the model of a particular stock for annual ebitda",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5147,
+      "userCount": 5,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl211_delta_ebty_y1_predict",
+      "description": "Predicted value of annual ebitda",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 56,
+      "alphaCount": 144,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_epsq_q1_mada",
+      "description": "Mean of absolute deviation of scaled actual values for Q1 eps",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.72,
+      "userCount": 14,
+      "alphaCount": 35,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_epsq_q1_madp",
+      "description": "Mean of absolute deviation of predicted values for Q1 eps",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 25,
+      "alphaCount": 122,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_epsq_q1_mae",
+      "description": "Mean of absolute error of the model of a particular stock for Q1 eps",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7393,
+      "userCount": 20,
+      "alphaCount": 49,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_epsq_q1_predict",
+      "description": "Predicted value of Q1 eps",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 72,
+      "alphaCount": 265,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl211_delta_epsq_q2_mada",
+      "description": "Mean of absolute deviation of scaled actual values for Q2 eps",
+      "dataset": {
+        "id": "model211",
+        "name": "Analyst estimate prediction data"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.7195,
+      "userCount": 12,
+      "alphaCount": 41,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    }
+  ]
+}

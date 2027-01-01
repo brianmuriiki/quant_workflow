@@ -372,7 +372,7 @@ def test_fetch_simulation_options_does_not_retry_auth_error():
 
 def test_local_synchronizer_writes_evidence_snapshots(tmp_path, monkeypatch):
     monkeypatch.setattr(sync_cache, "PLATFORM_DIR", tmp_path / "platform")
-    config = {"regions": {"requested": ["Twn", "CHN", "USA"]}}
+    config = {"regions": {"requested": ["Twn", "CHN", "GBR"]}}
     changes = synchronize(config=config)
 
     assert changes["regional_intelligence"]["status"] == "created"
@@ -387,7 +387,7 @@ def test_local_synchronizer_writes_evidence_snapshots(tmp_path, monkeypatch):
     assert regional["network_calls"] == 0
     assert regional["regions"]["TWN"]["status"] == "unchecked"
     assert regional["regions"]["CHN"]["status"] == "verified"
-    assert regional["regions"]["USA"]["status"] == "metadata_only"
+    assert regional["regions"]["GBR"]["status"] == "metadata_only"
     assert status["network_requests"] == 0
     assert status["region_statuses"]["TWN"] == "unchecked"
     assert capabilities["simulation_submission_enabled"] is False

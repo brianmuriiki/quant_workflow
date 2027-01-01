@@ -1,0 +1,705 @@
+{
+  "count": 402,
+  "results": [
+    {
+      "id": "fnd17_1_2anrhsfcfq",
+      "description": "Free cash flow per share for the prior quarter, not annualized",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9149,
+      "userCount": 234,
+      "alphaCount": 520,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_1_2rhsfcfq",
+      "description": "Free cash flow per share for the same quarter one year ago",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9084,
+      "userCount": 167,
+      "alphaCount": 368,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_1_anrhsfcfq",
+      "description": "Free cash flow per share for the most recent quarter, not annualized",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9159,
+      "userCount": 110,
+      "alphaCount": 262,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_1_reptoprcexrate",
+      "description": "Reporting Currency to base/pricing currency exchange rate",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 171,
+      "alphaCount": 315,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_1_rhsfcfq",
+      "description": "Free Cash Flow per share for the most recent quarter (annualized)",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9159,
+      "userCount": 145,
+      "alphaCount": 376,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_1_usdtorepexrate",
+      "description": "Exchange rate from reporting currency to USD",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 119,
+      "alphaCount": 281,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2_ev2ebitda_cur",
+      "description": "Current enterprise value divided by EBITDA",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7872,
+      "userCount": 387,
+      "alphaCount": 2611,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2_reptoprcexrate",
+      "description": "Reporting Currency to base currency exchange rate",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 97,
+      "alphaCount": 158,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2_ttmgrosmgn",
+      "description": "Gross margin over the trailing 12 months",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.748,
+      "userCount": 113,
+      "alphaCount": 267,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2_usdtorepexrate",
+      "description": "Reporting Currency to USD exchange rate",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 76,
+      "alphaCount": 127,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2anrhsfcfq",
+      "description": "Free Cash Flow per share - most recent quarter - 1 (not annualized)",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9149,
+      "userCount": 95,
+      "alphaCount": 174,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2anrhsfcq",
+      "description": "Cash Flow per share - most recent quarter - 1 (not annualized)",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8901,
+      "userCount": 100,
+      "alphaCount": 196,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2qe2dtlq",
+      "description": "Long-term debt to equity ratio for the most recent quarter one year ago",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8721,
+      "userCount": 86,
+      "alphaCount": 167,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2rhsfca",
+      "description": "Cash flow per share for the prior fiscal year (as defined by the dataset; divided by average shares outstanding)",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9088,
+      "userCount": 83,
+      "alphaCount": 174,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2rhsfcfq",
+      "description": "Free Cash Flow per share - most recent quarter, 1 year ago",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9084,
+      "userCount": 98,
+      "alphaCount": 268,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2rhsfcq",
+      "description": "Cash Flow per share - most recent quarter, 1 year ago",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8853,
+      "userCount": 68,
+      "alphaCount": 147,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_2tcpngmpoa",
+      "description": "Operating Margin - 2nd historical fiscal year",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8957,
+      "userCount": 124,
+      "alphaCount": 296,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_3_ev2ebitda_cur",
+      "description": "Enterprise value divided by ebitda, current",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8089,
+      "userCount": 23,
+      "alphaCount": 35,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_3_reptoprcexrate",
+      "description": "Exchange rate from the company’s reporting currency to the dataset’s base price currency",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 67,
+      "alphaCount": 154,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_3_usdtorepexrate",
+      "description": "Exchange rate from USD to reporting currency",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 69,
+      "alphaCount": 174,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_4_reptoprcexrate",
+      "description": "Exchange rate from reporting currency to base currency",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 58,
+      "alphaCount": 127,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_4_usdtorepexrate",
+      "description": "Reporting currency to USD exchange rate",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 72,
+      "alphaCount": 122,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_5_reptoprcexrate",
+      "description": "Reporting Currency to base currency exchange rate",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 62,
+      "alphaCount": 145,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_5_usdtorepexrate",
+      "description": "Reporting currency to USD exchange rate",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9385,
+      "userCount": 53,
+      "alphaCount": 92,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "fnd17_6_2anrhsfcfq",
+      "description": "Free Cash Flow per share - most recent quarter - 1 (not annualized)",
+      "dataset": {
+        "id": "fundamental17",
+        "name": "Direct Fundamental Data"
+      },
+      "category": {
+        "id": "fundamental",
+        "name": "Fundamental"
+      },
+      "subcategory": {
+        "id": "fundamental-fundamental-data",
+        "name": "Fundamental Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9178,
+      "userCount": 11,
+      "alphaCount": 13,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    }
+  ]
+}

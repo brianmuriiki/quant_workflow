@@ -1,0 +1,824 @@
+{
+  "count": 310,
+  "results": [
+    {
+      "id": "mdl354_group_pt11yf_dlyspe",
+      "description": "Computed by dividing estimated normalized median earnings per share for next fiscal year by price.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt11yf_ep",
+      "description": "Computed by dividing price by normalized expected earnings per share for next fiscal year.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 6,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt12yf_dlyspe",
+      "description": "Computed by dividing estimated normalized median earnings per share for next second fiscal year by price.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt12yf_ep",
+      "description": "Computed by dividing price by normalized expected earnings per share for second fiscal year.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1ac_5y_sale",
+      "description": "Historical 5Y revenue growth acceleration",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 6,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1b_mtl_dlyspe",
+      "description": "Ratio of earnings per share for last 12 months to price.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1b_mtl_ep",
+      "description": "Price divided by earnings per share for last 12 months.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 16,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1bookp",
+      "description": "Book-to-market",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 5,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1bookp_fy1",
+      "description": "Book-to-market, FY1",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1cfoyld",
+      "description": "Computed by dividing the operating net cash flow by price and the number of common shares outstanding.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1cfoyld_fy1",
+      "description": "Calculated by dividing the estimated operating cash flow per share for the next fiscal year by price.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1country",
+      "description": "2-digit ISO Country Code",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1d1ntr",
+      "description": "Total return, past 1D",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1d_mtl_dlyspe",
+      "description": "Ratio of diluted earnings per share for last 12 months to price.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1d_mtl_ep",
+      "description": "Price divided by diluted earnings per share for last 12 months.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 4,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1divyld_exp",
+      "description": "Computed by dividing the expected dividends paid over next 12 months by price.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1divyld_fy1",
+      "description": "Computed by dividing the expected median dividends paid over next fiscal year by price.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1divyld_sh",
+      "description": "Computed by subtracting the difference between buyback and issuance over market cap from trailing dividend yield.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 4,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1divyld_trl",
+      "description": "Computed by dividing the dividends paid over last 12 months by price.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1dly_lf_org",
+      "description": "Ratio of sum of net income and R&D expenses to price multiplied by common shares outstanding.",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1dlyfcf",
+      "description": "Free cash flow (unlevered) yield",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1ebit_ev",
+      "description": "EBIT/TEV",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1ebitda_ev",
+      "description": "EBITDA/TEV",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1es_ebitda_fy1_d1m",
+      "description": "FY1 EBITDA diffusion (up/down ratio), 1M",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    },
+    {
+      "id": "mdl354_group_pt1es_ebitda_fy1_d3m",
+      "description": "FY1 EBITDA diffusion (up/down ratio), 3M",
+      "dataset": {
+        "id": "model354",
+        "name": "Comprehensive Factor Analytics Data"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 1.0,
+      "userCount": 1,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-06-01",
+      "underutilized": true
+    }
+  ]
+}

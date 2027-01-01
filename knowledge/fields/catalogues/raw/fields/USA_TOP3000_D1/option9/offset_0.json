@@ -1,0 +1,705 @@
+{
+  "count": 74,
+  "results": [
+    {
+      "id": "call_breakeven_10",
+      "description": "Price at which a stock's call options with expiration 10 days in the future break even based on its recent bid/ask mean, weighted by open interest or volume",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 1439,
+      "alphaCount": 3004,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_1080",
+      "description": "Price at which a stock's call options with expiration 1080 days in the future break even based on its recent bid/ask mean.",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 750,
+      "alphaCount": 1576,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_120",
+      "description": "Price at which a stock's call options with expiration 120 days in the future break even based on its recent bid/ask mean, weighted by open interest or volume",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 525,
+      "alphaCount": 1164,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_150",
+      "description": "Price at which a stock's call options with expiration 150 days in the future break even based on its recent bid/ask mean, weighted by open interest or volume",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 333,
+      "alphaCount": 783,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_180",
+      "description": "Open-interest-weighted mean breakeven price at which buyers of call options break even for options expiring in 180 days",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 544,
+      "alphaCount": 1217,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_20",
+      "description": "Open-interest-weighted average breakeven price of call options expiring in 20 days, representing the price at which call buyers break even",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 1636,
+      "alphaCount": 2515,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_270",
+      "description": "Price at which a stock's call options with expiration 270 days in the future break even based on its recent bid/ask mean",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 373,
+      "alphaCount": 827,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_30",
+      "description": "Open-interest-weighted average breakeven price of call options expiring in 30 days, representing the price at which call buyers break even",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 830,
+      "alphaCount": 1643,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_360",
+      "description": "Weighted mean break-even price of call options expiring in 360 days, based on recent bid/ask prices",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 310,
+      "alphaCount": 688,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_60",
+      "description": "Open interest-weighted mean breakeven price for call options expiring in 60 days, showing average price at which call buyers break even",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 415,
+      "alphaCount": 872,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_720",
+      "description": "Weighted mean breakeven price of call options expiring in 720 days indicating the price at which call buyers break even",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 338,
+      "alphaCount": 725,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "call_breakeven_90",
+      "description": "Price at which a stock's call options with expiration 90 days in the future break even based on its recent bid/ask mean",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9824,
+      "userCount": 375,
+      "alphaCount": 597,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_10",
+      "description": "Synthetic forward price for the underlying at 10 days derived from put-call parity using ATM options and adjusted for interest rates and dividends",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 607,
+      "alphaCount": 1287,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_1080",
+      "description": "Synthetic forward price at 1080 days derived from at-the-money call and put option prices, reflecting market consensus for the underlying at that tenor",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 373,
+      "alphaCount": 615,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_120",
+      "description": "Synthetic forward price at 120 days derived from at-the-money call and put options reflecting the market's forward expectation of the underlying security",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 581,
+      "alphaCount": 887,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_150",
+      "description": "Synthetic forward price at 150 days derived from at-the-money call and put options reflecting the market's forward expectation of the underlying security",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 454,
+      "alphaCount": 691,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_180",
+      "description": "Synthetic forward price at 180 days derived from put-call parity using at-the-money calls and puts reflecting market consensus forward expectation",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 486,
+      "alphaCount": 1061,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_20",
+      "description": "Synthetic forward price for the underlying at 20 days derived from put-call parity using ATM options and adjusted for interest rates and dividends",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 457,
+      "alphaCount": 882,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_270",
+      "description": "Synthetic forward price at 270 days expiry derived from ATM calls and puts reflecting the market-consensus forward expectation",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 312,
+      "alphaCount": 619,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_30",
+      "description": "Synthetic forward price at 30 days expiry, derived from at-the-money call and put options, reflecting market consensus forward expectation",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 624,
+      "alphaCount": 1383,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_360",
+      "description": "Synthetic forward price at 360 days derived from put-call parity using ATM call and put prices, reflecting the market-consensus forward expectation of the underlying",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 370,
+      "alphaCount": 980,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_60",
+      "description": "Synthetic forward price at 60 days derived from at-the-money call and put options reflecting the market's forward expectation of the underlying security",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 422,
+      "alphaCount": 684,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_720",
+      "description": "Synthetic forward price at 720 days derived from at-the-money call and put options reflecting the market's forward expectation of the underlying security",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 349,
+      "alphaCount": 656,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "forward_price_90",
+      "description": "Synthetic forward price at 90 days derived from put-call parity using ATM call and put prices, reflecting the market-consensus forward expectation of the underlying",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9796,
+      "userCount": 452,
+      "alphaCount": 848,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_10",
+      "description": "Open-interest-weighted mean breakeven price at which buyers of calls and puts combined break even for options expiring in 10 days",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 323,
+      "alphaCount": 748,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    }
+  ]
+}

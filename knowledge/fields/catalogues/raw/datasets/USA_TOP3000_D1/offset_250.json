@@ -1,0 +1,1293 @@
+{
+  "count": 286,
+  "results": [
+    {
+      "id": "risk62",
+      "name": "Beta Risk Factors",
+      "description": "This dataset provides a comprehensive mapping between Reuters Instrument Codes (RIC) and Bloomberg Identifiers (BBID) for securities. It consolidates data from multiple sources and tracks changes in data generation over time, ensuring accurate cross-referencing between major financial data vendors. This mapping is essential for analysts and portfolio managers who need to integrate, reconcile, or compare datasets from different platforms, enabling seamless data aggregation and analysis. While not directly predictive of price movements, it is a critical foundational resource for building robust multi-source financial models and ensuring data integrity in quantitative research.",
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.9988,
+      "valueScore": 1.0,
+      "userCount": 2485,
+      "alphaCount": 24574,
+      "fieldCount": 636,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-04-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Risk Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27157459347991-Getting-started-with-Risk-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "risk65",
+      "name": "ETF Risk Model Data",
+      "description": "This dataset provides comprehensive quantitative analytics and classification details for US-listed Exchange-Traded Funds (ETFs). It includes a wide array of metrics such as risk scores, reward scores, technical and fundamental factor scores (e.g., P/E, P/B, dividend yield), sentiment indicators (put/call ratio, short interest, implied volatility), quality and diversification measures, and detailed exposure breakdowns by country, sector, and industry. The dataset also offers granular information on ETF structure, management, and trading characteristics. By combining these diverse data points, the dataset enables robust multi-factor analysis and supports the development of predictive models for ETF price movements, risk assessment, and strategy backtesting. This makes it a valuable resource for investors and analysts seeking to identify outperforming ETFs, manage portfolio risk, and anticipate market trends.",
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-models",
+        "name": "Risk Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9743,
+      "valueScore": 3.0,
+      "userCount": 360,
+      "alphaCount": 621,
+      "fieldCount": 6,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2022-12-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Risk Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27157459347991-Getting-started-with-Risk-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "risk70",
+      "name": "Multi-Factor Model",
+      "description": "This dataset provides comprehensive global equity ownership data, tracking holdings by institutions, mutual funds, insiders, and stakeholders. It aggregates information from regulatory filings such as SEC Form 13F, UK share registers, and other international sources, offering detailed position-level data including shares held, percentage ownership, and changes over time. The dataset enables analysis of institutional trading patterns, herding behavior, and the impact of ownership changes on stock returns. By monitoring shifts in institutional ownership and identifying high-conviction positions, researchers can gain insights into market sentiment, potential price movements, and the effectiveness of copycat or contrarian investment strategies. This data is valuable for constructing factors related to institutional activity, assessing market trends, and predicting future price movements based on changes in ownership structure.",
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-factors",
+        "name": "Risk Factors"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.9971,
+      "valueScore": 1.0,
+      "userCount": 3482,
+      "alphaCount": 141088,
+      "fieldCount": 158,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Risk Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27157459347991-Getting-started-with-Risk-Datasets"
+        },
+        {
+          "type": "research",
+          "title": "? Launching a new \"GLB/D1 Power Pool Nov`26\" theme",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/44522409681815--Launching-a-new-GLB-D1-Power-Pool-Nov-26-theme"
+        }
+      ]
+    },
+    {
+      "id": "risk72",
+      "name": "Specific return of extended factors",
+      "description": "This is a specific returns dataset based on in-house risk model. This dataset provides specific returns output useful for creating Risk Handled Alphas neutral to all risk factors within the model.",
+      "category": {
+        "id": "risk",
+        "name": "Risk"
+      },
+      "subcategory": {
+        "id": "risk-risk-factors",
+        "name": "Risk Factors"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.6956,
+      "valueScore": 1.0,
+      "userCount": 715,
+      "alphaCount": 2766,
+      "fieldCount": 3,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2022-10-01",
+      "underutilized": false,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Risk Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27157459347991-Getting-started-with-Risk-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "risk82",
+      "name": "ETF Risk Data",
+      "description": "The dataset provides alpha and risk data from ETF. ETF signals are uncorrelated to traditional factors and active strategies, offering considerable diversification benefit.",
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-risk-based-models",
+        "name": "Risk Based Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.8277,
+      "valueScore": 3.0,
+      "userCount": 310,
+      "alphaCount": 3040,
+      "fieldCount": 234,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2023-07-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Model Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25238147759383-Getting-started-with-Model-Datasets"
+        },
+        {
+          "type": "research",
+          "title": "? Launching a new \"USA/D1 TOP1000 Theme\"",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/44236087499415--Launching-a-new-USA-D1-TOP1000-Theme"
+        }
+      ]
+    },
+    {
+      "id": "search_interest",
+      "name": "Rapid Search Interest Signals",
+      "description": "This dataset captures real-time search interest data for specific companies and regions, using a standardized algorithm to transform hourly search trends into a continuous, unbounded metric. By estimating daily search activity from high-frequency data and providing a confidence score for each estimate, it enables timely detection of shifts in public attention or sentiment. Such rapid changes in search volume can serve as early indicators of market-moving events, news, or shifts in investor sentiment, making the dataset valuable for predicting short-term price movements and generating alpha signals.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.8233,
+      "valueScore": 2.0,
+      "userCount": 411,
+      "alphaCount": 1000,
+      "fieldCount": 11,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "sentiment1",
+      "name": "Research Sentiment Data",
+      "description": "This dataset provides weekly sentiment scores for a broad range of assets including commodities, foreign exchange, indices, and equities. The sentiment scores are derived from a composite of 23 factors grouped into five categories: company, analyst, fundamental, price, and market sentiment. Covering the S&P 1500 and a multi-cap universe, the dataset offers both individual stock and aggregate market sentiment indicators. These measures can help identify overbought or oversold conditions, offering valuable insights for predicting potential price movements and market turning points.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.5815,
+      "valueScore": 2.0,
+      "userCount": 2659,
+      "alphaCount": 15131,
+      "fieldCount": 19,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "sentiment21",
+      "name": "AI Sentiment Score Data",
+      "description": "This dataset provides comprehensive analytics on news items related to equities, including over 80 fields across five key categories: relevance, sentiment, novelty, volume, and headline classification. Each news item is processed to generate asset-specific scores, such as sentiment (positive, neutral, negative), relevance to the asset, and measures of news novelty and volume over various time windows. The dataset also includes metadata like headline tags, company identifiers, and timestamps. By quantifying the tone, frequency, and uniqueness of news coverage for each company, this dataset enables researchers and quantitative investors to systematically incorporate real-time and historical news sentiment into trading strategies. It is particularly useful for predicting short-term price movements, identifying momentum or reversal signals, and enhancing alpha models with alternative data reflecting market perception and information flow.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.9994,
+      "valueScore": 3.0,
+      "userCount": 831,
+      "alphaCount": 1991,
+      "fieldCount": 258,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2025-11-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "sentiment22",
+      "name": "News Sentiment Scores",
+      "description": "This dataset provides comprehensive, real-time financial news coverage for North American markets, including equities, commodities, forex, fixed income, and ETFs. It features detailed tagging by ticker, sector, region, and event type, enabling granular analysis of market-moving events such as earnings announcements, analyst rating changes, insider transactions, M&A activity, and regulatory actions. The dataset includes both firm-specific and marketwide news, with coverage extending to pre-market, regular, and after-hours sessions. By offering timely and structured news data, it allows researchers and traders to identify catalysts, monitor sentiment shifts, and backtest the impact of news events on asset prices, making it a valuable resource for predicting short-term price movements and developing event-driven trading strategies.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.9996,
+      "valueScore": 4.0,
+      "userCount": 334,
+      "alphaCount": 662,
+      "fieldCount": 210,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "sentiment23",
+      "name": "Textual Sentiment Analysis Data",
+      "description": "This dataset provides daily sentiment scores for financial news headlines, generated by an in-house transformer-based natural language processing (NLP) model. It covers a wide range of companies and regions, offering granular sentiment classifications (positive, negative, neutral) along with confidence levels and descriptive statistics. The data is updated daily and structured in a matrix format, enabling researchers and quantitative analysts to efficiently incorporate real-time news sentiment into their trading and investment models. By quantifying the tone of news flow, the dataset helps identify shifts in market sentiment, anticipate price movements, and construct diversified alpha signals at both the company and market level.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "valueScore": 3.0,
+      "userCount": 484,
+      "alphaCount": 1075,
+      "fieldCount": 210,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2025-11-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "sentiment26",
+      "name": "Website Popularity Ranking Dataset",
+      "description": "This dataset provides a comprehensive ranking of internet domains based on passive DNS traffic, capturing the relative activity of websites across a global network. Unlike traditional site ranking models that focus on browser-based traffic, this dataset measures the number of unique client IPs interacting with each domain, offering a protocol-agnostic view of internet engagement. Aggregated metrics such as top percentile rankings, skewness, and kurtosis help identify domains with unusual or concentrated activity. By tracking changes in domain activity and popularity, analysts can detect emerging trends, shifts in user behavior, and potential catalysts that may influence the price movements of companies associated with these domains.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.7218,
+      "coverage": 0.8532,
+      "valueScore": 2.0,
+      "userCount": 379,
+      "alphaCount": 1145,
+      "fieldCount": 36,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2025-11-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "sentiment27",
+      "name": "Website Popularity Rankings",
+      "description": "This dataset provides a robust, research-oriented ranking of the most popular websites worldwide, designed to be resistant to manipulation and volatility. It aggregates and harmonizes data from multiple sources, including DNS traffic, browser extensions, and web crawls, to produce a stable and reproducible list of top domains. The dataset includes detailed metrics such as relative popularity, ranking intervals, domain counts, and statistical measures like skewness and kurtosis. By mapping domains to standardized identifiers, it enables aggregation and analysis at various levels. This dataset is valuable for predicting price movements by identifying trends in web traffic, shifts in user behavior, and the emergence of influential domains, which can signal changes in market sentiment, consumer interest, or sector performance.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.8873,
+      "valueScore": 2.0,
+      "userCount": 1263,
+      "alphaCount": 6947,
+      "fieldCount": 17,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateUpdated": "2024-07-01",
+      "underutilized": false,
+      "researchPapers": []
+    },
+    {
+      "id": "sentiment7",
+      "name": "Webpage Views  Data",
+      "description": "This dataset tracks daily Wikipedia page views for a global universe of companies, including both parent entities and their subsidiaries. By aggregating user interest across multiple languages and linking subsidiary activity to parent companies, it provides a unique measure of public attention and sentiment. Spikes or changes in page views can signal increased market interest, news events, or shifts in company visibility, which may precede trading activity or price movements. The dataset is especially useful for generating alternative sentiment signals and for event-driven trading strategies, as it captures real-time shifts in public focus that are not reflected in traditional financial data.",
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.0889,
+      "valueScore": 3.0,
+      "userCount": 347,
+      "alphaCount": 743,
+      "fieldCount": 45,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Creating D0 Alphas with Social Media Data",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/18426096096407-Creating-D0-Alphas-with-Social-Media-Data"
+        }
+      ]
+    },
+    {
+      "id": "short_interest_pred",
+      "name": "Short Interest Forecast Signals",
+      "description": "This dataset provides predictive signals for short interest levels in equities, aiming to forecast tomorrow’s short interest using a formulaic approach. The predictions are derived from historical short interest data combined with price and volume information, allowing for timely insights into potential changes in market sentiment and short-selling activity. By anticipating shifts in short interest, users can identify stocks that may be subject to increased short selling pressure or short covering, which are often precursors to significant price movements. This information is valuable for traders and risk managers seeking to enhance their strategies around short squeezes, volatility spikes, and liquidity events, as well as for those interested in monitoring market sentiment and positioning.",
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9987,
+      "valueScore": 3.0,
+      "userCount": 315,
+      "alphaCount": 673,
+      "fieldCount": 10,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Short Interest Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25195878621975-Getting-started-with-Short-Interest-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "shortinterest24",
+      "name": "Short Sale Circuit Breaker Data",
+      "description": "This dataset tracks stocks subject to trading restrictions under Regulation SHO, specifically those that have triggered short sale restrictions due to excessive short selling activity. It includes details such as trigger times, market categories, turnover ratios, and in-sample returns, providing a comprehensive view of short interest dynamics and regulatory interventions. By analyzing these events, traders and analysts can identify periods of heightened market stress or potential price reversals, as short sale restrictions often precede significant price movements. The dataset is valuable for predicting volatility, understanding liquidity constraints, and developing strategies around regulatory-driven market events.",
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.2573,
+      "valueScore": 3.0,
+      "userCount": 182,
+      "alphaCount": 454,
+      "fieldCount": 1,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2024-07-01",
+      "underutilized": false,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Short Interest Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25195878621975-Getting-started-with-Short-Interest-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "shortinterest29",
+      "name": "Group Short Sale Data",
+      "description": "This dataset provides detailed records of short sale activity for US-listed equities, including daily and monthly short sale volumes, execution times, and trade sizes for each security. It captures the number of shares sold short, whether the trades are exempt from certain regulations, and the market center where each trade occurred. By analyzing patterns in short sale volume and timing, investors and analysts can gauge market sentiment, identify potential short squeezes, and anticipate price movements driven by increased short interest. The dataset is particularly valuable for detecting shifts in bearish sentiment and for constructing trading strategies that exploit changes in short selling behavior.",
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8838,
+      "valueScore": 4.0,
+      "userCount": 163,
+      "alphaCount": 325,
+      "fieldCount": 32,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Short Interest Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25195878621975-Getting-started-with-Short-Interest-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "shortinterest3",
+      "name": "Securities Lending Files Data",
+      "description": "This dataset provides comprehensive global coverage of securities lending activity across equities and fixed income instruments in over 110 countries. It aggregates transaction-level data from lending agents, third-party lenders, and beneficial owners, as well as borrowing activity from prime brokers and asset managers. Key fields include loan volumes, loan rates (average, min, max, and dispersion), utilization rates, collateral types, and borrowing activity ratings. The dataset also tracks the supply of shares available for lending, loan recalls, and rate changes, offering both daily and intraday granularity. By analyzing metrics such as utilization ratios, loan rate spikes, and borrowing demand, investors can identify securities under short-selling pressure, detect scarcity premiums, and anticipate potential price movements due to short squeezes or changes in market sentiment. This makes the dataset highly valuable for predicting price dynamics, managing risk, and developing alpha-generating strategies.",
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "valueScore": 2.0,
+      "userCount": 1499,
+      "alphaCount": 5572,
+      "fieldCount": 31,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Short Interest Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25195878621975-Getting-started-with-Short-Interest-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "shortinterest43",
+      "name": "Short Sell Dataset",
+      "description": "This dataset provides comprehensive daily and monthly records of short sale activity for securities traded on major U.S. equity exchanges. It includes per-security summaries of total trading volume, short sale volume, and short sale exempt volume, as well as detailed transaction-level data such as trade timestamps, prices, sizes, and short sale designations. By analyzing patterns in short selling, market participants can gauge bearish sentiment, identify potential short squeezes, and anticipate price movements driven by changes in short interest. This dataset is valuable for traders, analysts, and risk managers seeking to understand market dynamics and predict future price action based on short sale behavior.",
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9994,
+      "valueScore": 3.0,
+      "userCount": 541,
+      "alphaCount": 1645,
+      "fieldCount": 32,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Short Interest Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25195878621975-Getting-started-with-Short-Interest-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "shortinterest6",
+      "name": "SmartHoldings Model",
+      "description": "This dataset is a global stock selection model that ranks stocks based on the predicted future change in institutional ownership. It looks into various funds and creates their purchasing profile based on the underlying fundamental or technical factors of the companies it buys. Aggregation over different funds help predict future probable changes in institutional ownership of the stocks.",
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.8198,
+      "valueScore": 3.0,
+      "userCount": 236,
+      "alphaCount": 1940,
+      "fieldCount": 11,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateUpdated": "2022-05-01",
+      "underutilized": false,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Model Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25238147759383-Getting-started-with-Model-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "shortinterest7",
+      "name": "Short Selling Model",
+      "description": "The dataset combines features obtained from short contracts to estimate risk-neutral returns. The factors include loan rates, volume of loans, age of loans, their differences over time, and so on, and derived factors. The method of combination differs among different type of contracts and regions, and all factors are standardized to percentile. The combined score is a strong alpha mode.",
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-estimates-models",
+        "name": "Estimates Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.9791,
+      "valueScore": 2.0,
+      "userCount": 468,
+      "alphaCount": 2891,
+      "fieldCount": 16,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateUpdated": "2022-07-01",
+      "underutilized": false,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Model Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25238147759383-Getting-started-with-Model-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "social_sent_score",
+      "name": "Equity Social Sentiment Scores",
+      "description": "This dataset provides daily sentiment scores for individual stocks, derived from user-generated posts on a popular financial discussion platform. Each score ranges from 0 (extremely bearish) to 100 (extremely bullish), reflecting the collective mood of retail investors and traders over the past 24 hours. By quantifying market sentiment, the dataset enables analysts and investors to gauge crowd psychology, identify potential inflection points, and enhance predictive models for short-term price movements. The normalized values and robust coverage make it a valuable tool for integrating social sentiment into trading strategies and risk management frameworks.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.3004,
+      "coverage": 0.6397,
+      "valueScore": 4.0,
+      "userCount": 66,
+      "alphaCount": 123,
+      "fieldCount": 3,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "socialmedia12",
+      "name": "Sentiment Data for Equity",
+      "description": "This dataset aggregates and analyzes social media posts and news articles related to financial markets, covering thousands of sources and several years of historical data. It quantifies market sentiment and buzz for individual assets, sectors, and indices using advanced natural language processing and machine learning techniques. The data includes sentiment scores, buzz indicators, and trading signals, which are statistically validated and can be used to identify shifts in market mood, anticipate volatility, and generate actionable buy/sell signals. By monitoring real-time and historical sentiment, traders and analysts can enhance their price movement predictions and improve portfolio performance through timely, data-driven decisions.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.9855,
+      "valueScore": 1.0,
+      "userCount": 27134,
+      "alphaCount": 67979,
+      "fieldCount": 18,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2025-12-01",
+      "underutilized": false,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Creating D0 Alphas with Social Media Data",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/18426096096407-Creating-D0-Alphas-with-Social-Media-Data"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 65: News Diffusion in Social Networks and Stock Market Reactions",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611170320791-Research-Paper-65-News-Diffusion-in-Social-Networks-and-Stock-Market-Reactions"
+        },
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 01: The Momentum of News",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/13954113156503-Research-Paper-01-The-Momentum-of-News"
+        },
+        {
+          "type": "research",
+          "title": "Research Paper 02: Tomorrow's Fish and Chip Paper? Slowly incorporated News and the Cross-section of Stock Returns",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/14302034193687-Research-Paper-02-Tomorrow-s-Fish-and-Chip-Paper-Slowly-incorporated-News-and-the-Cross-section-of-Stock-Returns"
+        }
+      ]
+    },
+    {
+      "id": "socialmedia5",
+      "name": "Lexical Breakdown Data",
+      "description": "This dataset provides a comprehensive mapping between Bloomberg IDs (BBID) and Reuters Instrument Codes (RIC), facilitating the cross-referencing of securities across two major financial data platforms. It is essential for data integration, instrument identification, and ensuring consistency in multi-source financial analysis. While it does not directly predict price movements, it enables seamless merging of datasets from Bloomberg and Refinitiv, which is critical for accurate backtesting, portfolio construction, and research that relies on identifiers from both sources.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.9514,
+      "valueScore": 1.0,
+      "userCount": 261,
+      "alphaCount": 1108,
+      "fieldCount": 13,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "socialmedia8",
+      "name": "Social Media Data for Equity",
+      "description": "This dataset provides quantitative sentiment metrics for US equities based on Twitter messages, covering the Russell 3000 universe since December 2011. It includes a suite of S-Factors such as S-Score (normalized sentiment), S-Volume (tweet volume), S-Dispersion (source diversity), S-Buzz (abnormal activity), and S-Delta (sentiment trend), all calculated using both unweighted and exponentially weighted methods. The methodology incorporates a 20-day lookback window to smooth signals for stocks with sparse tweet activity, reducing noise and spurious spikes. These metrics are updated at minute-level granularity and can be used to identify sentiment-driven price movements, forecast short-term returns, detect market events, and enhance quantitative trading strategies by providing real-time and historical sentiment signals.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 0.9999,
+      "valueScore": 1.0,
+      "userCount": 7265,
+      "alphaCount": 18686,
+      "fieldCount": 4,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "research",
+          "title": "Research Paper 65: News Diffusion in Social Networks and Stock Market Reactions",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/17611170320791-Research-Paper-65-News-Diffusion-in-Social-Networks-and-Stock-Market-Reactions"
+        },
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "stock_cluster_dl",
+      "name": "Deep Learning Stock Clusters",
+      "description": "This dataset groups stocks into clusters using deep learning models that analyze 2D images generated from time series financial charts. By mimicking the perspective of retail traders, the dataset leverages convolutional neural networks to extract learned representations from price and fundamental chart images, then applies advanced clustering techniques such as k-means++ and dimension reduction. The resulting clusters reflect similarities in stock behavior, sector, and other financial characteristics, providing a high-dimensional, feature-rich grouping beyond traditional sector classifications. These clusters can be used to identify homogenous groups of stocks, improve portfolio diversification, and enhance risk modeling. By understanding how stocks are grouped based on complex chart patterns and features, analysts and quants can better predict price movements, uncover new sources of alpha, and construct more robust trading strategies.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.5622,
+      "valueScore": 6.0,
+      "userCount": 8,
+      "alphaCount": 15,
+      "fieldCount": 4,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "stock_search_trends",
+      "name": "US Stock Search Trend Matrix",
+      "description": "This dataset transforms web search trend data for the top 3000 US stocks into structured fields suitable for financial analysis. By leveraging daily and hourly search popularity scores for company names and ticker symbols, it provides a time series of public interest in individual stocks, including coverage on weekends and holidays. The data is normalized and decomposed to facilitate robust comparisons and feature generation, making it easier for researchers to extract meaningful signals. Increased search activity can reflect shifts in investor attention or sentiment, which may precede price movements, making this dataset valuable for predicting short-term and long-term stock returns.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.7626,
+      "valueScore": 3.0,
+      "userCount": 172,
+      "alphaCount": 351,
+      "fieldCount": 12,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "sustainable_profit",
+      "name": "Sustainable Profitability Factor Library",
+      "description": "This dataset provides a comprehensive suite of accounting-based factors designed to systematically analyze firm fundamentals and operating profiles. By remapping financial statements to separate operating, financial, and nonoperating activities, it offers low-correlated metrics such as recurring and transitory income, operating asset turnover, financial leverage, and forensic accounting signals. These factors enable investors to assess the quality, sustainability, and stability of company earnings, identify abnormal or aggressive accounting practices, and construct diversified portfolios with reduced turnover. The dataset is particularly useful for predicting price movements by highlighting trends in profitability, asset utilization, and capital structure, supporting both active management and quantitative investment strategies.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-analyst-models",
+        "name": "Analyst Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6172,
+      "valueScore": 5.0,
+      "userCount": 126,
+      "alphaCount": 228,
+      "fieldCount": 122,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "tech_chart_model",
+      "name": "Technical Indicator Chart Prediction",
+      "description": "This dataset leverages technical indicator charts and image-based deep learning models to forecast future stock returns. By emulating the visual analysis approach of retail traders, it generates images from time series financial data—such as OHLC charts and various technical indicators—across different window sizes. These images are processed by pre-trained convolutional neural networks (CNNs) to classify stocks into quantiles representing expected 10-day returns, with associated confidence scores. Covering the top 3000 US stocks, the dataset provides both raw and relative return predictions, making it a valuable tool for quantitative researchers and traders seeking to enhance price movement forecasts using advanced machine learning techniques and technical analysis signals.",
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-technical-models",
+        "name": "Technical Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "valueScore": 4.0,
+      "userCount": 535,
+      "alphaCount": 1593,
+      "fieldCount": 384,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Model Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25238147759383-Getting-started-with-Model-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "techindi_model",
+      "name": "Deep Learning Technical Indicator Returns",
+      "description": "This dataset leverages deep learning techniques to analyze images of technical indicator charts, mimicking the decision-making process of retail traders. By converting time series financial data into 2D images, pre-trained convolutional neural networks (CNNs) are used to predict future stock returns and their relative rankings across multiple time horizons. The dataset provides quantile-based return predictions, confidence scores, and cross-sectional rankings for a diversified universe of global equities. Its image-based approach captures complex market patterns and technical signals that may be missed by traditional time series analysis. This can be highly valuable for forecasting price movements, generating alpha signals, and constructing systematic trading strategies with improved prediction accuracy and low correlation to conventional models.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.973,
+      "valueScore": 4.0,
+      "userCount": 1011,
+      "alphaCount": 3072,
+      "fieldCount": 1830,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "twitter_sentiment_l2",
+      "name": "Twitter Sentiment Signal Aggregation",
+      "description": "This dataset provides advanced, aggregated sentiment signals for equities by processing and filtering Twitter activity data. It applies multiple relevance filters to reduce noise and enhance the reliability of sentiment indicators, offering various levels of sentiment aggregation. By leveraging real-time and historical social media sentiment, the dataset helps identify shifts in market mood and potential price movements. Traders and analysts can use these refined sentiment metrics to anticipate short-term volatility, spot momentum changes, and improve timing for entry and exit decisions, making it a valuable tool for predicting price action based on crowd behavior and market sentiment.",
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.979,
+      "valueScore": 3.0,
+      "userCount": 206,
+      "alphaCount": 426,
+      "fieldCount": 95,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Social Media Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25297889562135-Getting-started-with-Social-Media-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "univ1",
+      "name": "Universe Dataset",
+      "description": "No dataset description",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "valueScore": 3.0,
+      "userCount": 44,
+      "alphaCount": 133,
+      "fieldCount": 6,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "univ2",
+      "name": "Universe Dataset",
+      "description": "No dataset description",
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "coverage": 0.67,
+      "valueScore": 3.0,
+      "userCount": 15,
+      "alphaCount": 47,
+      "fieldCount": 1,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2024-06-01",
+      "underutilized": true,
+      "researchPapers": []
+    },
+    {
+      "id": "us_equity_news",
+      "name": "US Equity Quantitative News Sentiment",
+      "description": "This dataset provides a comprehensive quantitative analysis of news articles related to U.S. equities, capturing sentiment metrics such as average, high, and low sentiment scores, as well as counts of positive and negative words. Each article is tagged with relevant company identifiers, ticker symbols, and topic classifications, allowing for precise mapping of news impact to specific securities. The dataset includes measures of article relevance, impact scores, and quintile rankings based on sentiment, enabling users to identify companies experiencing significant positive or negative news coverage. By tracking sentiment trends and their monotonic correlation with subsequent price movements, the dataset offers proven signals that can be leveraged for short-term and longer-term trading strategies, making it a valuable resource for predicting price shifts driven by news events.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.2426,
+      "coverage": 0.9627,
+      "valueScore": 3.0,
+      "userCount": 131,
+      "alphaCount": 321,
+      "fieldCount": 8,
+      "pyramidMultiplier": 1.4,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "us_short_sale",
+      "name": "US Equity Short Sale Volume",
+      "description": "This dataset provides comprehensive daily and monthly records of short sale activity across major US equity markets, including aggregate short sale volumes and total trading volumes for all exchange-listed securities. It includes detailed trade-by-trade data such as transaction time, price, and share count for each short sale, enabling granular analysis of market sentiment and trading behavior. By examining the ratio of short sale volume to total volume, analysts can identify potential mean reversion or momentum signals, assess market pressure from short sellers, and detect possible short squeezes. This information is valuable for predicting price movements, understanding market dynamics, and developing quantitative trading strategies.",
+      "category": {
+        "id": "shortinterest",
+        "name": "Short Interest"
+      },
+      "subcategory": {
+        "id": "shortinterest-short-sale-models",
+        "name": "Short Sale Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "valueScore": 3.0,
+      "userCount": 271,
+      "alphaCount": 497,
+      "fieldCount": 4,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Short Interest Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/25195878621975-Getting-started-with-Short-Interest-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "web_traffic_engage",
+      "name": "Web Traffic Engagement Signals",
+      "description": "This dataset provides processed web and app traffic metrics, including page views, visits, bounce rates, and engagement statistics for a wide range of companies and platforms. By leveraging time-series operations and autoregressive models, it generates predictive signals based on natural day intervals, capturing user behavior across weekends and holidays. The data is enriched to highlight trends in user interest, retention, and conversion, offering valuable insights into business momentum, market share shifts, and competitive positioning. These digital engagement indicators can serve as leading signals for revenue growth, customer acquisition, and overall business health, making them useful for forecasting price movements and identifying early inflection points in company performance.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-aiml-data",
+        "name": "AI/ML Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.5416,
+      "coverage": 0.433,
+      "valueScore": 3.0,
+      "userCount": 378,
+      "alphaCount": 1261,
+      "fieldCount": 105,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    },
+    {
+      "id": "workforce_flow_skills",
+      "name": "Global Workforce Flow and Skills Analytics",
+      "description": "This dataset provides comprehensive, monthly-tracked information on workforce dynamics, including headcount, inflows, outflows, seniority, roles, skills, salaries, and prestige across thousands of companies and regions. It aggregates data from online professional profiles and job postings, standardizing job titles and skill clusters for robust cross-company and cross-industry analysis. The dataset includes detailed metrics on employee transitions, skill acquisition, layoffs, and sentiment from employee reviews, offering granular insights into talent flow, workforce optimization, and organizational health. By monitoring changes in hiring, attrition, and skill trends, investors and analysts can identify early signals of operational strength or weakness, anticipate company performance shifts, and enhance fundamental models for predicting stock price movements.",
+      "category": {
+        "id": "other",
+        "name": "Other"
+      },
+      "subcategory": {
+        "id": "other-employee-data",
+        "name": "Employee Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "dateCoverage": 0.9507,
+      "coverage": 0.5703,
+      "valueScore": 4.0,
+      "userCount": 103,
+      "alphaCount": 204,
+      "fieldCount": 26,
+      "pyramidMultiplier": 1.4,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateUpdated": "2026-03-01",
+      "underutilized": true,
+      "researchPapers": [
+        {
+          "type": "discussion",
+          "title": "Getting started with Other Datasets",
+          "url": "https://support.worldquantbrain.com/hc/en-us/community/posts/27493637356439-Getting-started-with-Other-Datasets"
+        }
+      ]
+    }
+  ]
+}

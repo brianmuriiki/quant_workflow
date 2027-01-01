@@ -15,6 +15,10 @@ from collections import defaultdict
 from pathlib import Path
 
 from brain_research.alpha_research.engine import build_candidate
+from brain_research.autonomous.feedback import (
+    candidate_priority_from_feedback,
+    rank_generation_options,
+)
 from brain_research.expression_intelligence.templates import (
     available_templates,
     render_template,
@@ -59,8 +63,92 @@ PARAMETER_ROTATIONS = {
     "d": [5, 10, 20, 40, 60],
     "window": [60, 120, 252],
     "decay": [0, 2, 4, 5, 8],
-    "neutralization": ["SUBINDUSTRY", "INDUSTRY", "MARKET"],
+    "neutralization": ["SUBINDUSTRY", "INDUSTRY", "MARKET", "SECTOR"],
+    "group": ["subindustry", "industry", "sector"],
 }
+
+_TS_UNARY_OPS = (
+    "ts_zscore",
+    "ts_rank",
+    "ts_mean",
+    "ts_delta",
+    "ts_av_diff",
+    "ts_decay_linear",
+    "ts_std_dev",
+    "ts_ir",
+)
+_CS_UNARY_OPS = ("rank", "zscore", "scale", "normalize", "winsorize")
+_BINARY_COMBINE_OPS = ("add", "subtract", "multiply", "divide")
+_GROUP_OPS = ("group_neutralize", "group_rank", "group_zscore", "group_scale")
+
+
+def synthesize_dynamic_expression(
+    field_ids,
+    operator_names,
+    *,
+    variation,
+    d,
+    window,
+    group="subindustry",
+):
+    """Synthesize a structurally varied 2- or 3-field Fast Expression.
+
+    Uses only operators present in ``operator_names``. Callers MUST pass the
+    result through ``validate_expression(..., field_count_rule='2_or_3')``.
+    Returns ``(expression, used_operators, name)`` or ``None`` if too few
+    catalogued operators exist.
+    """
+    known = {str(op).lower() for op in operator_names}
+    count = len(field_ids)
+    if count not in (2, 3):
+        return None
+
+    ts_ops = [op for op in _TS_UNARY_OPS if op in known]
+    cs_ops = [op for op in _CS_UNARY_OPS if op in known]
+    bin_ops = [op for op in _BINARY_COMBINE_OPS if op in known]
+    grp_ops = [op for op in _GROUP_OPS if op in known]
+    if not (ts_ops and cs_ops and bin_ops and grp_ops):
+        return None
+
+    used = []
+
+    def _track(op):
+        if op not in used:
+            used.append(op)
+        return op
+
+    def _term(field_id, idx):
+        ts_op = _track(ts_ops[(variation + idx * 3) % len(ts_ops)])
+        cs_op = _track(cs_ops[(variation // 3 + idx) % len(cs_ops)])
+        lookback = d if ts_op in ("ts_delta", "ts_mean", "ts_av_diff") else window
+        return f"{cs_op}({ts_op}({field_id}, {lookback}))"
+
+    # Special 2-field correlation / interaction branch when ts_corr is available.
+    if count == 2 and "ts_corr" in known and (variation % 7 == 0):
+        grp_op = _track(grp_ops[variation % len(grp_ops)])
+        cs_op = _track(cs_ops[(variation // 2) % len(cs_ops)])
+        _track("ts_corr")
+        expr = f"{grp_op}({cs_op}(ts_corr({field_ids[0]}, {field_ids[1]}, {window})), {group})"
+        return expr, used, f"dynamic_corr_{grp_op}"
+
+    # Build combined expression for 2 or 3 distinct fields.
+    b1 = _track(bin_ops[variation % len(bin_ops)])
+    t0 = _term(field_ids[0], 0)
+    t1 = _term(field_ids[1], 1)
+    if count == 2:
+        combined = f"{b1}({t0}, {t1})"
+    else:
+        b2 = _track(bin_ops[(variation // 5 + 1) % len(bin_ops)])
+        t2 = _term(field_ids[2], 2)
+        combined = f"{b2}({b1}({t0}, {t1}), {t2})"
+
+    grp_op = _track(grp_ops[(variation // 11) % len(grp_ops)])
+    if "signed_power" in known and (variation % 5 == 0):
+        _track("signed_power")
+        expr = f"{grp_op}(signed_power({combined}, 0.5), {group})"
+        return expr, used, f"dynamic_power_{b1}_{grp_op}"
+    expr = f"{grp_op}({combined}, {group})"
+    return expr, used, f"dynamic_{b1}_{grp_op}"
 
 
 def _stable_int(*parts):
@@ -136,55 +224,6 @@ def _select_field_tuple(pool, count, offset, step):
     if len(selected) < count:
         return None
     return selected
-
-
-def _family_pool(compatible_fields, family):
-    keywords = family.get("keywords") or []
-    if family.get("key") == "cross_category":
-        # Prefer distinct categories, then distinct subcategories; never
-        # pretend two fields from the same category are cross-category.
-        categories = defaultdict(list)
-        subcategories = defaultdict(list)
-        for field in compatible_fields:
-            categories[str(field.get("category") or "")].append(field)
-            subcategories[str(field.get("subcategory") or "")].append(field)
-        if len(categories) >= 2:
-            ordered = sorted(
-                (cat for cat in categories if cat),
-                key=lambda cat: (
-                    _stable_int(cat, "cross_category") % 997,
-                    cat,
-                ),
-            )
-            pool = []
-            for cat in ordered:
-                pool.append(categories[cat][0])
-                pool.append(categories[cat][-1])
-            # Keep full pools accessible via all fields sorted by category.
-            return [
-                field for cat in ordered for field in categories[cat]
-            ], "category"
-        if len(subcategories) >= 2:
-            ordered = sorted(
-                (sub for sub in subcategories if sub),
-                key=lambda sub: (_stable_int(sub, "cross_category") % 997, sub),
-            )
-            return [
-                field for sub in ordered for field in subcategories[sub]
-            ], "subcategory"
-        return [], None
-    matched = _candidate_fields(
-        compatible_fields,
-        keywords,
-        region=compatible_fields[0].get("__region__", ""),
-        universe=compatible_fields[0].get("__universe__", ""),
-        delay=compatible_fields[0].get("__delay__", 1),
-    )
-    # _candidate_fields filters by field compatibility itself; above markers
-    # are only used to let it pass. Return the underlying fields in score order.
-    if matched:
-        return [item["field"] for item in matched], "keywords"
-    return [], None
 
 
 def _family_fields(fields, family, region, universe, delay):
@@ -330,6 +369,8 @@ def generate_candidates(
     candidates_created = 0
     candidates_enqueued = 0
     family_counts = defaultdict(int)
+    field_count_distribution = defaultdict(int)
+    failed_field_sets = set(feedback.get("failed_field_sets") or [])
 
     seed = int(config.get("autonomous", {}).get("seed", 20270101))
     default_decay = int(
@@ -339,6 +380,15 @@ def generate_candidates(
         PARAMETER_ROTATIONS["decay"] = sorted(
             set(PARAMETER_ROTATIONS["decay"]) | {default_decay}
         )
+
+    # Feedback-guided parameter ordering (keeps untried options exploring).
+    ranked_decays = rank_generation_options(
+        feedback, PARAMETER_ROTATIONS["decay"], "by_decay"
+    )
+    ranked_neutralizations = rank_generation_options(
+        feedback, PARAMETER_ROTATIONS["neutralization"], "by_neutralization"
+    )
+    family_feedback = (feedback.get("by_family") or {})
 
     for target in ordered_plan:
         if candidates_created >= limit:
@@ -362,20 +412,22 @@ def generate_candidates(
             configuration_stats.append(entry)
             continue
 
-        family_rotation = cycle_index % max(1, len(HYPOTHESIS_FAMILIES))
-        rotated_families = (
-            HYPOTHESIS_FAMILIES[family_rotation:]
-            + HYPOTHESIS_FAMILIES[:family_rotation]
-        )
-        # Keep true family priority as primary sort but break ties with
-        # stable cycle rotation so runs explore across families.
-        rotated_families = sorted(
-            HYPOTHESIS_FAMILIES,
-            key=lambda fam: (
-                -int(fam.get("priority_base", 0)),
+        # Combine base priority with actual observed family feedback.
+        def _family_sort_key(fam):
+            entry = family_feedback.get(str(fam.get("key"))) or {}
+            fb_score = 0.0
+            if entry.get("avg_sharpe") is not None:
+                fb_score += float(entry["avg_sharpe"]) * 10.0
+            if entry.get("avg_fitness") is not None:
+                fb_score += float(entry["avg_fitness"]) * 5.0
+            if entry.get("qualifying"):
+                fb_score += 20.0
+            return (
+                -(int(fam.get("priority_base", 0)) + fb_score),
                 _stable_int(seed, cycle_index, fam.get("key")) % 997,
-            ),
-        )
+            )
+
+        rotated_families = sorted(HYPOTHESIS_FAMILIES, key=_family_sort_key)
 
         for family in rotated_families:
             if candidates_created >= limit:
@@ -451,6 +503,15 @@ def generate_candidates(
                             field_ids.append(fid)
                     if len(field_ids) != field_count:
                         continue
+                    field_set_key = "|".join(sorted(field_ids))
+                    if (
+                        attempt < attempts - 8
+                        and field_set_key in failed_field_sets
+                    ):
+                        # Prefer untried field combinations before revisiting
+                        # sets with zero qualifying results so far.
+                        skipped["deprioritized_failed_field_set"] += 1
+                        continue
 
                     variation = _stable_int(
                         seed, cycle_index, config_key, family.get("key"),
@@ -476,6 +537,7 @@ def generate_candidates(
                         field_catalogue,
                         operator_index,
                         field_count_rule="2_or_3",
+                        max_operators=getattr(policy, "max_operators", 8),
                     )
                     if not validation.get("valid"):
                         skipped["expression_validation_failed"] += 1
@@ -490,13 +552,23 @@ def generate_candidates(
                         skipped["field_count_not_allowed"] += 1
                         continue
 
-                    decay = PARAMETER_ROTATIONS["decay"][
-                        (variation // 17) % len(PARAMETER_ROTATIONS["decay"])
+                    decay = ranked_decays[
+                        (variation // 17) % len(ranked_decays)
                     ]
-                    neutralization = PARAMETER_ROTATIONS["neutralization"][
-                        (variation // 31)
-                        % len(PARAMETER_ROTATIONS["neutralization"])
+                    neutralization = ranked_neutralizations[
+                        (variation // 31) % len(ranked_neutralizations)
                     ]
+                    fb_priority = candidate_priority_from_feedback(
+                        feedback,
+                        region,
+                        len(field_ids),
+                        decay,
+                        neutralization=neutralization,
+                        family_key=family.get("key"),
+                        operator_combo="+".join(
+                            sorted(set(template.get("required_operators") or []))
+                        ),
+                    )
                     hypothesis = {
                         "hypothesis_id": "H-AUTO-"
                         + hashlib.sha256(
@@ -527,12 +599,12 @@ def generate_candidates(
                             "score": round(
                                 min(
                                     1.0,
-                                    float(family.get("priority_base", 0))
-                                    / 100.0,
+                                    0.5 * (float(family.get("priority_base", 0)) / 100.0)
+                                    + 0.5 * fb_priority,
                                 ),
                                 4,
                             ),
-                            "label": "metadata_priority",
+                            "label": "feedback_and_metadata_priority",
                         },
                         "template": {
                             "name": template.get("name"),
@@ -548,6 +620,7 @@ def generate_candidates(
                         operator_index,
                         field_count_rule="2_or_3",
                         require_verified_compatibility=True,
+                        max_operators=getattr(policy, "max_operators", 8),
                     )
                     if candidate["status"] != "validated":
                         skipped["candidate_validation_failed"] += 1
@@ -606,6 +679,7 @@ def generate_candidates(
                     )
                     candidates_created += 1
                     family_counts[family.get("key")] += 1
+                    field_count_distribution[int(validation.get("distinct_field_count", field_count))] += 1
                     entry["generated"] += 1
                     created_experiments.append(experiment_id)
                     add_event(
@@ -646,6 +720,172 @@ def generate_candidates(
                 if generated_for_template:
                     continue
 
+        # Dynamic AST-safe synthesis fallback: explores structurally varied
+        # 2- and 3-field expressions beyond static templates when budget remains.
+        if candidates_created < limit and len(fields) >= min(allowed_counts):
+            dyn_counts = sorted(allowed_counts)
+            for attempt in range(32):
+                if candidates_created >= limit:
+                    break
+                variation = _stable_int(seed, cycle_index, config_key, "dynamic", attempt)
+                field_count = dyn_counts[variation % len(dyn_counts)]
+                if len(fields) < field_count:
+                    continue
+                selected_fields = _select_field_tuple(
+                    fields,
+                    field_count,
+                    variation % len(fields),
+                    3 + (variation % max(1, len(fields) - 1)),
+                )
+                if not selected_fields:
+                    continue
+                field_ids = []
+                for field in selected_fields:
+                    fid = str(field.get("id"))
+                    if fid not in field_ids:
+                        field_ids.append(fid)
+                if len(field_ids) != field_count:
+                    continue
+                field_set_key = "|".join(sorted(field_ids))
+                if attempt < 24 and field_set_key in failed_field_sets:
+                    skipped["deprioritized_failed_field_set"] += 1
+                    continue
+                params = {
+                    "d": PARAMETER_ROTATIONS["d"][variation % len(PARAMETER_ROTATIONS["d"])],
+                    "window": PARAMETER_ROTATIONS["window"][(variation // 5) % len(PARAMETER_ROTATIONS["window"])],
+                }
+                group = PARAMETER_ROTATIONS["group"][(variation // 7) % len(PARAMETER_ROTATIONS["group"])]
+                synthesized = synthesize_dynamic_expression(
+                    field_ids,
+                    operator_names,
+                    variation=variation,
+                    d=params["d"],
+                    window=params["window"],
+                    group=group,
+                )
+                if synthesized is None:
+                    break
+                expression, used_ops, dyn_name = synthesized
+                validation = validate_expression(
+                    expression,
+                    field_catalogue,
+                    operator_index,
+                    field_count_rule="2_or_3",
+                    max_operators=getattr(policy, "max_operators", 8),
+                )
+                if not validation.get("valid"):
+                    skipped["dynamic_validation_failed"] += 1
+                    continue
+                expr_fp = validation.get("fingerprint")
+                if expr_fp in existing_expression_fps:
+                    skipped["duplicate_expression_fingerprint"] += 1
+                    continue
+                if int(validation.get("distinct_field_count", 0)) not in allowed_counts:
+                    skipped["field_count_not_allowed"] += 1
+                    continue
+                decay = ranked_decays[(variation // 17) % len(ranked_decays)]
+                neutralization = ranked_neutralizations[(variation // 31) % len(ranked_neutralizations)]
+                fb_priority = candidate_priority_from_feedback(
+                    feedback,
+                    region,
+                    len(field_ids),
+                    decay,
+                    neutralization=neutralization,
+                    family_key="dynamic_synthesis",
+                    operator_combo="+".join(sorted(set(used_ops))),
+                )
+                hypothesis = {
+                    "hypothesis_id": "H-DYN-" + hashlib.sha256(f"{config_key}|{expr_fp}".encode("utf-8")).hexdigest()[:10],
+                    "title": f"Dynamic synthesis ({dyn_name}): {', '.join(field_ids)}",
+                    "economic_rationale": (
+                        f"Evidence-guided dynamic multi-field combination ({dyn_name}) "
+                        f"testing interaction/composite structure across verified fields {', '.join(field_ids)}."
+                    ),
+                    "required_fields": field_ids,
+                    "required_operators": used_ops,
+                    "dataset_ids": sorted({
+                        str(field.get("dataset_id"))
+                        for field in selected_fields
+                        if field.get("dataset_id")
+                    }),
+                    "region": region,
+                    "universe": universe,
+                    "delay": delay,
+                    "decay_proposal": decay,
+                    "neutralization_proposal": neutralization,
+                    "candidate_expression": expression,
+                    "research_priority": {"score": round(fb_priority, 4), "label": "dynamic_feedback_priority"},
+                    "template": {"name": dyn_name, "description": "AST-validated dynamic synthesis"},
+                }
+                candidate = build_candidate(
+                    hypothesis,
+                    field_catalogue,
+                    operator_index,
+                    field_count_rule="2_or_3",
+                    require_verified_compatibility=True,
+                    max_operators=getattr(policy, "max_operators", 8),
+                )
+                if candidate["status"] != "validated":
+                    skipped["candidate_validation_failed"] += 1
+                    continue
+                if candidate["fingerprint"] in existing_candidate_fps or candidate["expression_fingerprint"] in existing_expression_fps:
+                    skipped["duplicate_candidate_fingerprint"] += 1
+                    continue
+                experiment_id = add_experiment(
+                    conn,
+                    candidate["fingerprint"],
+                    candidate["expression"],
+                    candidate["hypothesis_title"] or candidate["hypothesis_id"],
+                    candidate["settings"]["region"],
+                    candidate["settings"],
+                    status="validated",
+                    hypothesis_id=candidate["hypothesis_id"],
+                    universe=candidate["settings"].get("universe"),
+                    delay=candidate["settings"].get("delay"),
+                    decay=candidate["settings"].get("decay"),
+                    neutralization=candidate["settings"].get("neutralization"),
+                    expression_fingerprint=candidate["expression_fingerprint"],
+                    dataset_ids=candidate["datasets"],
+                    field_ids=candidate["fields"],
+                    operator_ids=candidate["operators"],
+                    validation_status=candidate["validation_status"],
+                    validation_errors=candidate["validation_errors"],
+                    rejection_reason=candidate["rejection_reason"],
+                    simulation_status="not_submitted",
+                    source_catalogue_version=str(field_catalogue.get("generated_at") or "unknown"),
+                    research_rationale=candidate["rationale"],
+                    notes=(
+                        f"Autonomous cycle {cycle_index}; family dynamic_synthesis; "
+                        f"template {dyn_name}; parameters={params}; decay={decay}; "
+                        f"neutralization={neutralization}"
+                    ),
+                )
+                existing_candidate_fps.add(candidate["fingerprint"])
+                existing_expression_fps.add(candidate["expression_fingerprint"])
+                candidates_created += 1
+                family_counts["dynamic_synthesis"] += 1
+                field_count_distribution[int(validation.get("distinct_field_count", field_count))] += 1
+                entry["generated"] += 1
+                created_experiments.append(experiment_id)
+                add_event(conn, experiment_id, "autonomous_candidate_generated", {
+                    "cycle_index": cycle_index,
+                    "family": "dynamic_synthesis",
+                    "template": dyn_name,
+                    "parameters": params,
+                    "group": group,
+                    "decay": decay,
+                    "neutralization": neutralization,
+                })
+                try:
+                    job = enqueue_experiment(
+                        conn, experiment_id, policy, field_catalogue, operator_index, regional_report=regional_report
+                    )
+                    queued_jobs.append(job["id"])
+                    candidates_enqueued += 1
+                except QueueRejectionError as exc:
+                    skipped["queue_rejection"] += 1
+                    add_event(conn, experiment_id, "autonomous_queue_rejected", {"reason": str(exc)})
+
         configuration_stats.append(entry)
 
     return {
@@ -657,6 +897,10 @@ def generate_candidates(
         "queued_jobs": queued_jobs,
         "skipped": dict(sorted(skipped.items())),
         "family_counts": dict(sorted(family_counts.items())),
+        "field_count_distribution": {
+            str(key): value
+            for key, value in sorted(field_count_distribution.items())
+        },
         "configurations": configuration_stats,
         "evidence_basis": (
             "verified field compatibility for exact region/universe/delay; "

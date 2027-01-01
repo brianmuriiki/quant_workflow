@@ -1,0 +1,60 @@
+{
+  "generated_at": "2027-01-01T12:08:00+00:00",
+  "region": "USA",
+  "universe": "TOP3000",
+  "delay": 1,
+  "hypothesis_count": 3,
+  "hypotheses": [
+    {
+      "hypothesis_id": "H-USA-A02b",
+      "title": "60d IV spread deviation x negated log put-call OI ratio",
+      "family_key": "cross_category",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay_proposal": 8,
+      "neutralization_proposal": "SUBINDUSTRY",
+      "candidate_expression": "rank(multiply(winsorize(ts_av_diff(subtract(implied_volatility_call_60, implied_volatility_put_60), 40), std=4), -log(add(pcr_oi_270, 0.1))))",
+      "required_fields": ["implied_volatility_call_60", "implied_volatility_put_60", "pcr_oi_270"],
+      "required_operators": ["rank", "multiply", "winsorize", "ts_av_diff", "subtract", "log", "add"],
+      "dataset_ids": ["option8", "option9"],
+      "expected_signal_direction": "Positive: widening call-minus-put IV skew reinforced by low put/call open interest predicts upward equity drift.",
+      "economic_rationale": "Combines option8 (IV skew momentum) and option9 (pcr_oi_270, 29.9k alphas) via multiplicative interaction, outlier winsorization, and log compression.",
+      "research_priority": {"label": "high", "score": 0.98}
+    },
+    {
+      "hypothesis_id": "H-USA-A03b",
+      "title": "Synthetic 30d forward basis IR conditioned on volume surge",
+      "family_key": "volume_liquidity",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay_proposal": 6,
+      "neutralization_proposal": "SUBINDUSTRY",
+      "candidate_expression": "trade_when(volume > ts_mean(volume, 20), zscore(ts_ir(divide(subtract(forward_price_30, close), close), 20)), -1)",
+      "required_fields": ["volume", "forward_price_30", "close"],
+      "required_operators": ["trade_when", "ts_mean", "zscore", "ts_ir", "divide", "subtract"],
+      "dataset_ids": ["option9", "pv1"],
+      "expected_signal_direction": "Positive: consistent positive synthetic forward-to-spot basis during active volume regimes signals institutional call demand.",
+      "economic_rationale": "Event-gated alpha using trade_when, time-series information ratio (ts_ir), and cross-sectional zscore on synthetic forward basis vs spot price.",
+      "research_priority": {"label": "high", "score": 0.97}
+    },
+    {
+      "hypothesis_id": "H-USA-A09b",
+      "title": "10d option breakeven asymmetry change (Gaussian quantile)",
+      "family_key": "sentiment",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay_proposal": 8,
+      "neutralization_proposal": "INDUSTRY",
+      "candidate_expression": "quantile(ts_decay_linear(ts_delta(divide(subtract(call_breakeven_10, close), subtract(close, put_breakeven_10)), 10), 6), driver=\"gaussian\")",
+      "required_fields": ["call_breakeven_10", "put_breakeven_10", "close"],
+      "required_operators": ["quantile", "ts_decay_linear", "ts_delta", "divide", "subtract"],
+      "dataset_ids": ["option9", "pv1"],
+      "expected_signal_direction": "Positive: expanding upside vs downside 10d option-implied breakeven distance signals bullish market-implied skew.",
+      "economic_rationale": "Novel breakeven asymmetry ratio transformed with ts_delta, ts_decay_linear, and Gaussian quantile mapping (option9 + pv1).",
+      "research_priority": {"label": "high", "score": 0.94}
+    }
+  ]
+}

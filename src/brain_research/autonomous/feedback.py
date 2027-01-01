@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -62,6 +63,23 @@ def _number(value):
     return float(value)
 
 
+def _operator_ids(experiment):
+    if not isinstance(experiment, dict):
+        return []
+    values = experiment.get("operator_ids")
+    if isinstance(values, list):
+        return [str(item) for item in values if item]
+    raw = experiment.get("operator_ids_json")
+    if isinstance(raw, str) and raw:
+        try:
+            parsed = json.loads(raw)
+        except (TypeError, ValueError):
+            return []
+        if isinstance(parsed, list):
+            return [str(item) for item in parsed if item]
+    return []
+
+
 def compute_research_feedback(conn, policy):
     """Compute evidence-based research statistics from stored results only."""
     results = list_simulation_results(conn)
@@ -72,6 +90,8 @@ def compute_research_feedback(conn, policy):
     by_field_count = {}
     by_decay = {}
     by_neutralization = {}
+    by_family = {}
+    by_operator_combo = {}
     by_classification = Counter()
     field_set_stats = defaultdict(lambda: {
         "attempts": 0,
@@ -83,14 +103,6 @@ def compute_research_feedback(conn, policy):
         "best_sharpe": None,
         "best_fitness": None,
         "regions": set(),
-    })
-    region_metric = defaultdict(lambda: {
-        "attempts": 0,
-            "qualifying": 0,
-            "sharpe_sum": 0.0,
-            "fitness_sum": 0.0,
-            "sharpe_count": 0,
-            "fitness_count": 0,
     })
 
     def bump(bucket, key, sharpe, fitness, qualifying):
@@ -158,6 +170,13 @@ def compute_research_feedback(conn, policy):
             fitness,
             qualifying,
         )
+        notes = str((experiment or {}).get("notes") or "")
+        family_match = re.search(r"family\s+([a-z0-9_]+)", notes, re.I)
+        family_key = family_match.group(1).lower() if family_match else "unknown"
+        bump(by_family, family_key, sharpe, fitness, qualifying)
+        ops = sorted(set(_operator_ids(experiment)))
+        if ops:
+            bump(by_operator_combo, "+".join(ops), sharpe, fitness, qualifying)
 
         if fields:
             key = "|".join(sorted(set(fields)))
@@ -220,18 +239,26 @@ def compute_research_feedback(conn, policy):
         if stats["qualifying"] == 0:
             failed_field_sets.append(key)
 
+    qualifying_count = 0
+    for result in results:
+        experiment = get_experiment(conn, result.get("experiment_id"))
+        if evaluate_result_qualification(result, policy, experiment)[
+            "qualifies"
+        ]:
+            qualifying_count += 1
+
     feedback = {
         "generated_at": utc_now(),
         "total_results": total,
-        "qualifying_results": sum(
-            1 for value in by_classification.values()
-        ) if False else None,
+        "qualifying_results": qualifying_count,
         "by_region": finalize_bucket(by_region),
         "by_universe": finalize_bucket(by_universe),
         "by_configuration": finalize_bucket(by_configuration),
         "by_field_count": finalize_bucket(by_field_count),
         "by_decay": finalize_bucket(by_decay),
         "by_neutralization": finalize_bucket(by_neutralization),
+        "by_family": finalize_bucket(by_family),
+        "by_operator_combo": finalize_bucket(by_operator_combo),
         "by_classification": dict(sorted(by_classification.items())),
         "field_sets": field_sets,
         "failed_field_sets": sorted(failed_field_sets),
@@ -240,14 +267,6 @@ def compute_research_feedback(conn, policy):
             "and are not imputed"
         ),
     }
-    qualifying_count = 0
-    for result in results:
-        experiment = get_experiment(conn, result.get("experiment_id"))
-        if evaluate_result_qualification(result, policy, experiment)[
-            "qualifies"
-        ]:
-            qualifying_count += 1
-    feedback["qualifying_results"] = qualifying_count
     return feedback
 
 
@@ -255,14 +274,29 @@ def save_feedback(feedback, path):
     return _atomic_json(path, feedback)
 
 
-def candidate_priority_from_feedback(feedback, region, field_count, decay):
+def candidate_priority_from_feedback(
+    feedback,
+    region,
+    field_count,
+    decay,
+    neutralization=None,
+    family_key=None,
+    operator_combo=None,
+):
     """Small evidence-based priority nudge; never a performance claim."""
     score = 0.5
-    for bucket, key in (
+    lookups = [
         ("by_region", region),
         ("by_field_count", str(field_count)),
         ("by_decay", str(decay)),
-    ):
+    ]
+    if neutralization is not None:
+        lookups.append(("by_neutralization", str(neutralization)))
+    if family_key is not None:
+        lookups.append(("by_family", str(family_key)))
+    if operator_combo is not None:
+        lookups.append(("by_operator_combo", str(operator_combo)))
+    for bucket, key in lookups:
         entry = (feedback or {}).get(bucket, {}).get(str(key))
         if not entry:
             continue
@@ -275,3 +309,27 @@ def candidate_priority_from_feedback(feedback, region, field_count, decay):
         if entry.get("qualifying"):
             score += 0.05
     return max(0.05, min(0.95, round(score, 4)))
+
+
+def rank_generation_options(feedback, options, bucket):
+    """Order candidate parameter options by observed Sharpe/Fitness evidence."""
+    table = (feedback or {}).get(bucket) or {}
+
+    def key(option):
+        entry = table.get(str(option)) or {}
+        attempts = int(entry.get("attempts") or 0)
+        avg_sharpe = entry.get("avg_sharpe")
+        avg_fitness = entry.get("avg_fitness")
+        qualifying = int(entry.get("qualifying") or 0)
+        # Mild exploration bonus for untried options so search never collapses.
+        if attempts == 0:
+            score = 0.15
+        else:
+            score = (
+                (float(avg_sharpe) if avg_sharpe is not None else 0.0)
+                + 0.5 * (float(avg_fitness) if avg_fitness is not None else 0.0)
+                + 1.0 * qualifying
+            )
+        return (-score, attempts, str(option))
+
+    return sorted(options, key=key)

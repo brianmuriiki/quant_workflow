@@ -203,3 +203,46 @@
 - Reconciled `README.md`, `howtouse.md`, and `docs/` with current
   disabled/dry-run config, strict 2/3 fields, 4 concurrency, regional
   evidence states, and preserved historical ledger/backups.
+
+
+## 2027-01-01 — Autonomous Research & Simulation Engine
+
+- **Config enabled for unattended research**: `simulation_policy` in
+  `config/research.yaml` now sets `enabled: true`, `dry_run: false`,
+  `allow_automatic_submission: true`, `require_human_approval: false`,
+  `max_concurrent_simulations: 4`, `max_qualifying_alphas: 10`,
+  `target_sharpe: 2.2`, `target_fitness: 1.0`,
+  `allowed_distinct_field_counts: [2, 3]`. Alpha submission and live trading
+  remain hard-disabled.
+- **Bug fixes**:
+  - `autonomous/orchestrator.py`: fixed `except QueueRejectionError` so it no
+    longer wrongly quarantines the next innocent queued job after
+    `run_simulations()` already quarantined the offending job; added hot-reload
+    of `field_catalogue` and `regional_intelligence` after a live sync cycle.
+  - `autonomous/generator.py`: removed dead `_family_pool` and redundant
+    `rotated_families` assignment; added `field_count_distribution` (`2`/`3`)
+    reporting; deprioritized `failed_field_sets` so untried field pairs are
+    explored first.
+  - `autonomous/feedback.py`: removed dead `region_metric` and placeholder
+    expression; added `by_family` hypothesis-family statistics parsed from
+    experiment notes.
+  - `synchronization/synchronizer.py`: when `discover=False`, reuse persisted
+    `knowledge/platform/simulation_options.json` (`cached_authenticated_options_schema`)
+    instead of downgrading live OPTIONS evidence to `metadata_only`.
+  - `scripts/run_autonomous_research.py`: added `--stop`, `--resume`,
+    `--status`, and default-to-`run` CLI shortcuts alongside subcommands.
+  - `scripts/simulation_report.py`: added live `qualifying_alphas_found / 10`
+    qualification progress section.
+- **Zero-network ASI cache replay**: replayed existing cached
+  `ASI_MINVOL1M_D1` raw pages into normalized catalogues (fresh backups
+  `dataset_catalogue.json.pre_asi_cache_replay.bak` and
+  `field_catalogue.json.pre_asi_cache_replay.bak` preserved):
+  datasets `75 -> 181` (+106), fields `1058 -> 1769` (+711 across 16 ASI
+  datasets), rebuilt `unified_catalogue.json` (valid, 1,769 relationships),
+  refreshed local snapshots with zero network calls.
+- **Tests**: added `tests/test_autonomous_engine.py` covering strict 2/3-field
+  AST validation, OPTIONS discovery & unsupported TWN, strict qualification
+  thresholds & missing metrics, fair scheduling & 4-job concurrency, 10-alpha
+  target detection & stop, HTTP 429 / auth expiry / ambiguous submission stops,
+  orphaned `submitting` recovery, `QueueRejectionError` quarantine regression,
+  generator field-count distribution, and CLI shortcuts. Full suite: **223 passed**.

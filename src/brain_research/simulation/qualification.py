@@ -58,6 +58,45 @@ def _experiment_field_ids(experiment):
     return []
 
 
+def _extract_platform_checks(result):
+    """Extract recorded platform eligibility checks from raw_alpha_json."""
+    raw_alpha = result.get("raw_alpha")
+    if not isinstance(raw_alpha, dict):
+        raw_text = result.get("raw_alpha_json")
+        if isinstance(raw_text, str) and raw_text:
+            try:
+                parsed = json.loads(raw_text)
+                raw_alpha = parsed if isinstance(parsed, dict) else {}
+            except (TypeError, ValueError):
+                raw_alpha = {}
+        else:
+            raw_alpha = {}
+    is_block = raw_alpha.get("is")
+    checks = is_block.get("checks") if isinstance(is_block, dict) else []
+    if not isinstance(checks, list):
+        checks = []
+    cleaned = []
+    failed = []
+    pending = []
+    for item in checks:
+        if not isinstance(item, dict):
+            continue
+        name = str(item.get("name") or "").strip()
+        outcome = str(item.get("result") or "").strip().upper()
+        entry = {
+            "name": name,
+            "result": outcome or None,
+            "value": item.get("value"),
+            "limit": item.get("limit"),
+        }
+        cleaned.append(entry)
+        if outcome == "FAIL":
+            failed.append(name or "UNKNOWN")
+        elif outcome == "PENDING":
+            pending.append(name or "UNKNOWN")
+    return cleaned, failed, pending
+
+
 def evaluate_result_qualification(result, policy, experiment=None):
     """Evaluate one stored result against strict qualification conditions."""
     reasons = []
@@ -121,6 +160,18 @@ def evaluate_result_qualification(result, policy, experiment=None):
     else:
         reasons.append("Associated experiment record is missing.")
 
+    platform_checks, failed_checks, pending_checks = _extract_platform_checks(result)
+    self_corr = _number(metrics.get("self_correlation"))
+    prod_corr = _number(metrics.get("production_correlation"))
+    platform_submitable = bool(
+        len(reasons) == 0
+        and len(failed_checks) == 0
+        and len(pending_checks) == 0
+        and self_corr is not None
+        and prod_corr is not None
+        and bool(platform_checks)
+    )
+
     return {
         "qualifies": len(reasons) == 0,
         "reasons": reasons,
@@ -131,6 +182,10 @@ def evaluate_result_qualification(result, policy, experiment=None):
         "allowed_distinct_field_counts": sorted(allowed_counts),
         "simulation_id": result.get("simulation_id"),
         "alpha_id": result.get("alpha_id"),
+        "platform_checks": platform_checks,
+        "failed_platform_checks": failed_checks,
+        "pending_platform_checks": pending_checks,
+        "platform_submitable": platform_submitable,
     }
 
 
@@ -189,6 +244,10 @@ def qualifying_alphas(conn, policy):
                     "classification": result.get("classification"),
                     "target_sharpe": evaluation["target_sharpe"],
                     "target_fitness": evaluation["target_fitness"],
+                    "platform_checks": evaluation["platform_checks"],
+                    "failed_platform_checks": evaluation["failed_platform_checks"],
+                    "pending_platform_checks": evaluation["pending_platform_checks"],
+                    "platform_submitable": evaluation["platform_submitable"],
                 })
                 continue
         if not evaluation["qualifies"]:

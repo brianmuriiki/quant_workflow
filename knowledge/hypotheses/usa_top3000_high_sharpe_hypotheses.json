@@ -1,0 +1,112 @@
+{
+  "generated_at": "2027-01-01T11:10:00+00:00",
+  "region": "USA",
+  "universe": "TOP3000",
+  "delay": 1,
+  "hypothesis_count": 5,
+  "hypotheses": [
+    {
+      "hypothesis_id": "H-USA-TOP3K-01",
+      "title": "ML composite + institutional flow momentum + annual earnings surprise",
+      "family_key": "cross_category",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay_proposal": 6,
+      "neutralization_proposal": "SUBINDUSTRY",
+      "candidate_expression": "group_neutralize(add(add(rank(mdl110_score), rank(ts_decay_linear(mdl238_global_change_rank, 10))), rank(actual_vs_predicted_surprise_pct_annual_earnings_long)), subindustry)",
+      "required_fields": [
+        "mdl110_score",
+        "mdl238_global_change_rank",
+        "actual_vs_predicted_surprise_pct_annual_earnings_long"
+      ],
+      "required_operators": ["group_neutralize", "add", "rank", "ts_decay_linear"],
+      "dataset_ids": ["model110", "model238", "analyst_revision_horizons"],
+      "expected_signal_direction": "Positive: stocks combining high ML factor score, accelerating institutional ownership, and positive long-horizon earnings surprise drift higher.",
+      "economic_rationale": "Fuses three orthogonal alpha pillars (multi-factor ML, institutional demand momentum, and post-earnings surprise drift) within subindustries to maximize information ratio and fitness while keeping turnover low.",
+      "research_priority": {"label": "high", "score": 0.96}
+    },
+    {
+      "hypothesis_id": "H-USA-TOP3K-02",
+      "title": "Quality + analyst sentiment minus 90-day idiosyncratic risk",
+      "family_key": "cross_category",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay_proposal": 6,
+      "neutralization_proposal": "INDUSTRY",
+      "candidate_expression": "group_neutralize(add(subtract(rank(mdl110_quality), rank(unsystematic_risk_last_90_days)), rank(ts_decay_linear(mdl110_analyst_sentiment, 5))), industry)",
+      "required_fields": [
+        "mdl110_quality",
+        "unsystematic_risk_last_90_days",
+        "mdl110_analyst_sentiment"
+      ],
+      "required_operators": ["group_neutralize", "add", "subtract", "rank", "ts_decay_linear"],
+      "dataset_ids": ["model110", "model51"],
+      "expected_signal_direction": "Positive: high-quality, low-idiosyncratic-volatility firms with strong analyst sentiment outperform on a risk-adjusted basis.",
+      "economic_rationale": "Captures the quality-minus-junk and low-idiosyncratic-risk anomalies reinforced by smoothed analyst sentiment, dampening drawdown and turnover for high Sharpe and Fitness.",
+      "research_priority": {"label": "high", "score": 0.94}
+    },
+    {
+      "hypothesis_id": "H-USA-TOP3K-03",
+      "title": "Smoothed multi-factor ML score + nonlinear tree alpha",
+      "family_key": "predictive_model_signals",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay_proposal": 4,
+      "neutralization_proposal": "SUBINDUSTRY",
+      "candidate_expression": "group_neutralize(add(rank(ts_decay_linear(mdl110_score, 10)), rank(ts_decay_linear(mdl110_tree, 10))), subindustry)",
+      "required_fields": [
+        "mdl110_score",
+        "mdl110_tree"
+      ],
+      "required_operators": ["group_neutralize", "add", "rank", "ts_decay_linear"],
+      "dataset_ids": ["model110"],
+      "expected_signal_direction": "Positive: consensus between linear/weighted multi-factor composite and nonlinear tree model forecasts stronger forward returns.",
+      "economic_rationale": "Combining a broad weighted factor score with a nonlinear tree model cancels idiosyncratic model error; 10-day linear decay controls turnover to elevate Fitness.",
+      "research_priority": {"label": "high", "score": 0.93}
+    },
+    {
+      "hypothesis_id": "H-USA-TOP3K-04",
+      "title": "SmartHoldings + SmartRatios debt coverage + Value-Momentum",
+      "family_key": "cross_category",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay_proposal": 8,
+      "neutralization_proposal": "SUBINDUSTRY",
+      "candidate_expression": "group_neutralize(add(add(rank(mdl238_global_rank), rank(star_v14_sr_coverage)), rank(mdl39_1_val_mo_region_rank)), subindustry)",
+      "required_fields": [
+        "mdl238_global_rank",
+        "star_v14_sr_coverage",
+        "mdl39_1_val_mo_region_rank"
+      ],
+      "required_operators": ["group_neutralize", "add", "rank"],
+      "dataset_ids": ["model238", "model36", "model39"],
+      "expected_signal_direction": "Positive: undervalued momentum stocks with strong balance-sheet coverage and institutional appeal avoid value traps and outperform.",
+      "economic_rationale": "Three slowly-moving structural signals (institutional holdings rank, credit coverage health, and value-momentum) generate very low turnover and durable alpha within subindustries.",
+      "research_priority": {"label": "high", "score": 0.92}
+    },
+    {
+      "hypothesis_id": "H-USA-TOP3K-05",
+      "title": "Analyst sentiment conviction minus 5-day price return reversal",
+      "family_key": "reversal",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay_proposal": 5,
+      "neutralization_proposal": "SUBINDUSTRY",
+      "candidate_expression": "group_neutralize(subtract(rank(mdl110_analyst_sentiment), rank(ts_decay_linear(five_day_total_return_dlr1, 5))), subindustry)",
+      "required_fields": [
+        "mdl110_analyst_sentiment",
+        "five_day_total_return_dlr1"
+      ],
+      "required_operators": ["group_neutralize", "subtract", "rank", "ts_decay_linear"],
+      "dataset_ids": ["model110", "analyst_earnings_ibes"],
+      "expected_signal_direction": "Positive: strong analyst sentiment names experiencing short-term pullbacks rebound strongly while weak-sentiment rallies fade.",
+      "economic_rationale": "Short-term liquidity-driven price reversals conditioned on analyst conviction exploit temporary mispricings with high Sharpe while smoothing the return leg to preserve Fitness.",
+      "research_priority": {"label": "high", "score": 0.91}
+    }
+  ]
+}

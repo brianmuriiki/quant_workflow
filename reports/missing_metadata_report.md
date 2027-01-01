@@ -1,21 +1,21 @@
 # Missing Metadata Report
 
-Generated: 2027-01-01T04:30:23.605824+00:00
+Generated: 2027-01-01T10:52:34.453467+00:00
 
 
 ## Summary
 
 | Check | Count |
 | --- | --- |
-| dataset_metadata_conflicts | 0 |
-| datasets | 75 |
+| dataset_metadata_conflicts | 34 |
+| datasets | 181 |
 | duplicate_datasets | 0 |
 | duplicate_fields | 0 |
 | field_metadata_conflicts | 0 |
-| fields | 1058 |
+| fields | 1769 |
 | incomplete_configurations | 0 |
 | incomplete_datasets | 0 |
-| incomplete_fields | 1058 |
+| incomplete_fields | 1769 |
 | missing_field_descriptions | 0 |
 | orphan_fields | 0 |
 | relationships | 0 |
@@ -230,11 +230,11 @@ _None._
 | anl10_analyst_innovation_sal_innovate_increase_fy1 | name |
 | anl10_analyst_innovation_sal_innovate_increase_fy2 | name |
 
-_Showing first 200 of 1058._
+_Showing first 200 of 1769._
 
 ## Metadata conflicts
 
-- Dataset conflicts: 0
+- Dataset conflicts: 34
 - Field conflicts: 0
 - Orphan fields: 0
 - Duplicate field IDs: 0

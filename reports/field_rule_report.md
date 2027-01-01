@@ -1,6 +1,6 @@
 # Field Rule Compliance Report
 
-Generated: 2027-01-01T04:30:23.631370+00:00
+Generated: 2027-01-01T10:52:34.466246+00:00
 
 
 Phase 2 rule: expressions must use exactly 2 or 3 distinct data fields; duplicate references count once. Historical experiments created before the rule are reported truthfully as non-compliant rather than silently rewritten.

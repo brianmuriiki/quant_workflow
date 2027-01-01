@@ -1,0 +1,729 @@
+{
+  "count": 375,
+  "results": [
+    {
+      "id": "abs_avg_pct_move_announcements_12",
+      "description": "Absolute average percent earnings move across the last 12 earnings announcements, measured at the time of the announcement",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 146,
+      "alphaCount": 238,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "absolute_average_announcement_percent_move",
+      "description": "Absolute average percentage earnings-day price move over the last 12 announcements",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 72,
+      "alphaCount": 136,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "aggregate_option_open_interest",
+      "description": "Total open interest",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 199,
+      "alphaCount": 394,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "aggregate_option_open_interest_2",
+      "description": "Total options open interest",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 38,
+      "alphaCount": 67,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "announcement_effect_10",
+      "description": "The earn effect for earnings date number 10",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 47,
+      "alphaCount": 60,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "announcement_effect_2",
+      "description": "The earn effect for earnings date number 2",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 68,
+      "alphaCount": 110,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "announcement_effect_3",
+      "description": "The earnings effect for earnings date number 3",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 32,
+      "alphaCount": 37,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "announcement_effect_7",
+      "description": "The earn effect for earnings date number7.",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 32,
+      "alphaCount": 44,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "announcement_effect_8",
+      "description": "The earn effect for earnings date number8.",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 30,
+      "alphaCount": 33,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "announcement_effect_9",
+      "description": "The earn effect for earnings date number9.",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 31,
+      "alphaCount": 37,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "atm_volatility_month1",
+      "description": "At-the-money implied volatility for month 1",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 53,
+      "alphaCount": 65,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "atm_volatility_month2",
+      "description": "At-the-money implied volatility for month 2",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 88,
+      "alphaCount": 111,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "atm_volatility_month3",
+      "description": "At-the-money implied volatility for month 3",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 31,
+      "alphaCount": 37,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "avg_option_volume_20d",
+      "description": "Average option volume for all strikes over the last 20 days",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 304,
+      "alphaCount": 510,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "best_fit_implied_announcement_effect",
+      "description": "The implied earnings effect needed to best fit the term structure of monthly implied volatilities (earnings-specific volatility add-on)",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 72,
+      "alphaCount": 103,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "days_to_expiry_month2",
+      "description": "Days to expiration for month 2",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 19,
+      "alphaCount": 22,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "days_to_expiry_month3",
+      "description": "Days to expiration for month 3 options",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 23,
+      "alphaCount": 25,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eighth_event_option_effect",
+      "description": "The earn effect for earnings date number8.",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 26,
+      "alphaCount": 34,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eighth_event_straddle_price_percent_of_equity",
+      "description": "Straddle or strangle price as a percent of stock price for earnings date number 8",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 76,
+      "alphaCount": 97,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eighth_historical_announcement_percent_move",
+      "description": "Percentage stock price move on the 8th prior earnings announcement (back 8)",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 147,
+      "alphaCount": 205,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eighth_historical_straddle_price_percent",
+      "description": "Earnings straddle/strangle price as a percentage of stock price for the 8th prior earnings date",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 82,
+      "alphaCount": 94,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eleventh_event_option_effect",
+      "description": "The earn effect for earnings date number11.",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 14,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eleventh_event_option_effect_2",
+      "description": "The earn effect for earnings date number11.",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9692,
+      "userCount": 7,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eleventh_event_straddle_price_percent_of_equity",
+      "description": "Cost of the earnings straddle/strangle as a percent of stock price for earnings event number 11",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 196,
+      "alphaCount": 255,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "eleventh_historical_announcement_percent_move",
+      "description": "The percentage move for earnings date number back11.",
+      "dataset": {
+        "id": "earnings4",
+        "name": "Effect of earnings announcement model"
+      },
+      "category": {
+        "id": "earnings",
+        "name": "Earnings"
+      },
+      "subcategory": {
+        "id": "earnings-earnings-estimates",
+        "name": "Earnings Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9693,
+      "userCount": 57,
+      "alphaCount": 67,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

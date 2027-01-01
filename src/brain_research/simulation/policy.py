@@ -22,6 +22,7 @@ DEFAULT_MAX_QUALIFYING_ALPHAS = 10
 DEFAULT_TARGET_SHARPE = 2.2
 DEFAULT_TARGET_FITNESS = 1.0
 DEFAULT_ALLOWED_DISTINCT_FIELD_COUNTS = (2, 3)
+DEFAULT_MAX_OPERATORS = 8
 
 
 def _as_bool(value, default=False):
@@ -122,6 +123,8 @@ class SimulationPolicy:
     target_sharpe: float = DEFAULT_TARGET_SHARPE
     target_fitness: float = DEFAULT_TARGET_FITNESS
     allowed_distinct_field_counts: tuple = DEFAULT_ALLOWED_DISTINCT_FIELD_COUNTS
+    max_operators: int = DEFAULT_MAX_OPERATORS
+    enforce_operator_limit: bool = True
     require_validated_expression: bool = True
     require_compatible_fields: bool = True
     require_verified_fields: bool = False
@@ -240,6 +243,16 @@ def policy_from_config(config):
         True,
     )
 
+    alpha_gen = (config or {}).get("alpha_generation") or {}
+    if not isinstance(alpha_gen, dict):
+        alpha_gen = {}
+    max_ops = _as_int(
+        raw.get("max_operators", alpha_gen.get("max_operators")),
+        DEFAULT_MAX_OPERATORS,
+    )
+    if max_ops <= 0:
+        raise SimulationPolicyError("max_operators must be positive.")
+
     policy = SimulationPolicy(
         enabled=_as_bool(raw.get("enabled"), False),
         dry_run=_as_bool(raw.get("dry_run"), True),
@@ -267,6 +280,14 @@ def policy_from_config(config):
         allowed_distinct_field_counts=_as_field_count_list(
             raw.get("allowed_distinct_field_counts"),
             DEFAULT_ALLOWED_DISTINCT_FIELD_COUNTS,
+        ),
+        max_operators=max_ops,
+        enforce_operator_limit=_as_bool(
+            raw.get(
+                "enforce_operator_limit",
+                alpha_gen.get("reject_operator_limit_exceeded"),
+            ),
+            True,
         ),
         require_validated_expression=_as_bool(
             raw.get("require_validated_expression", raw.get("require_validation")),

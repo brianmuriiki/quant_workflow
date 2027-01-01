@@ -1,0 +1,690 @@
+{
+  "count": 1324,
+  "results": [
+    {
+      "id": "actual_cashflow_per_share_value_quarterly",
+      "description": "Cash Flow Per Share - actual value for the quarter",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.4684,
+      "userCount": 1202,
+      "alphaCount": 2234,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "actual_dividend_value_quarterly",
+      "description": "Dividend - Actual value for the quarter",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.612,
+      "userCount": 457,
+      "alphaCount": 725,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_eps_value_quarterly",
+      "description": "Earnings Per Share (Income Statement/Per Share) (Actual)",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 2205,
+      "alphaCount": 4093,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "actual_sales_value_annual",
+      "description": "Sales - Actual Value",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9943,
+      "userCount": 496,
+      "alphaCount": 700,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "actual_sales_value_quarterly",
+      "description": "Sales - Value in financial services income statement (in millions)",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 863,
+      "alphaCount": 1584,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "actuals_reporting_currency",
+      "description": "Home currency of instrument",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 1.0,
+      "coverage": 0.9876,
+      "userCount": 233,
+      "alphaCount": 394,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": true
+    },
+    {
+      "id": "actuals_value_currency_code",
+      "description": "Pricing Currency where the security trades",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 4393,
+      "alphaCount": 6418,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2025-11-01",
+      "underutilized": false
+    },
+    {
+      "id": "adj_net_income_avg",
+      "description": "Average adjusted net profit, excluding non-recurring items, for the period.",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8557,
+      "userCount": 700,
+      "alphaCount": 1236,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "adj_net_income_median",
+      "description": "Median adjusted net profit, excluding non-recurring items, for the period.",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.8557,
+      "userCount": 479,
+      "alphaCount": 711,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "adj_net_income_stddev",
+      "description": "Standard deviation of adjusted net profit estimates, excluding non-recurring items.",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5597,
+      "userCount": 287,
+      "alphaCount": 377,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl4_adjusted_netincome_ft",
+      "description": "Adjusted net income - forecast type (revision/new/...)",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.8706,
+      "userCount": 35533,
+      "alphaCount": 73397,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "anl4_ads1detailafv110_bk",
+      "description": "Broker name (int)",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.688,
+      "userCount": 206,
+      "alphaCount": 365,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "anl4_ads1detailafv110_estvalue",
+      "description": "Estimation value",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6878,
+      "userCount": 110,
+      "alphaCount": 208,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "anl4_ads1detailafv110_person",
+      "description": "Broker Id",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.688,
+      "userCount": 499,
+      "alphaCount": 1165,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl4_ads1detailafv110_prevval",
+      "description": "The Previous Estimation of Financial Item",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6856,
+      "userCount": 125,
+      "alphaCount": 208,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "anl4_ads1detailqfv110_bk",
+      "description": "Broker name (int)",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6295,
+      "userCount": 1663,
+      "alphaCount": 4281,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "anl4_ads1detailqfv110_estvalue",
+      "description": "Estimation value",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6292,
+      "userCount": 137,
+      "alphaCount": 260,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl4_ads1detailqfv110_person",
+      "description": "Broker Id",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6295,
+      "userCount": 406,
+      "alphaCount": 467,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl4_ads1detailqfv110_prevval",
+      "description": "The previous estimation of financial item",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6268,
+      "userCount": 209,
+      "alphaCount": 431,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "anl4_adxqfv110_down",
+      "description": "Number of lower estimations",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6979,
+      "userCount": 1040,
+      "alphaCount": 1248,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "anl4_adxqfv110_high",
+      "description": "The highest estimation",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6979,
+      "userCount": 219,
+      "alphaCount": 385,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl4_adxqfv110_low",
+      "description": "The lowest estimation",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6979,
+      "userCount": 590,
+      "alphaCount": 653,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl4_adxqfv110_mean",
+      "description": "Mean of estimations",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6979,
+      "userCount": 153,
+      "alphaCount": 198,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl4_adxqfv110_median",
+      "description": "Median of estimations",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6979,
+      "userCount": 122,
+      "alphaCount": 153,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "anl4_adxqfv110_numest",
+      "description": "The number of forecasts counted in aggregation",
+      "dataset": {
+        "id": "analyst4",
+        "name": "Analyst Estimate Data for Equity"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "coverage": 0.6979,
+      "userCount": 1383,
+      "alphaCount": 2122,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-07-01",
+      "underutilized": false
+    }
+  ]
+}

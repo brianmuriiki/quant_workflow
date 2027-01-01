@@ -1,0 +1,711 @@
+{
+  "count": 1317,
+  "results": [
+    {
+      "id": "act_12m_bps_value",
+      "description": "actual book value per share regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 27,
+      "alphaCount": 30,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    },
+    {
+      "id": "act_12m_cps_value",
+      "description": "actual cash flow per share regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 89,
+      "alphaCount": 202,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_cpx_value",
+      "description": "actual capital expenditure regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 57,
+      "alphaCount": 121,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_dps_value",
+      "description": "actual dividend per share regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 37,
+      "alphaCount": 70,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_ebi_value",
+      "description": "actual EBIT regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 127,
+      "alphaCount": 426,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_ebt_value",
+      "description": "actual EBITDA regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 73,
+      "alphaCount": 216,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_eps_value",
+      "description": "actual earnings per share regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 131,
+      "alphaCount": 543,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_gps_value",
+      "description": "actual GAAP earnings per share regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 86,
+      "alphaCount": 242,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_grm_value",
+      "description": "actual gross margin in percent regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 24,
+      "alphaCount": 41,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    },
+    {
+      "id": "act_12m_nav_value",
+      "description": "actual net asset value regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 16,
+      "alphaCount": 23,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    },
+    {
+      "id": "act_12m_ner_value",
+      "description": "actual net profit as reported regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 67,
+      "alphaCount": 219,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_net_value",
+      "description": "actual net income regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 95,
+      "alphaCount": 563,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_opr_value",
+      "description": "actual operating profit regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 13,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    },
+    {
+      "id": "act_12m_pre_value",
+      "description": "actual pre-tax profit regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 51,
+      "alphaCount": 226,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_prr_value",
+      "description": "actual pretax profit as reported regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 57,
+      "alphaCount": 115,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_12m_roa_value",
+      "description": "actual return on assets in percent regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 5,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.2,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    },
+    {
+      "id": "act_12m_roe_value",
+      "description": "actual return on equity in percent regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 9,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    },
+    {
+      "id": "act_12m_sal_value",
+      "description": "actual sales/revenue regarding the last 4 quarters",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 76,
+      "alphaCount": 193,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_q_afo_surprisenum",
+      "description": "Number of estimates used for surprise calculation of actual adjusted funds from operations per share regarding the last quarter",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 24,
+      "alphaCount": 27,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": true
+    },
+    {
+      "id": "act_q_bps_surprisemean",
+      "description": "Mean surprise (actual - estimate) of actual book value per share regarding the last quarter",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 47,
+      "alphaCount": 95,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_q_bps_surprisenum",
+      "description": "Number of estimates used for surprise calculation of actual book value per share regarding the last quarter",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 47,
+      "alphaCount": 108,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_q_bps_surprisestd",
+      "description": "Standard deviation of surprise (actual - estimate) of actual book value per share regarding the last quarter",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 35,
+      "alphaCount": 88,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_q_bps_value",
+      "description": "actual book value per share regarding the last quarter",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 51,
+      "alphaCount": 107,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_q_cps_surprisemean",
+      "description": "Mean surprise (actual - estimate) of actual cash flow per share regarding the last quarter",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 37,
+      "alphaCount": 73,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "act_q_cps_surprisenum",
+      "description": "Number of estimates used for surprise calculation of actual cash flow per share regarding the last quarter",
+      "dataset": {
+        "id": "analyst7",
+        "name": "Broker Estimates"
+      },
+      "category": {
+        "id": "analyst",
+        "name": "Analyst"
+      },
+      "subcategory": {
+        "id": "analyst-analyst-estimates",
+        "name": "Analyst Estimates"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.5,
+      "userCount": 42,
+      "alphaCount": 183,
+      "pyramidMultiplier": 1.2,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    }
+  ]
+}

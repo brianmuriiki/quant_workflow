@@ -671,3 +671,54 @@ PYTHONPATH=src .venv/bin/python scripts/simulation_report.py --output reports/si
 Review the stored metrics, platform checks, and evidence-linked feedback before
 deciding whether to refine, reject, or queue another structurally distinct
 hypothesis.
+
+
+---
+
+## 10. Autonomous Engine & Unattended Execution (2027-01-01)
+
+`config/research.yaml` is now configured for **unattended autonomous research**
+(`enabled: true`, `dry_run: false`, `allow_automatic_submission: true`,
+`require_human_approval: false`, `autonomous.enabled: true`). Alpha submission
+(`allow_alpha_submission: false`) and live trading (`allow_live_trading: false`)
+remain hard-disabled.
+
+### Autonomous CLI quick reference
+
+```bash
+# Discover regions/universes/delays (cached, or add --live)
+PYTHONPATH=src .venv/bin/python scripts/discover_regions.py
+
+# Synchronize regional configs & datasets/fields (bounded, read-only)
+PYTHONPATH=src .venv/bin/python scripts/sync_regions.py
+PYTHONPATH=src .venv/bin/python scripts/sync_all.py
+
+# Start / resume / inspect / gracefully stop the autonomous loop
+PYTHONPATH=src .venv/bin/python scripts/run_autonomous_research.py
+PYTHONPATH=src .venv/bin/python scripts/run_autonomous_research.py --resume
+PYTHONPATH=src .venv/bin/python scripts/run_autonomous_research.py --stop
+PYTHONPATH=src .venv/bin/python scripts/research_status.py
+
+# Dry-run one cycle with zero network calls
+PYTHONPATH=src .venv/bin/python scripts/run_autonomous_research.py --dry-run --once
+
+# Reports
+PYTHONPATH=src .venv/bin/python scripts/simulation_report.py --output reports/simulation_report.md
+PYTHONPATH=src .venv/bin/python scripts/autonomous_report.py --output reports/autonomous_report.md
+```
+
+### Keeping WSL and the autonomous process alive
+
+1. Run inside `tmux` or `screen` (e.g. `tmux new -s brain`) so closing a
+   terminal does not send `SIGHUP` to the process.
+2. Disable Windows sleep/hibernation while running unattended, and ensure WSL
+   does not auto-shutdown idle distros (`[wsl2]` keep-alive session or an active
+   `tmux` window).
+3. All run state, events, feedback, and lock files persist under
+   `knowledge/autonomous/` (`status.json`, `feedback.json`, `events.jsonl`,
+   `run.lock`) and SQLite (`experiments/brain_research.db`). If interrupted,
+   rerun `scripts/run_autonomous_research.py --resume`; orphaned `submitting`
+   jobs are recovered safely as `ambiguous` and never blindly resubmitted.
+4. If `state/brain.cookies` expires and non-interactive recovery fails, the
+   engine stops with `state: auth_expired`. Run `scripts/authenticate.py`
+   interactively, complete Persona verification in a browser, then `--resume`.

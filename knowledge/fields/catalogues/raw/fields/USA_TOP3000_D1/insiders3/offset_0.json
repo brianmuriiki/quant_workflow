@@ -1,0 +1,705 @@
+{
+  "count": 61,
+  "results": [
+    {
+      "id": "annual_report_20f_presence_flag",
+      "description": "Indicator showing whether a 20-F annual report filing is present for the entity and period.",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 9,
+      "alphaCount": 10,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "insd3_10k_freq_flag",
+      "description": "10-K Frequency Flag",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 279,
+      "alphaCount": 6668,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10k_freq_latest_filed",
+      "description": "10-K Frequency Latest Filed",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8461,
+      "userCount": 180,
+      "alphaCount": 1749,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10k_freq_latest_release",
+      "description": "10-K Frequency Latest Release",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8461,
+      "userCount": 24,
+      "alphaCount": 30,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "insd3_10q_freq_flag",
+      "description": "10-Q Frequency Flag",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 254,
+      "alphaCount": 3201,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_freq_latest_filed",
+      "description": "10-Q Frequency Latest Filed",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8664,
+      "userCount": 286,
+      "alphaCount": 5040,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_freq_latest_release",
+      "description": "10-Q Frequency Latest Release",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8664,
+      "userCount": 337,
+      "alphaCount": 13284,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_info_negative_freq",
+      "description": "10-Q Info Negative Frequency",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 28,
+      "alphaCount": 40,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "insd3_10q_info_negative_score",
+      "description": "A numeric score quantifying the negativity of sentiment detected in the 10-Q filing text using sentiment analysis",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 27,
+      "alphaCount": 29,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_info_positive_freq",
+      "description": "10-Q Info Positive Frequency",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 162,
+      "alphaCount": 1957,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_info_positive_score",
+      "description": "A numeric score quantifying the positivity of sentiment detected in the 10-Q filing text using sentiment analysis",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 159,
+      "alphaCount": 2171,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_info_text",
+      "description": "Raw or main extracted text content from 10-Q filings for the relevant reporting period",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 234,
+      "alphaCount": 2718,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_negative_freq",
+      "description": "10-Q Negative Frequency",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.5055,
+      "coverage": 0.6262,
+      "userCount": 212,
+      "alphaCount": 7694,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_negative_score",
+      "description": "A score quantifying negative sentiment found in the 10-Q filing, based on sentiment analysis of language in the text",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 26,
+      "alphaCount": 32,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_positive_freq",
+      "description": "10-Q Positive Frequency",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 24,
+      "alphaCount": 30,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "insd3_10q_positive_score",
+      "description": "A score quantifying positive sentiment found in the 10-Q filing, based on sentiment analysis of language in the text",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 282,
+      "alphaCount": 3615,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_text",
+      "description": "Raw text content of the 10-Q filing, used for NLP and other textual analyses",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6175,
+      "userCount": 237,
+      "alphaCount": 8731,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_10q_tone_score",
+      "description": "Overall sentiment score representing the tone (positive or negative) of the 10-Q filing derived from text analysis",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.6174,
+      "userCount": 177,
+      "alphaCount": 2074,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_8k_freq_flag",
+      "description": "8-K Frequency Flag",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 253,
+      "alphaCount": 5186,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_8k_freq_latest_filed",
+      "description": "8-K Frequency Latest Filed",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8749,
+      "userCount": 242,
+      "alphaCount": 4929,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_8k_freq_latest_release",
+      "description": "8-K Frequency Latest Release",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8749,
+      "userCount": 241,
+      "alphaCount": 4705,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_8k_negative_freq",
+      "description": "8-K Negative Frequency",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8364,
+      "userCount": 389,
+      "alphaCount": 13074,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_8k_negative_score",
+      "description": "8-K Negative Score",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8364,
+      "userCount": 369,
+      "alphaCount": 11692,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_8k_positive_freq",
+      "description": "8-K Positive Frequency",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8364,
+      "userCount": 390,
+      "alphaCount": 10332,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "insd3_8k_positive_score",
+      "description": "8-K Positive Score",
+      "dataset": {
+        "id": "insiders3",
+        "name": "SEC Report Data"
+      },
+      "category": {
+        "id": "insiders",
+        "name": "Insiders"
+      },
+      "subcategory": {
+        "id": "insiders-insider-data",
+        "name": "Insider Data"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8364,
+      "userCount": 326,
+      "alphaCount": 10044,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    }
+  ]
+}

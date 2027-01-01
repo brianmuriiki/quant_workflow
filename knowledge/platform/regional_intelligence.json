@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T04:04:07.225506+00:00",
+  "generated_at": "2027-01-01T12:05:16.669908+00:00",
   "requested_regions": [
     "CHN",
     "ASI",
@@ -118,10 +118,11 @@
             1
           ],
           "dataset_count": 158,
-          "field_count": 6,
+          "field_count": 751,
           "evidence": [
             "authenticated_options_schema",
             "compatibility",
+            "dataset",
             "field"
           ]
         },
@@ -142,6 +143,7 @@
         "authenticated_options_schema",
         "category_metadata",
         "compatibility",
+        "dataset",
         "field"
       ],
       "notes": []
@@ -199,10 +201,12 @@
             0,
             1
           ],
-          "dataset_count": 0,
-          "field_count": 0,
+          "dataset_count": 286,
+          "field_count": 558,
           "evidence": [
-            "authenticated_options_schema"
+            "authenticated_options_schema",
+            "dataset",
+            "field"
           ]
         },
         "TOP500": {
@@ -232,7 +236,9 @@
       },
       "sources": [
         "authenticated_options_schema",
-        "category_metadata"
+        "category_metadata",
+        "dataset",
+        "field"
       ],
       "notes": []
     },
@@ -657,7 +663,7 @@
     "Universe counts are observations, not a complete platform list, unless evidence_level is authenticated_simulation_options.",
     "Dataset compatibility is never inherited by fields; field compatibility is reported separately in the field catalogue."
   ],
-  "network_calls": 1,
-  "discovery_source": "authenticated OPTIONS /simulations",
+  "network_calls": 0,
+  "discovery_source": "cached_authenticated_options_schema",
   "discovery_error": null
 }

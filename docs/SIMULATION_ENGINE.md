@@ -1,3 +1,11 @@
+> **Autonomous Engine Status (2027-01-01):** Unattended autonomous simulation
+> is **enabled** in `config/research.yaml` (`enabled: true`, `dry_run: false`,
+> `allow_automatic_submission: true`, `require_human_approval: false`,
+> `max_concurrent_simulations: 4`, `max_qualifying_alphas: 10`,
+> `target_sharpe: 2.2`, `target_fitness: 1.0`). Historical Phase 2 notes below
+> remain for protocol context. Alpha submission and live trading remain
+> hard-disabled.
+
 # Simulation Engine (Phase 2)
 
 ## Status

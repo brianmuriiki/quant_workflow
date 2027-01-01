@@ -1,0 +1,117 @@
+{
+  "count": 4,
+  "results": [
+    {
+      "id": "snt_social_value",
+      "description": "Z-score of sentiment",
+      "dataset": {
+        "id": "socialmedia8",
+        "name": "Social Media Data for Equity"
+      },
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 4232,
+      "alphaCount": 8384,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "snt_social_value_fast_d1",
+      "description": "Z-score of sentiment",
+      "dataset": {
+        "id": "socialmedia8",
+        "name": "Social Media Data for Equity"
+      },
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9998,
+      "userCount": 1309,
+      "alphaCount": 2036,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt_social_volume",
+      "description": "Normalized tweet volume",
+      "dataset": {
+        "id": "socialmedia8",
+        "name": "Social Media Data for Equity"
+      },
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 3892,
+      "alphaCount": 7959,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "snt_social_volume_fast_d1",
+      "description": "Normalized tweet volume",
+      "dataset": {
+        "id": "socialmedia8",
+        "name": "Social Media Data for Equity"
+      },
+      "category": {
+        "id": "socialmedia",
+        "name": "Social Media"
+      },
+      "subcategory": {
+        "id": "socialmedia-social-media",
+        "name": "Social Media"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 0.9998,
+      "userCount": 1382,
+      "alphaCount": 1971,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

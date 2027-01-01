@@ -65,6 +65,7 @@ def build_candidate(
     settings_overrides=None,
     field_count_rule=None,
     require_verified_compatibility=False,
+    max_operators=8,
 ):
     """Create a candidate record (not yet persisted) with validation.
 
@@ -138,6 +139,7 @@ def build_candidate(
         field_catalogue,
         operator_index,
         field_count_rule=field_count_rule,
+        max_operators=max_operators,
     )
 
     errors = list(validation["errors"])
@@ -182,7 +184,12 @@ def build_candidate(
         "status": status,
         "rejection_reason": rejection_reason,
         "validation_status": "valid" if validation["valid"] else "invalid",
+        "validation_result": "valid" if not errors else "invalid",
         "validation_errors": errors,
+        "operator_count": validation.get("operator_count"),
+        "max_operators": validation.get("max_operators"),
+        "operator_limit_compliant": validation.get("operator_limit_compliant"),
+        "canonical_ast_fingerprint": validation.get("canonical_ast_fingerprint"),
         "distinct_field_count": validation.get("distinct_field_count"),
         "field_count_rule": validation.get("field_count_rule"),
         "field_count_compliant": validation.get("field_count_compliant"),
@@ -214,6 +221,7 @@ def prepare_candidates(
     field_count_rule=None,
     require_verified_compatibility=False,
     allowed_field_counts=None,
+    max_operators=8,
 ):
     """Prepare and record candidates for selected hypotheses.
 
@@ -268,6 +276,7 @@ def prepare_candidates(
             settings_overrides=settings_overrides,
             field_count_rule=field_count_rule,
             require_verified_compatibility=require_verified_compatibility,
+            max_operators=max_operators,
         )
         if (
             allowed_counts is not None
@@ -333,6 +342,11 @@ def prepare_candidates(
             ),
             "created": created,
             "validation_status": candidate["validation_status"],
+            "validation_result": candidate["validation_result"],
+            "operator_count": candidate["operator_count"],
+            "max_operators": candidate["max_operators"],
+            "distinct_field_count": candidate["distinct_field_count"],
+            "field_ids": candidate["fields"],
             "errors": candidate["validation_errors"],
             "rejection_reason": candidate["rejection_reason"],
         })

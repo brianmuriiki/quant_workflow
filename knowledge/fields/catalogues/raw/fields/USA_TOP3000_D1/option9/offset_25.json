@@ -1,0 +1,705 @@
+{
+  "count": 74,
+  "results": [
+    {
+      "id": "option_breakeven_1080",
+      "description": "Open-interest-weighted mean breakeven price at which buyers of calls and puts combined break even for options expiring in 1080 days",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 245,
+      "alphaCount": 581,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_120",
+      "description": "Weighted mean breakeven price for combined call and put options with expiration 120 days in the future, based on recent bid/ask mid-prices and weighted by open interest or volume",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 278,
+      "alphaCount": 598,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_150",
+      "description": "Price at which a stock's options with expiration 150 days in the future break even based on its recent bid/ask mean",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 242,
+      "alphaCount": 459,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_180",
+      "description": "Weighted mean break-even price for combined call and put options expiring in 180 days, based on recent bid/ask prices",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 332,
+      "alphaCount": 680,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_20",
+      "description": "Price at which a stock's options with expiration 20 days in the future break even based on its recent bid/ask mean",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 355,
+      "alphaCount": 545,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_270",
+      "description": "The weighted mean price at which buyers of call and put options combined break even at 270 days to expiry based on recent bid/ask prices",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 298,
+      "alphaCount": 782,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_30",
+      "description": "Open-interest-weighted average breakeven price of all call and put options expiring in 30 days, representing the price at which option buyers collectively break even",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 356,
+      "alphaCount": 659,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_360",
+      "description": "Open-interest-weighted average breakeven price of all call and put options expiring in 360 days, representing the price at which option buyers collectively break even",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 256,
+      "alphaCount": 601,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_60",
+      "description": "The weighted mean price at which buyers of call and put options combined break even at 60 days to expiry based on recent bid/ask prices",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 304,
+      "alphaCount": 541,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_720",
+      "description": "Price at which a stock's options with expiration 720 days in the future break even based on its recent bid/ask mean",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 246,
+      "alphaCount": 455,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "option_breakeven_90",
+      "description": "Open-interest-weighted mean breakeven price at which buyers of calls and puts combined break even for options expiring in 90 days",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9835,
+      "userCount": 295,
+      "alphaCount": 543,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_10",
+      "description": "Ratio of put open interest to call open interest for options expiring in 10 days, indicating short-term positioning",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 1908,
+      "alphaCount": 6254,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_1080",
+      "description": "Ratio of put option open interest to call option open interest for stock options expiring in 1080 days, representing longer-term positioning",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 1960,
+      "alphaCount": 4582,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_120",
+      "description": "Ratio of total put option open interest to total call option open interest for options expiring in 120 days, indicating longer-term put-call positioning",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 2807,
+      "alphaCount": 8533,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_150",
+      "description": "Ratio of total put option open interest to total call option open interest for options expiring in 150 days, indicating longer-term put-call positioning",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 2168,
+      "alphaCount": 4577,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_180",
+      "description": "Ratio of total put option open interest to call option open interest for options expiring in 180 days, representing longer-term positioning",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 4510,
+      "alphaCount": 9792,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_20",
+      "description": "Ratio of put open interest to call open interest on a stock's options with expiration 20 days in the future",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 1398,
+      "alphaCount": 3416,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_270",
+      "description": "Ratio of put open interest to call open interest for options expiring in 270 days, indicating longer-term position skew",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 16226,
+      "alphaCount": 29904,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_30",
+      "description": "Ratio of put open interest to call open interest for options expiring in 30 days, reflecting medium-term option positioning",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 2182,
+      "alphaCount": 5429,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_360",
+      "description": "Ratio of total put option open interest to call option open interest for options expiring in 360 days",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 3212,
+      "alphaCount": 6509,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_60",
+      "description": "Ratio of put open interest to call open interest for options expiring in 60 days, reflecting medium-to-long term option positioning",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 3335,
+      "alphaCount": 9039,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_720",
+      "description": "Ratio of put open interest to call open interest for options expiring in 720 days, indicating very long-term option sentiment",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 2364,
+      "alphaCount": 4809,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_90",
+      "description": "Ratio of put open interest to call open interest for options expiring in 90 days, reflecting longer-term positioning",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 3465,
+      "alphaCount": 9394,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_oi_all",
+      "description": "Ratio of total put option open interest to call option open interest aggregated across all option maturities for the stock",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9838,
+      "userCount": 819,
+      "alphaCount": 2229,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    },
+    {
+      "id": "pcr_vol_10",
+      "description": "Ratio of total put option volume to call option volume for options expiring in 10 days, reflecting very short-term sentiment flow",
+      "dataset": {
+        "id": "option9",
+        "name": "Options Analytics"
+      },
+      "category": {
+        "id": "option",
+        "name": "Option"
+      },
+      "subcategory": {
+        "id": "option-option-analytics",
+        "name": "Option Analytics"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.981,
+      "userCount": 633,
+      "alphaCount": 1280,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-05-01",
+      "underutilized": false
+    }
+  ]
+}

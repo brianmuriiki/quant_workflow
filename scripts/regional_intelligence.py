@@ -69,7 +69,32 @@ def main(argv=None):
             if callable(close):
                 close()
     else:
-        report = ri.build_local_regional_intelligence(requested)
+        cached_options = None
+        if args.options_cache.exists():
+            try:
+                raw_options = json.loads(
+                    args.options_cache.read_text(encoding="utf-8")
+                )
+                if isinstance(raw_options, dict) and isinstance(
+                    raw_options.get("parsed"), dict
+                ):
+                    cached_options = raw_options["parsed"]
+            except (OSError, ValueError):
+                cached_options = None
+        if cached_options is not None:
+            inputs = ri.load_local_inputs()
+            report = ri.build_regional_intelligence(
+                requested,
+                dataset_catalogue=inputs.get("dataset_catalogue"),
+                field_catalogue=inputs.get("field_catalogue"),
+                data_categories=inputs.get("data_categories"),
+                compatibility=inputs.get("compatibility"),
+                simulation_options=cached_options,
+            )
+            report["discovery_source"] = "cached_authenticated_options_schema"
+            report["network_calls"] = 0
+        else:
+            report = ri.build_local_regional_intelligence(requested)
 
     if args.write or args.discover:
         ri.save_regional_intelligence(report)

@@ -18,8 +18,10 @@ Safety invariants:
 from __future__ import annotations
 
 import json
+import logging
 import os
 import signal
+import sqlite3
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -104,6 +106,115 @@ def _atomic_json(path, data):
     )
     temporary.replace(path)
     return path
+
+
+def _configure_logger(log_path):
+    logger = logging.getLogger(f"brain_research.autonomous.{Path(log_path)}")
+    if not logger.handlers:
+        Path(log_path).parent.mkdir(parents=True, exist_ok=True)
+        handler = logging.FileHandler(str(log_path), encoding="utf-8")
+        handler.setFormatter(logging.Formatter("%(message)s"))
+        logger.addHandler(handler)
+        logger.setLevel(logging.INFO)
+        logger.propagate = False
+    return logger
+
+
+def _log_structured(logger, event_type, details=None):
+    if logger is None:
+        return
+    try:
+        logger.info(
+            json.dumps(
+                {"timestamp": utc_now(), "event_type": event_type, "details": details or {}},
+                ensure_ascii=False,
+                sort_keys=True,
+            )
+        )
+    except Exception:
+        pass
+
+
+def _check_db_integrity(conn):
+    try:
+        row = conn.execute("PRAGMA quick_check").fetchone()
+        if not row or str(row[0]).lower() != "ok":
+            return False, f"SQLite quick_check returned: {row[0] if row else None!r}"
+        return True, None
+    except sqlite3.DatabaseError as exc:
+        return False, f"SQLite integrity error: {exc}"
+
+
+_RESTRICTION_TOKENS = (
+    "account locked",
+    "account suspended",
+    "account restricted",
+    "temporarily restricted",
+    "platform restriction",
+    "http 451",
+    "quota exceeded",
+)
+
+
+def _is_platform_restriction(exc):
+    message = str(exc).lower()
+    return any(token in message for token in _RESTRICTION_TOKENS)
+
+
+def _choose_sync_target(plan, regional_report, field_catalogue, sync_cursor):
+    """Rotate across all verified configs, prioritizing unsynced configs first."""
+    if not plan:
+        return None, sync_cursor
+    counts = {}
+    for field in (field_catalogue or {}).get("fields", []) or []:
+        if not isinstance(field, dict):
+            continue
+        for obs in field.get("compatibility", []) or []:
+            if not isinstance(obs, dict):
+                continue
+            key = (obs.get("region"), obs.get("universe"), int(obs.get("delay", 1)))
+            counts[key] = counts.get(key, 0) + 1
+    unsynced = [
+        item for item in plan
+        if counts.get((item.get("region"), item.get("universe"), int(item.get("delay", 1))), 0) == 0
+    ]
+    pool = unsynced if unsynced else plan
+    idx = int(sync_cursor or 0) % len(pool)
+    return pool[idx], int(sync_cursor or 0) + 1
+
+
+def _drain_in_flight(conn, adapter, policy, filters, *, sleep_fn, monotonic_fn, max_wait_seconds, logger=None):
+    """Poll already-running jobs after target_reached without submitting new ones."""
+    start = monotonic_fn()
+    poll_interval = float(getattr(policy, "polling_interval_seconds", 10) or 10)
+    while True:
+        active = [
+            job for job in list_jobs(conn)
+            if job["status"] in ("submitted", "running")
+        ]
+        if not active:
+            return {"drained": True, "remaining_active": 0}
+        if monotonic_fn() - start >= max_wait_seconds:
+            return {"drained": False, "remaining_active": len(active)}
+        try:
+            monitor_jobs(
+                conn,
+                adapter,
+                policy,
+                filters,
+                once=True,
+                max_jobs=policy.max_concurrent_simulations,
+            )
+        except (RateLimitError, AuthenticationExpiredError) as exc:
+            _log_structured(logger, "drain_stopped", {"error": f"{type(exc).__name__}: {exc}"})
+            return {"drained": False, "remaining_active": len(active), "stopped_by": type(exc).__name__}
+        remaining = [
+            job for job in list_jobs(conn)
+            if job["status"] in ("submitted", "running")
+        ]
+        if not remaining:
+            return {"drained": True, "remaining_active": 0}
+        sleep_fn(min(poll_interval, max(0.0, max_wait_seconds - (monotonic_fn() - start))))
 
 
 def append_event(events_path, event_type, details=None):
@@ -404,9 +515,32 @@ def run_autonomous(
             lock_path
             or _resolve(autonomous.get("lock_path", "knowledge/autonomous/run.lock"))
         ),
+        "log_path": Path(
+            _resolve(autonomous["log_path"])
+            if autonomous.get("log_path")
+            else (
+                Path(status_path).with_name("autonomous.log")
+                if status_path is not None
+                else _resolve("knowledge/autonomous/autonomous.log")
+            )
+        ),
     }
     for path in paths.values():
         path.parent.mkdir(parents=True, exist_ok=True)
+    logger = _configure_logger(paths["log_path"])
+
+    # Database integrity check before mutating anything.
+    ok_db, db_err = _check_db_integrity(conn)
+    if not ok_db:
+        status = {
+            "state": "database_error",
+            "stop_reason": db_err,
+            "updated_at": utc_now(),
+        }
+        _atomic_json(paths["status_path"], status)
+        append_event(paths["events_path"], "database_error", {"error": db_err})
+        _log_structured(logger, "database_error", {"error": db_err})
+        return {"status": status, "state": "database_error", "stop_reason": db_err}
 
     if field_catalogue is None:
         field_catalogue = _load_json(
@@ -490,6 +624,9 @@ def run_autonomous(
         local_iterations = 0
         feedback = _load_json(paths["feedback_path"], {})
         last_sync_at = None
+        sync_cursor = int(previous_status.get("sync_cursor", 0) or 0)
+        drain_on_target = bool(autonomous.get("drain_in_flight_on_target", True))
+        drain_max_wait = float(autonomous.get("drain_max_wait_seconds", 120.0))
 
         while True:
             if max_iterations and local_iterations >= max_iterations:
@@ -521,6 +658,14 @@ def run_autonomous(
                     f"{progress['qualifying_alphas_found']}/"
                     f"{progress['target']}"
                 )
+                if drain_on_target and not dry_run and adapter is not None:
+                    status["drain_summary"] = _drain_in_flight(
+                        conn, adapter, policy, filters,
+                        sleep_fn=sleep_fn, monotonic_fn=monotonic_fn,
+                        max_wait_seconds=drain_max_wait, logger=logger,
+                    )
+                    _update_status_from_db(status, conn, policy)
+                _log_structured(logger, "target_reached", {"found": progress["qualifying_alphas_found"], "target": progress["target"]})
                 break
 
             local_iterations += 1
@@ -584,6 +729,14 @@ def run_autonomous(
                         f"{progress['qualifying_alphas_found']}/"
                         f"{progress['target']}"
                     )
+                    if drain_on_target and not dry_run and adapter is not None:
+                        status["drain_summary"] = _drain_in_flight(
+                            conn, adapter, policy, filters,
+                            sleep_fn=sleep_fn, monotonic_fn=monotonic_fn,
+                            max_wait_seconds=drain_max_wait, logger=logger,
+                        )
+                        _update_status_from_db(status, conn, policy)
+                    _log_structured(logger, "target_reached", {"found": progress["qualifying_alphas_found"], "target": progress["target"]})
                     break
 
                 # 2. Never submit while any ambiguous submission is unresolved.
@@ -621,11 +774,16 @@ def run_autonomous(
                                     sync_result = {"skipped": "no_session"}
                                 else:
                                     plan = build_sync_plan(regional_report)
+                                    chosen, sync_cursor = _choose_sync_target(
+                                        plan, regional_report, field_catalogue, sync_cursor
+                                    )
+                                    status["sync_cursor"] = sync_cursor
+                                    sync_targets = [chosen] if chosen else []
                                     sync_result = synchronize_configurations(
                                         session,
                                         getattr(adapter.config, "base_url", None)
                                         or "https://api.worldquantbrain.com",
-                                        plan[:1],
+                                        sync_targets,
                                         limit=25,
                                         max_dataset_pages=int(
                                             autonomous.get(
@@ -654,6 +812,18 @@ def run_autonomous(
                                     else str(sync_result)
                                 ),
                             }
+                            # Refresh in-memory catalogues so newly synced
+                            # verified fields/configs are usable immediately.
+                            if sync_fn is None:
+                                refreshed_fields = _load_json(
+                                    ROOT / "knowledge/fields/field_catalogue.json",
+                                    None,
+                                )
+                                if isinstance(refreshed_fields, dict) and refreshed_fields.get("fields"):
+                                    field_catalogue = refreshed_fields
+                                refreshed_regional = load_regional_intelligence()
+                                if isinstance(refreshed_regional, dict):
+                                    regional_report = refreshed_regional
                             append_event(
                                 paths["events_path"],
                                 "sync_cycle",
@@ -788,30 +958,20 @@ def run_autonomous(
                     except LiveConfirmationRequired:
                         raise
                     except QueueRejectionError as exc:
-                        # Quarantine invalid queued candidates so the loop
-                        # does not repeatedly retry the same bad job.
-                        queued = list_jobs(conn, status="queued")
-                        if queued:
-                            bad = queued[0]
-                            update_job(
-                                conn,
-                                bad["id"],
-                                status="failed",
-                                completed_at=utc_now(),
-                                error_code="candidate_validation_failed",
-                                error_message=str(exc),
+                        # run_simulations already marked the offending job
+                        # failed/quarantined. Do not touch unrelated queued jobs.
+                        failed_now = [
+                            row["id"]
+                            for row in list_jobs(conn, status="failed")
+                            if row.get("error_code")
+                            in ("candidate_validation_failed", "fingerprint_mismatch")
+                        ]
+                        status["quarantined_jobs"] = list(
+                            dict.fromkeys(
+                                (status.get("quarantined_jobs") or [])
+                                + failed_now
                             )
-                            update_experiment_simulation_info(
-                                conn,
-                                bad["experiment_id"],
-                                simulation_status="quarantined",
-                            )
-                            status["quarantined_jobs"] = list(
-                                dict.fromkeys(
-                                    (status.get("quarantined_jobs") or [])
-                                    + [bad["id"]]
-                                )
-                            )
+                        )
                         append_event(
                             paths["events_path"],
                             "candidate_quarantined",
@@ -958,14 +1118,18 @@ def run_autonomous(
                 break
 
             except RateLimitError as exc:
-                status["consecutive_rate_limits"] = int(
-                    status.get("consecutive_rate_limits", 0)
-                ) + 1
-                status["state"] = "rate_limited"
-                status["stop_reason"] = (
-                    "BRAIN rate limit (HTTP 429); stopped safely and "
-                    "resumable after cooldown."
-                )
+                if _is_platform_restriction(exc):
+                    status["state"] = "platform_restricted"
+                    status["stop_reason"] = f"Platform restriction detected: {exc}"
+                else:
+                    status["consecutive_rate_limits"] = int(
+                        status.get("consecutive_rate_limits", 0)
+                    ) + 1
+                    status["state"] = "rate_limited"
+                    status["stop_reason"] = (
+                        "BRAIN rate limit (HTTP 429); stopped safely and "
+                        "resumable after cooldown."
+                    )
                 status["last_error"] = {
                     "type": type(exc).__name__,
                     "message": str(exc),
@@ -977,6 +1141,7 @@ def run_autonomous(
                     "rate_limit_stop",
                     status["last_error"],
                 )
+                _log_structured(logger, status["state"], status["last_error"])
                 break
 
             except SubmissionLimitError as exc:
@@ -995,6 +1160,18 @@ def run_autonomous(
                 break
 
             except SimulationError as exc:
+                if _is_platform_restriction(exc):
+                    status["state"] = "platform_restricted"
+                    status["stop_reason"] = f"Platform restriction detected: {exc}"
+                    status["last_error"] = {
+                        "type": type(exc).__name__,
+                        "message": str(exc),
+                        "at": utc_now(),
+                        "cycle_index": cycle_index,
+                    }
+                    _log_structured(logger, "platform_restricted", status["last_error"])
+                    append_event(paths["events_path"], "platform_restricted", status["last_error"])
+                    break
                 status["consecutive_errors"] = int(
                     status.get("consecutive_errors", 0)
                 ) + 1
@@ -1056,6 +1233,8 @@ def run_autonomous(
             "blocked_ambiguous",
             "auth_expired",
             "rate_limited",
+            "platform_restricted",
+            "database_error",
             "limit_reached",
             "error",
             "lock_held",
@@ -1091,6 +1270,12 @@ def run_autonomous(
             "qualifying_alphas_found": status.get(
                 "qualifying_alphas_found"
             ),
+            "qualifying_target": status.get("qualifying_target"),
+        })
+        _log_structured(logger, "run_finished", {
+            "state": status.get("state"),
+            "stop_reason": status.get("stop_reason"),
+            "qualifying_alphas_found": status.get("qualifying_alphas_found"),
             "qualifying_target": status.get("qualifying_target"),
         })
         return {

@@ -1,0 +1,698 @@
+{
+  "count": 56,
+  "results": [
+    {
+      "id": "mcr38_adx_direction",
+      "description": "Indicates if the ADX signal is strengthening (5), weakening (1), or for Hold signals, whether trending bullish (5) or bearish (1)",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 255,
+      "alphaCount": 805,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_adx_signal",
+      "description": "S(sell)/B(buy)/H(hold) for average directional index (ADX) indicator",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9796,
+      "userCount": 312,
+      "alphaCount": 997,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_adx_strength",
+      "description": "Strength rating (1-5) of the Average Directional Index (ADX) signal compared to historical performance",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 228,
+      "alphaCount": 879,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_bb_direction",
+      "description": "Indicates if the Bollinger Band signal is strengthening (5), weakening (1), or for Hold signals, whether trending bullish (5) or bearish (1)",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 430,
+      "alphaCount": 1529,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_bb_signal",
+      "description": "S(sell)/B(buy)/H(hold) for bollinger band (BB) indicator",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9796,
+      "userCount": 235,
+      "alphaCount": 813,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_bb_strength",
+      "description": "Signal strength, from 1 to 5, for the Bollinger Band indicator compared to historical performance",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 114,
+      "alphaCount": 331,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_cci_40_direction",
+      "description": "Direction and strength of the 40-period Commodity Channel Index (CCI) signal: for Buy/Sell, indicates strengthening (5) or weakening (1); for Hold, indicates if heading toward bullish (5) or bearish (1) signal",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 172,
+      "alphaCount": 645,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_cci_40_signal",
+      "description": "S(sell)/B(buy)/H(hold) for commodity channel index (cci) 40 days indicator",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9796,
+      "userCount": 125,
+      "alphaCount": 269,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_cci_40_strength",
+      "description": "Signal strength, from 1 to 5, for the Commodity Channel Index (CCI) 40 days indicator compared to historical performance",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 117,
+      "alphaCount": 387,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_cci_60_direction",
+      "description": "Direction and strength of the 60-period Commodity Channel Index (CCI) signal: for Buy/Sell, indicates strengthening (5) or weakening (1); for Hold, indicates if heading toward bullish (5) or bearish (1) signal",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 132,
+      "alphaCount": 492,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_cci_60_signal",
+      "description": "S(sell)/B(buy)/H(hold) for commodity channel index (cci) 60 days indicator",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9796,
+      "userCount": 110,
+      "alphaCount": 449,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_cci_60_strength",
+      "description": "Signal strength, from 1 to 5, for the Commodity Channel Index (CCI) 60 days indicator compared to historical performance",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 195,
+      "alphaCount": 946,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_change",
+      "description": "Difference between the current price and yesterday's settlement",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 434,
+      "alphaCount": 1558,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_direction_rating",
+      "description": "Average of all individual direction ratings across indicators",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 165,
+      "alphaCount": 574,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_high",
+      "description": "The highest price traded during the session",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 123,
+      "alphaCount": 325,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_last",
+      "description": "Last traded price of the instrument",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 281,
+      "alphaCount": 2063,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_longterm_percent",
+      "description": "The percentage / weight of the average signal.",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 155,
+      "alphaCount": 471,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_longterm_signal",
+      "description": "Buy(B)/Sell(S)/Hold(H) average across all long-term indicators",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9796,
+      "userCount": 95,
+      "alphaCount": 355,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_low",
+      "description": "Lowest traded price for the session",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 101,
+      "alphaCount": 222,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_ma_100_direction",
+      "description": "Direction/strength for MA 100: for Buy/Sell, shows if the signal is strengthening (5) or weakening (1); for Hold, indicates movement toward bullish (5) or bearish (1)",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 111,
+      "alphaCount": 412,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_ma_100_signal",
+      "description": "S(sell)/B(buy)/H(hold) for moving average (ma) 100 days indicator",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9796,
+      "userCount": 117,
+      "alphaCount": 450,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_ma_100_strength",
+      "description": "Strength rating (1-5) for the 100-day Moving Average indicator signal compared to historical performance",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 159,
+      "alphaCount": 539,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_ma_20_direction",
+      "description": "Indicates if the 20-day Moving Average signal is strengthening (5), weakening (1), or for Hold signals, if heading towards bullish (5) or bearish (1)",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 73,
+      "alphaCount": 183,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_ma_20_signal",
+      "description": "S(sell)/B(buy)/H(hold) for moving average (ma) 20 days indicator",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "coverage": 0.9796,
+      "userCount": 89,
+      "alphaCount": 263,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mcr38_ma_20_strength",
+      "description": "Signal strength, from 1 to 5, for the 20-day Moving Average indicator compared to historical performance",
+      "dataset": {
+        "id": "macro38",
+        "name": "Technical Ratings Model"
+      },
+      "category": {
+        "id": "macro",
+        "name": "Macro"
+      },
+      "subcategory": {
+        "id": "macro-macroeconomic-activities",
+        "name": "Macroeconomic Activities"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 1.0,
+      "userCount": 72,
+      "alphaCount": 218,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    }
+  ]
+}

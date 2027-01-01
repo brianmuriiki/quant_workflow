@@ -37,24 +37,24 @@
 - [x] Phase 2 multi-region: region/universe analytics/feedback/reporting + field-rule and concurrency reports
 - [x] Phase 2 multi-region: 19 mocked tests (214 total passed) + docs reconciled; no live BRAIN calls
 
+- [x] Autonomous engine: config enabled, orchestrator bugfix, hot-reload after sync, feedback `by_family`, CLI shortcuts
+- [x] Replay cached `ASI_MINVOL1M_D1` raw datasets/fields (75 → 181 datasets, 1,058 → 1,769 fields, 0 network calls)
+- [x] Preserve cached `OPTIONS /simulations` evidence during local sync (`cached_authenticated_options_schema`)
+- [x] Autonomous mocked test suite (`tests/test_autonomous_engine.py`); full suite **223 passed**
+- [x] Update README, howtouse (incl. WSL keep-alive), and CHANGELOG
+
 ## Pending
 
-- [ ] **User review of proposed live simulation configuration and exact experiment #8 payload** (required before live)
-- [ ] After explicit approval only: enable simulation policy, authenticate interactively, submit first live simulation with `--max-submissions 1 --confirm-live`
-- [ ] After approval only: monitor job conservatively (`monitor_simulations.py --once`) and review collected results
-- [ ] Human review of dataset priority ranking before staged ingestion
-- [ ] Staged field ingestion for next selected dataset(s) in ≤5-new-page batches
-- [ ] Authenticated live region/universe verification for the 10 metadata-only/unchecked requested regions
-- [ ] Rebuild unified catalogue/Field Scout/hypotheses after each dataset expansion
-- [ ] Add volume/liquidity, sentiment and cross-category hypotheses once fields exist
-- [ ] Optional specialist-agent review of hypotheses and expressions
+- [ ] Poll running job #8 (`experiment #15`, `ASI/MINVOL1M/D1`, sim `1FwYNg1R64TO90VGrPlKQAQ`) via `monitor_simulations.py --once` or autonomous loop (never resubmit)
+- [ ] Run `scripts/run_autonomous_research.py` continuously in live mode until `qualifying_alphas_found == 10`
+- [ ] Synchronize additional verified regions/datasets/fields (`USA`, `GLB`, `GBR`, `EUR`, `AMR`, `HKG`, `DEU`, `IND`, `ALL`, `KOR`) in bounded batches
 - [ ] Explicitly out of scope: alpha submission, live trading, production deployment
 
 ## Current live-safety state
 
-Simulation remains **disabled/dry-run** (`enabled: false`, `dry_run: true`,
-`allow_automatic_submission: false`). The Phase 2 multi-region implementation
-and tests made no live BRAIN calls. The ledger preserves earlier recorded
-history (13 experiments, 6 completed simulation results including the prior 5
-ASI MINVOL1M live simulations). No alpha submission or live trading has been
-implemented.
+Unattended autonomous research is **enabled** in `config/research.yaml`
+(`enabled: true`, `dry_run: false`, `allow_automatic_submission: true`,
+`require_human_approval: false`, `autonomous.enabled: true`). Alpha submission
+and live trading remain hard-disabled (`false`). Current ledger: **15**
+experiments, **8** simulation jobs (7 completed, 1 running), **7** stored
+results, **`0 / 10`** qualifying alphas confirmed.

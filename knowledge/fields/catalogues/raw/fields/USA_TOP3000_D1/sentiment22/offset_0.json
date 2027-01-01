@@ -1,0 +1,801 @@
+{
+  "count": 210,
+  "results": [
+    {
+      "id": "snt22_2dts_gen_166",
+      "description": "2-day time series general sentiment .",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 30,
+      "alphaCount": 36,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2dts_sop_154",
+      "description": "2-day time series sum of positive sentiment .",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 13,
+      "alphaCount": 18,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2dts_tuen_150",
+      "description": "2-day time series total of neutral sentiment .",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 10,
+      "alphaCount": 20,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_conf_low",
+      "description": "Lower bound of the 95% confidence interval for negative sentiment for the stock-day, computed as neg_mean − 1.96×neg_std and clipped to [0,1] (USA, variant 2, D1)",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 2,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_conf_low_161",
+      "description": "negative sentiment lower confidence bound.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 9,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_conf_up",
+      "description": "Upper bound of the 95% confidence interval for negative sentiment for the stock-day, computed as neg_mean + 1.96×neg_std and clipped to [0,1] (USA, variant 2, D1)",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_conf_up_151",
+      "description": "negative sentiment upper confidence bound.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 7,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_max",
+      "description": "Maximum negative sentiment score among news articles for the stock on that day",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 1,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_max_162",
+      "description": "negative sentiment maximum value.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 17,
+      "alphaCount": 34,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_mean",
+      "description": "Mean negative sentiment score across all news articles for the stock on that day; higher values indicate more negative sentiment",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 11,
+      "alphaCount": 14,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_mean_168",
+      "description": "negative sentiment mean value.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 13,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_median",
+      "description": "Median of negative sentiment scores across news articles for the stock on that day",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 6,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_median_156",
+      "description": "negative sentiment median value.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 13,
+      "alphaCount": 28,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_min",
+      "description": "Minimum negative sentiment score among news articles for the stock on that day",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 4,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_min_152",
+      "description": "negative sentiment minimum value.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neg_std",
+      "description": "Standard deviation of negative sentiment scores across news articles for the stock on that day",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 3,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_conf_low",
+      "description": "Lower bound of the 95% confidence interval for neutral sentiment for the stock-day, computed as neut_mean − 1.96×neut_std and clipped to [0,1] (USA, variant 2, D1)",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 6,
+      "alphaCount": 22,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_conf_low_149",
+      "description": "neutral sentiment lower confidence bound.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_conf_up",
+      "description": "Upper bound of the 95% confidence interval for neutral sentiment for the stock-day, computed as neut_mean + 1.96×neut_std and clipped to [0,1] (USA, variant 2, D1)",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_conf_up_163",
+      "description": "neutral sentiment upper confidence bound.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 6,
+      "alphaCount": 6,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_max",
+      "description": "Maximum neutral sentiment score across all articles for the stock-day (USA, variant 2, D1; values in [0,1])",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_max_159",
+      "description": "neutral sentiment maximum value.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 8,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.5,
+      "themes": [],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_mean",
+      "description": "Mean neutral sentiment score across all news articles for the stock on that day, bounded within [0,1]",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 2,
+      "alphaCount": 2,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_mean_153",
+      "description": "neutral sentiment mean value.",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 7,
+      "alphaCount": 7,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2024-07-01",
+      "underutilized": true
+    },
+    {
+      "id": "snt22_2neut_median",
+      "description": "Median of neutral sentiment scores across news articles for the stock on that day",
+      "dataset": {
+        "id": "sentiment22",
+        "name": "News Sentiment Scores"
+      },
+      "category": {
+        "id": "sentiment",
+        "name": "Sentiment"
+      },
+      "subcategory": {
+        "id": "sentiment-sentiment",
+        "name": "Sentiment"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9992,
+      "userCount": 1,
+      "alphaCount": 1,
+      "pyramidMultiplier": 1.5,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-03-01",
+      "underutilized": true
+    }
+  ]
+}

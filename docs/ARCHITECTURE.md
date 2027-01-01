@@ -1,9 +1,16 @@
+> **Autonomous Engine Status (2027-01-01):** Unattended autonomous research
+> and simulation is now **enabled** in `config/research.yaml` (`enabled: true`,
+> `dry_run: false`, `allow_automatic_submission: true`,
+> `require_human_approval: false`, `autonomous.enabled: true`). Alpha submission
+> (`allow_alpha_submission: false`) and live trading (`allow_live_trading: false`)
+> remain hard-disabled. See `src/brain_research/autonomous/` and `README.md`.
+
 # Architecture
 
 ## Module boundaries
 
 ```
-config/research.yaml                  Profiles (CHN/ASI), requested regions, alpha_generation, disabled sim policy
+config/research.yaml                  Profiles (CHN/ASI), requested regions, alpha_generation, autonomous sim policy
 knowledge/                            Canonical local caches & catalogues
 experiments/brain_research.db         SQLite experiment ledger
 reports/                              Generated Markdown reports
@@ -43,6 +50,12 @@ src/brain_research/
     results.py                        Immutable result storage, metric extraction, classification
     feedback.py                       Evidence-linked research feedback from stored results
   analytics/metrics.py                Pure performance metric functions
+  autonomous/
+    orchestrator.py                   Persistent loop, sync rotation, drain-on-target, integrity/restriction stops, JSONL logging
+    generator.py                      Feedback-steered 2/3-field generation + dynamic AST-safe operator synthesis
+    feedback.py                       Result feedback by region/family/operator-combo/decay/neutralization/field-set
+    status.py                         Live qualifying_alphas_found / 10 counter and health reporting
+  simulation/qualification.py         Strict Sharpe > 2.2 & Fitness > 1.0 qualification + platform check extraction
   reporting/reports.py                Markdown report generation
 ```
 

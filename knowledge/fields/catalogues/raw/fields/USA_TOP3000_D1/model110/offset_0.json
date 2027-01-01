@@ -1,0 +1,229 @@
+{
+  "count": 8,
+  "results": [
+    {
+      "id": "mdl110_alternative",
+      "description": "Composite alpha signal generated from non-traditional sources such as alternative data, big data, and unstructured information",
+      "dataset": {
+        "id": "model110",
+        "name": "Big data and machine learning based model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8583,
+      "userCount": 200,
+      "alphaCount": 768,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl110_analyst_sentiment",
+      "description": "Aggregate sentiment score derived from analyst ratings, estimate revisions, and market sentiment factors",
+      "dataset": {
+        "id": "model110",
+        "name": "Big data and machine learning based model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8583,
+      "userCount": 303,
+      "alphaCount": 940,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl110_growth",
+      "description": "Composite growth factor derived from forward-looking estimates and backward-looking financials, representing robust sales and earnings growth",
+      "dataset": {
+        "id": "model110",
+        "name": "Big data and machine learning based model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8583,
+      "userCount": 252,
+      "alphaCount": 711,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl110_price_momentum_reversal",
+      "description": "A score indicating the influence of recent price momentum and mean-reversion effects on the stock price, capturing both trends and potential reversals in price over short to medium time periods",
+      "dataset": {
+        "id": "model110",
+        "name": "Big data and machine learning based model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8583,
+      "userCount": 172,
+      "alphaCount": 784,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl110_quality",
+      "description": "Composite score measuring company profitability, accounting robustness, earnings quality, and risk-related financial metrics",
+      "dataset": {
+        "id": "model110",
+        "name": "Big data and machine learning based model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8583,
+      "userCount": 430,
+      "alphaCount": 1754,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl110_score",
+      "description": "The overall alpha signal produced by a weighted combination of all underlying factor scores (sentiment, quality, value, growth, price momentum/reversion, alternative, tree)",
+      "dataset": {
+        "id": "model110",
+        "name": "Big data and machine learning based model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8583,
+      "userCount": 789,
+      "alphaCount": 3140,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl110_tree",
+      "description": "A composite score generated from nonlinear tree-based machine learning models, synthesizing all available individual signals and factors to capture complex interactions and enhance alpha prediction beyond linear approaches",
+      "dataset": {
+        "id": "model110",
+        "name": "Big data and machine learning based model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8583,
+      "userCount": 190,
+      "alphaCount": 640,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    },
+    {
+      "id": "mdl110_value",
+      "description": "Composite valuation factor blending multiple price-based and fundamental metrics such as P/E, P/B, and price-to-sales",
+      "dataset": {
+        "id": "model110",
+        "name": "Big data and machine learning based model"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8583,
+      "userCount": 223,
+      "alphaCount": 579,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2022-10-01",
+      "underutilized": false
+    }
+  ]
+}

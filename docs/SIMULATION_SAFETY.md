@@ -1,3 +1,12 @@
+> **Autonomous Engine Status (2027-01-01):** The user explicitly authorized
+> unattended autonomous BRAIN simulation submissions for research
+> (`enabled: true`, `dry_run: false`, `allow_automatic_submission: true`,
+> `require_human_approval: false`). All hard prohibitions below remain
+> enforced: `allow_alpha_submission: false`, `allow_live_trading: false`,
+> global concurrency cap `4`, strict 2/3 distinct fields, no blind POST
+> retries, `SUBMISSION_UNKNOWN` blocks further submits, and interactive Persona
+> auth is never bypassed.
+
 # Simulation Safety Policy (Phase 2)
 
 ## Current state

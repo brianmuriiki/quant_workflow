@@ -22,6 +22,7 @@ from brain_research.simulation.policy import (
     policy_status,
     research_filters_from_config,
 )
+from brain_research.simulation.qualification import qualification_progress
 from brain_research.simulation.queue import (
     concurrency_evidence,
     is_queue_paused,
@@ -64,11 +65,13 @@ def build_report(conn, config):
     }
     regional = load_regional_intelligence()
     sync_status = load_json("sync_status")
+    qualification = qualification_progress(conn, policy)
 
     return {
         "generated_at": utc_now(),
         "policy": policy_status(policy),
         "research_filters": filters.to_dict(),
+        "qualification": qualification,
         "regional_intelligence": regional,
         "sync_status": sync_status,
         "field_rule": field_rule,
@@ -110,7 +113,20 @@ def render_markdown(report):
         lines.append(f"| {key} | {value} |")
 
     concurrency = report.get("concurrency") or {}
+    qualification = report.get("qualification") or {}
     lines.extend([
+        "",
+        "## Qualification progress",
+        "",
+        f"- Qualifying alphas found: "
+        f"**{qualification.get('qualifying_alphas_found', 0)} / "
+        f"{qualification.get('target', 10)}**",
+        f"- Remaining: {qualification.get('remaining', 10)}",
+        f"- Target reached: {qualification.get('target_reached', False)}",
+        f"- Criteria: completed success, Sharpe > "
+        f"{qualification.get('target_sharpe')}, Fitness > "
+        f"{qualification.get('target_fitness')}, distinct field counts "
+        f"{qualification.get('allowed_distinct_field_counts')}",
         "",
         "## Concurrency enforcement",
         "",

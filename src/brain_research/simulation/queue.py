@@ -239,6 +239,11 @@ def validate_candidate_for_simulation(
 
     # 2. Structural/expression validation against local catalogues.
     if isinstance(expression, str) and expression.strip():
+        max_ops = (
+            int(getattr(policy, "max_operators", 8))
+            if getattr(policy, "enforce_operator_limit", True)
+            else None
+        )
         validation = validate_expression(
             expression,
             field_catalogue or {},
@@ -246,6 +251,7 @@ def validate_candidate_for_simulation(
             field_count_rule=(
                 "2_or_3" if policy.require_two_or_three_fields else None
             ),
+            max_operators=max_ops,
         )
         if policy.require_validated_expression and not validation["valid"]:
             for item in validation["errors"]:
@@ -255,13 +261,16 @@ def validate_candidate_for_simulation(
                 })
         elif not validation["valid"]:
             # Even when the policy relaxes recorded validation, unknown
-            # fields/operators are never submitted blindly.
+            # fields/operators and complexity-rule violations never submit.
             for item in validation["errors"]:
                 if item.get("code") in (
                     "unknown_field",
                     "unknown_operator",
                     "syntax_error",
                     "unsupported_operator",
+                    "operator_limit_exceeded",
+                    "insufficient_distinct_fields",
+                    "too_many_distinct_fields",
                 ):
                     errors.append({
                         "code": item.get("code"),

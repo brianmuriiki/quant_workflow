@@ -1,0 +1,747 @@
+{
+  "count": 1108,
+  "results": [
+    {
+      "id": "accounting_forensics_factor",
+      "description": "Analysis of accounts for signs of financial trouble or strength.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9018,
+      "userCount": 197,
+      "alphaCount": 656,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accounting_forensics_factor_2",
+      "description": "Alternative analysis of accounts for signs of financial trouble or strength.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9018,
+      "userCount": 28,
+      "alphaCount": 62,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accounting_forensics_factor_3",
+      "description": "Analysis of accounts for signs of financial trouble or strength.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9018,
+      "userCount": 55,
+      "alphaCount": 90,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accounting_forensics_factor_4",
+      "description": "Analysis of accounts for signs of trouble and strength.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 13,
+      "alphaCount": 17,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accounting_forensics_factor_41",
+      "description": "Subtle analysis of accounts for signs of trouble and strength.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 8,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accounting_forensics_factor_5",
+      "description": "Subtle analysis of accounts for signs of trouble and strength.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 5,
+      "alphaCount": 9,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accounting_forensics_factor_51",
+      "description": "Analysis of accounts for signs of trouble and strength.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 7,
+      "alphaCount": 8,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accounting_forensics_factor_6",
+      "description": "Analysis of accounts for signs of trouble and strength, such as accruals and write-down risk.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.932,
+      "userCount": 25,
+      "alphaCount": 33,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accounting_forensics_factor_7",
+      "description": "Subtle analysis of accounts for signs of trouble and strength.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.932,
+      "userCount": 48,
+      "alphaCount": 64,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_analysis_factor",
+      "description": "Accounting-based measure reflecting accruals contribution to financial analysis.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9018,
+      "userCount": 61,
+      "alphaCount": 138,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_analysis_factor_10",
+      "description": "Factor evaluating the role of accruals in financial analysis.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.932,
+      "userCount": 43,
+      "alphaCount": 83,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_analysis_factor_11",
+      "description": "Factor measuring the impact of accruals on company financials.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.932,
+      "userCount": 28,
+      "alphaCount": 35,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_analysis_factor_7",
+      "description": "Contribution of accruals to financial analysis for a company.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.932,
+      "userCount": 37,
+      "alphaCount": 44,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_analysis_factor_8",
+      "description": "Factor measuring the contribution of accruals to financial analysis.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.932,
+      "userCount": 16,
+      "alphaCount": 31,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_analysis_factor_9",
+      "description": "Factor assessing the impact of accruals on financial statements.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.932,
+      "userCount": 21,
+      "alphaCount": 33,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_contribution_score",
+      "description": "Score indicating the contribution of accruals to financial analysis.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9018,
+      "userCount": 44,
+      "alphaCount": 63,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_contribution_score_2",
+      "description": "Score measuring the contribution of accruals to financial analysis.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 5,
+      "alphaCount": 5,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_contribution_score_3",
+      "description": "Score quantifying the impact of accruals in financial analysis.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 12,
+      "alphaCount": 15,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_contribution_score_4",
+      "description": "Score quantifying the contribution of accruals in financial analysis.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_contribution_score_5",
+      "description": "Accounting measure indicating the contribution of accruals.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 3,
+      "alphaCount": 3,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_contribution_score_51",
+      "description": "Accounting measure indicating the contribution of accruals to financial analysis.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.8801,
+      "userCount": 11,
+      "alphaCount": 12,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_contribution_score_6",
+      "description": "Degree to which accruals impact financial analysis for a company.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "VECTOR",
+      "dateCoverage": 0.9507,
+      "coverage": 0.932,
+      "userCount": 9,
+      "alphaCount": 21,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_intensity_score",
+      "description": "Indicates the degree to which accruals contribute to reported earnings.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9113,
+      "userCount": 19,
+      "alphaCount": 42,
+      "pyramidMultiplier": 1.3,
+      "themes": [],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_intensity_score_2",
+      "description": "Provides an alternative measure of accruals' impact on earnings.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9113,
+      "userCount": 11,
+      "alphaCount": 16,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    },
+    {
+      "id": "accruals_score_2",
+      "description": "Quantifies the impact of accruals on the company's financial statements.",
+      "dataset": {
+        "id": "ai_equity_alpha",
+        "name": "AI Equity Alpha Forecasts"
+      },
+      "category": {
+        "id": "model",
+        "name": "Model"
+      },
+      "subcategory": {
+        "id": "model-mlai-models",
+        "name": "ML/AI Models"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 0.9507,
+      "coverage": 0.9113,
+      "userCount": 9,
+      "alphaCount": 13,
+      "pyramidMultiplier": 1.3,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2026-02-01",
+      "underutilized": true
+    }
+  ]
+}

@@ -71,6 +71,7 @@ def main():
     require_verified_compatibility = bool(
         generation.get("require_verified_compatibility", True)
     )
+    max_operators = int(generation.get("max_operators", 8))
     enabled = bool(
         (config.get("simulation_policy") or {}).get("enabled")
     )
@@ -115,6 +116,7 @@ def main():
         field_count_rule=field_count_rule,
         require_verified_compatibility=require_verified_compatibility,
         allowed_field_counts=args.field_counts,
+        max_operators=max_operators,
     )
 
     if args.as_json:

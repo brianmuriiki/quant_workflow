@@ -1,0 +1,683 @@
+{
+  "count": 24,
+  "results": [
+    {
+      "id": "adjfactor",
+      "description": "Adjustment factor applied to historical prices and dividends to account for splits and other corporate actions",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 1002,
+      "alphaCount": 3022,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2026-04-01",
+      "underutilized": false
+    },
+    {
+      "id": "adv20",
+      "description": "Average daily volume in past 20 days",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 31708,
+      "alphaCount": 166399,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "cap",
+      "description": "Daily market capitalization (in millions)",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 50920,
+      "alphaCount": 524938,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "close",
+      "description": "Daily close price",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 77971,
+      "alphaCount": 850469,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "country",
+      "description": "Country grouping",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 5642,
+      "alphaCount": 31007,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "currency",
+      "description": "Currency",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 2810,
+      "alphaCount": 11692,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-01-01",
+      "underutilized": false
+    },
+    {
+      "id": "cusip",
+      "description": "CUSIP Value",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "SYMBOL",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 220,
+      "alphaCount": 351,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "dividend",
+      "description": "Dividend",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 7160,
+      "alphaCount": 17400,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "exchange",
+      "description": "Exchange grouping",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 4576,
+      "alphaCount": 56964,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "high",
+      "description": "Daily high price",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 24956,
+      "alphaCount": 100236,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "industry",
+      "description": "Industry grouping",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 47630,
+      "alphaCount": 483629,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "isin",
+      "description": "ISIN Value",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "SYMBOL",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 0,
+      "alphaCount": 0,
+      "pyramidMultiplier": 1.1,
+      "themes": [
+        {
+          "id": "M4ZYQYD",
+          "name": "USA/D1 turnover 15...30% Theme",
+          "multiplier": 2.0
+        }
+      ],
+      "dateCreated": "2025-10-01",
+      "underutilized": true
+    },
+    {
+      "id": "low",
+      "description": "Daily low price",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 23223,
+      "alphaCount": 85121,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "market",
+      "description": "Market grouping",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 29651,
+      "alphaCount": 278149,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "open",
+      "description": "Daily open price",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 25710,
+      "alphaCount": 134003,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "returns",
+      "description": "Daily returns",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 56685,
+      "alphaCount": 578284,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "sector",
+      "description": "Sector grouping",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 40393,
+      "alphaCount": 561260,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "sedol",
+      "description": "Sedol",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "SYMBOL",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 504,
+      "alphaCount": 1124,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-01-01",
+      "underutilized": false
+    },
+    {
+      "id": "sharesout",
+      "description": "Daily outstanding shares (in millions)",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 11319,
+      "alphaCount": 45031,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "split",
+      "description": "Stock split ratio",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 5110,
+      "alphaCount": 22877,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "subindustry",
+      "description": "Subindustry grouping",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "GROUP",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 50088,
+      "alphaCount": 535962,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "ticker",
+      "description": "Ticker",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "SYMBOL",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 206,
+      "alphaCount": 516,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2025-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "volume",
+      "description": "Daily volume",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 57267,
+      "alphaCount": 511141,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    },
+    {
+      "id": "vwap",
+      "description": "Daily volume weighted average price",
+      "dataset": {
+        "id": "pv1",
+        "name": "Price Volume Data for Equity"
+      },
+      "category": {
+        "id": "pv",
+        "name": "Price Volume"
+      },
+      "subcategory": {
+        "id": "pv-price-volume",
+        "name": "Price Volume"
+      },
+      "region": "USA",
+      "delay": 1,
+      "universe": "TOP3000",
+      "type": "MATRIX",
+      "dateCoverage": 1.0,
+      "coverage": 1.0,
+      "userCount": 29878,
+      "alphaCount": 108794,
+      "pyramidMultiplier": 1.1,
+      "themes": [],
+      "dateCreated": "2023-07-01",
+      "underutilized": false
+    }
+  ]
+}
