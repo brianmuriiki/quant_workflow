@@ -10,15 +10,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from brain_research.expression_intelligence.templates import field_term
 from brain_research.expression_intelligence.validator import validate_expression
-
-
-def _wrap_field(field_id: str, field_meta: dict[str, Any] | None, operator_names: set[str]) -> str:
-    """Wrap VECTOR fields in ``vec_avg`` when catalogued; leave MATRIX bare."""
-    ftype = str((field_meta or {}).get("type") or "").upper()
-    if ftype == "VECTOR" and "vec_avg" in operator_names:
-        return f"vec_avg({field_id})"
-    return field_id
 
 
 def _field_meta_map(field_catalogue: dict) -> dict[str, dict]:
@@ -160,7 +153,7 @@ def generate_initial_expressions(
         return []
     fmap = _field_meta_map(field_catalogue)
     op_names = set(operator_index.names())
-    wrapped = [_wrap_field(fid, fmap.get(fid), op_names) for fid in fields]
+    wrapped = [field_term(fmap.get(fid) or {"id": fid}, op_names) for fid in fields]
 
     candidates = []
     for name, expr in _structure_blueprints(wrapped, lookback, short_lookback, group, op_names):

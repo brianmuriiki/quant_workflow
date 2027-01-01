@@ -29,6 +29,7 @@ Hard prohibitions remain enforced in code and config:
 - Strict distinct-field rule: **exactly 2 or 3 distinct data fields**
 - Qualification target: **10** distinct qualifying alphas with actual completed
   results meeting **`Sharpe > 2.2` AND `Fitness > 1.0`** simultaneously
+  and no failed BRAIN platform checks (pending checks are reported, not blocking)
 
 ## Core commands
 

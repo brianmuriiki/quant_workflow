@@ -326,6 +326,20 @@ def test_generate_uses_only_catalogued_operators():
     )
 
 
+def test_vector_fields_are_reduced_in_generated_hypotheses():
+    catalogue = full_catalogue()
+    for item in catalogue["fields"]:
+        item["type"] = "VECTOR"
+    report = generate_hypotheses(catalogue, OPERATOR_INDEX)
+    assert report["hypothesis_count"] > 0
+    for hypothesis in report["hypotheses"]:
+        assert "vec_avg" in hypothesis["required_operators"]
+        assert all(
+            f"vec_avg({field_id})" in hypothesis["candidate_expression"]
+            for field_id in hypothesis["required_fields"]
+        )
+
+
 def test_save_hypotheses(tmp_path):
     report = generate_hypotheses(
         {"fields": []}, OPERATOR_INDEX
