@@ -213,6 +213,7 @@ def prepare_candidates(
     settings_overrides=None,
     field_count_rule=None,
     require_verified_compatibility=False,
+    allowed_field_counts=None,
 ):
     """Prepare and record candidates for selected hypotheses.
 
@@ -245,10 +246,19 @@ def prepare_candidates(
     if limit is not None:
         hypotheses = hypotheses[:limit]
 
+    allowed_counts = None
+    if allowed_field_counts is not None:
+        allowed_counts = {int(item) for item in allowed_field_counts}
+        if not allowed_counts or not allowed_counts.issubset({2, 3}):
+            raise ValueError(
+                "allowed_field_counts may contain only 2 and 3."
+            )
+
     results = []
     created_count = 0
     validated_count = 0
     rejected_count = 0
+    skipped_by_field_count = 0
 
     for hypothesis in hypotheses:
         candidate = build_candidate(
@@ -259,6 +269,12 @@ def prepare_candidates(
             field_count_rule=field_count_rule,
             require_verified_compatibility=require_verified_compatibility,
         )
+        if (
+            allowed_counts is not None
+            and candidate.get("distinct_field_count") not in allowed_counts
+        ):
+            skipped_by_field_count += 1
+            continue
 
         existing = find_by_fingerprint(conn, candidate["fingerprint"])
         created = existing is None
@@ -326,6 +342,7 @@ def prepare_candidates(
         "created_experiments": created_count,
         "validated_candidates": validated_count,
         "rejected_candidates": rejected_count,
+        "skipped_by_field_count": skipped_by_field_count,
         "simulation_submitted": False,
         "results": results,
     }

@@ -1,7 +1,7 @@
 {
-  "last_sync": "2027-01-01T03:45:19.190287+00:00",
-  "network_discovery_enabled": false,
-  "network_requests": 0,
+  "last_sync": "2027-01-01T04:04:07.324199+00:00",
+  "network_discovery_enabled": true,
+  "network_requests": 1,
   "simulation_submission_enabled": false,
   "regions": [
     "CHN",
@@ -18,24 +18,35 @@
     "ALL"
   ],
   "verified_regions": [
+    "ALL",
+    "AMR",
     "ASI",
-    "CHN"
+    "CHN",
+    "DEU",
+    "EUR",
+    "GBR",
+    "GLB",
+    "HKG",
+    "IND",
+    "KOR",
+    "USA"
   ],
   "region_statuses": {
     "CHN": "verified",
     "ASI": "verified",
-    "USA": "metadata_only",
-    "GLB": "metadata_only",
-    "GBR": "metadata_only",
-    "EUR": "metadata_only",
-    "TWN": "unchecked",
-    "AMR": "metadata_only",
-    "HKG": "metadata_only",
-    "DEU": "metadata_only",
-    "IND": "metadata_only",
-    "ALL": "metadata_only"
+    "USA": "verified",
+    "GLB": "verified",
+    "GBR": "verified",
+    "EUR": "verified",
+    "TWN": "unsupported",
+    "AMR": "verified",
+    "HKG": "verified",
+    "DEU": "verified",
+    "IND": "verified",
+    "ALL": "verified"
   },
   "observed_delay": [
+    0,
     1
   ],
   "complete_catalogue": false,

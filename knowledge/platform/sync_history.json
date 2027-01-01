@@ -147,5 +147,78 @@
         "fingerprint": "26d9d1e2e9c03486201c894b096c5206cc1f5c57fd3fd8946374a61eb17c1ed1"
       }
     }
+  },
+  {
+    "timestamp": "2027-01-01T04:04:07.322891+00:00",
+    "mode": "authenticated OPTIONS /simulations",
+    "network_requests": 1,
+    "requested_regions": [
+      "CHN",
+      "ASI",
+      "USA",
+      "GLB",
+      "GBR",
+      "EUR",
+      "TWN",
+      "AMR",
+      "HKG",
+      "DEU",
+      "IND",
+      "ALL"
+    ],
+    "verified_regions": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "region_statuses": {
+      "CHN": "verified",
+      "ASI": "verified",
+      "USA": "verified",
+      "GLB": "verified",
+      "GBR": "verified",
+      "EUR": "verified",
+      "TWN": "unsupported",
+      "AMR": "verified",
+      "HKG": "verified",
+      "DEU": "verified",
+      "IND": "verified",
+      "ALL": "verified"
+    },
+    "changes": {
+      "compatibility": {
+        "status": "updated",
+        "fingerprint": "03bb50b8073f780adf4d7a6ea341c6ba1513882a9e2e9e5b930eed48fc1a24ea"
+      },
+      "regional_intelligence": {
+        "status": "updated",
+        "fingerprint": "10b9de945716f4f196391177da44d806088585e707c1eb7902db84ba9707b0b6"
+      },
+      "regions": {
+        "status": "updated",
+        "fingerprint": "b8c8ca59289062ab459549359e044aae27c2fd2e4341763a99570f7747b88168"
+      },
+      "universes": {
+        "status": "updated",
+        "fingerprint": "d75ee61a4acfcae8621161d71c371bd47924e2bf5df61802f2d06f49420e357a"
+      },
+      "delays": {
+        "status": "updated",
+        "fingerprint": "9faec144ff2d9c64251d63679a58476b83257673d5f7f35e257a6fbc8026061c"
+      },
+      "sync_status": {
+        "status": "updated",
+        "fingerprint": "6346a908b9271eb7e8cf926db8e35643297c48abae42d1530fc5e3e5bda2bd0c"
+      }
+    }
   }
 ]

@@ -88,25 +88,37 @@ def live_adapter(session):
     )
 
 
-def test_default_config_policy_is_disabled_and_dry_run():
+def test_default_config_policy_enables_autonomous_simulation():
     config = load_config()
     policy = policy_from_config(config)
-    assert policy.enabled is False
-    assert policy.dry_run is True
-    assert policy.allow_automatic_submission is False
+    assert policy.enabled is True
+    assert policy.dry_run is False
+    assert policy.allow_automatic_submission is True
+    assert policy.require_human_approval is False
     assert policy.allow_alpha_submission is False
     assert policy.allow_live_trading is False
     assert policy.max_submissions_per_run == 5
     assert policy.max_submissions_per_batch == 5
     assert policy.max_submissions_per_day == 20
     assert policy.max_concurrent_simulations == 4
+    assert policy.max_qualifying_alphas == 10
+    assert policy.target_sharpe == 2.2
+    assert policy.target_fitness == 1.0
+    assert policy.allowed_distinct_field_counts == (2, 3)
     assert policy.require_two_or_three_fields is True
     assert policy.require_verified_fields is True
     assert policy.require_compatible_configuration is True
     assert policy.prevent_duplicate_active_jobs is True
+    assert policy.prevent_duplicate_submissions is True
+    assert policy.automatic_monitoring is True
+    assert policy.automatic_result_collection is True
+    assert policy.automatic_research_feedback is True
     assert policy.use_submission_unknown_state is True
+    # Only an explicit policy object with a hard prohibition blocks live use.
     with pytest.raises(SimulationDisabledError):
-        policy.require_live_submission_allowed()
+        policy_from_config(
+            {"simulation_policy": {"enabled": False}}
+        ).require_live_submission_allowed()
 
 
 def test_dry_run_policy_rejects_live_submission():

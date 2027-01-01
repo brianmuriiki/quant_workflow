@@ -1,10 +1,10 @@
 # Expression Validation Report
 
-Generated: 2027-01-01T03:48:08.419759+00:00
+Generated: 2027-01-01T04:30:23.625895+00:00
 
 
-- Expressions reviewed: 13
-- Valid: 13
+- Expressions reviewed: 15
+- Valid: 15
 - Invalid/Rejected: 0
 
 ## Results
@@ -24,3 +24,5 @@ Generated: 2027-01-01T03:48:08.419759+00:00
 |  | H-ASI-TRISIG-05 | group_neutralize(add(add(rank(mdl250_malta_eq_score), rank(analyst_revision_score_5d_long)), rank(mdl39_d1_val_mo_region_rank)), subindustry) | valid |  |
 |  | H-ASI-VALMOM-03 | group_neutralize(add(mdl39_d1_val_mo_region_rank, mdl39_d1_price_mo_region_rank), subindustry) | valid |  |
 |  | H-ASI-QUALVAL-04 | group_neutralize(add(rank(earnings_quality_score_current), rank(industry_relative_valuation_score)), subindustry) | valid |  |
+|  | H-A-c24e317a | group_neutralize(add(rank(ts_zscore(ts_delta(gross_margin_update_from_actual, 20), 252)), rank(ts_zscore(ts_delta(gross_margin_update_from_performance, 20), 252))), subindustry) | valid |  |
+|  | H-A-fe131242 | group_neutralize(add(rank(ts_zscore(ts_delta(analyst_revision_score_5d_long, 20), 252)), rank(ts_zscore(ts_delta(earnings_quality_score_current, 20), 252))), subindustry) | valid |  |

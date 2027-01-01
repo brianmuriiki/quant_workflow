@@ -6,18 +6,22 @@ Last updated: 2027-01-01 (UTC)
 
 - Requested regions: CHN, ASI, USA, GLB, GBR, EUR, TWN, AMR, HKG, DEU, IND,
   ALL (canonical uppercase; `Twn` -> `TWN`).
-- Local evidence status: CHN `verified` (TOP2000U D1), ASI `verified`
-  (TOP500 / MINVOL1M / MINVOL10M D1), 10 regions `metadata_only`, TWN
-  `unchecked`, 0 `unsupported`. See
-  `knowledge/platform/regional_intelligence.json`.
+- Live read-only `OPTIONS /simulations` discovery (2027-01-01, 1 network
+  request) verified 11 of 12 requested regions, including CHN (TOP2000U,
+  delays 0/1) and ASI (TOP500 / MINVOL1M / MINVOL10M D1). TWN was absent from
+  the options schema and is marked `unsupported`; KOR was observed as an
+  additional supported region. See
+  `knowledge/platform/regional_intelligence.json` and
+  `reports/regional_intelligence_report.md`.
 - Local sync (`scripts/sync_platform.py --sync`): 0 network requests;
   category count 17, operator count 103, dataset count 75, field count 1058.
 - Dataset ingestion now persists each page atomically, reuses cached pages,
   and preserves completed pages when a later page hits HTTP 429.
 - `scripts/sync_platform.py --plan` lists 4 evidenced targets:
   ASI MINVOL10M D1, ASI MINVOL1M D1, ASI TOP500 D1, CHN TOP2000U D1.
-- No live metadata/OPTIONS/dataset/field sync was executed in Phase 2; full
-  read-only orchestration is gated behind interactive authentication
+- Live OPTIONS discovery was executed once with interactive authentication;
+  no live dataset, field, or metadata ingestion sync was executed. Full
+  read-only orchestration remains gated behind interactive authentication
   (`--discover-live` / `--full-sync`) and requires explicit approval.
 
 ## Dataset catalogue — CHN / TOP2000U / D1

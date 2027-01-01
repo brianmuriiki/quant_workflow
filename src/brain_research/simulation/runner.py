@@ -354,6 +354,27 @@ def _submit_one(conn, job, policy, adapter, payload, now):
     return get_job(conn, job["id"])
 
 
+def _fair_order_jobs(conn, jobs):
+    """Interleave queued jobs round-robin across regions."""
+    buckets = {}
+    for job in jobs:
+        record = get_experiment(conn, job["experiment_id"]) or {}
+        region = record.get("region") or "UNKNOWN"
+        buckets.setdefault(region, []).append(job)
+    ordered = []
+    regions = sorted(buckets)
+    while regions:
+        next_regions = []
+        for region in regions:
+            bucket = buckets[region]
+            if bucket:
+                ordered.append(bucket.pop(0))
+            if bucket:
+                next_regions.append(region)
+        regions = next_regions
+    return ordered
+
+
 def run_simulations(
     conn,
     policy,
@@ -366,6 +387,7 @@ def run_simulations(
     confirm_live=False,
     regional_report=None,
     now=None,
+    fair_scheduling=False,
 ):
     """Preview (dry-run) or submit queued candidates conservatively.
 
@@ -434,11 +456,29 @@ def run_simulations(
             "limits": usage,
         }
 
+    ambiguous_jobs = list_jobs(conn, status="ambiguous")
+    if ambiguous_jobs:
+        return {
+            "mode": "live",
+            "network_calls": False,
+            "submitted_count": 0,
+            "submitted": [],
+            "stopped_reason": (
+                "Unreconciled ambiguous simulation submission(s) exist; "
+                "resolve them before any new submission."
+            ),
+            "ambiguous_job_ids": [job["id"] for job in ambiguous_jobs],
+            "queue_paused": False,
+            "limits": usage,
+        }
+
     submitted = []
     submitted_count = 0
     stopped_reason = None
 
     jobs = list_jobs(conn, status="queued")
+    if fair_scheduling:
+        jobs = _fair_order_jobs(conn, jobs)
     for job in jobs:
         if submitted_count >= effective_cap:
             stopped_reason = cap_reason
@@ -465,6 +505,19 @@ def run_simulations(
                 item.get("message", str(item))
                 for item in report["errors"]
             )
+            update_job(
+                conn,
+                current["id"],
+                status="failed",
+                completed_at=timestamp,
+                error_code="candidate_validation_failed",
+                error_message=messages,
+            )
+            update_experiment_simulation_info(
+                conn,
+                current["experiment_id"],
+                simulation_status="quarantined",
+            )
             raise QueueRejectionError(
                 f"Queued job {current['id']} candidate is no longer valid: "
                 f"{messages}"
@@ -473,6 +526,16 @@ def run_simulations(
             current.get("candidate_fingerprint")
             != report["candidate_fingerprint"]
         ):
+            update_job(
+                conn,
+                current["id"],
+                status="failed",
+                completed_at=timestamp,
+                error_code="fingerprint_mismatch",
+                error_message=(
+                    "Queued fingerprint does not match experiment candidate."
+                ),
+            )
             raise QueueRejectionError(
                 f"Queued job {current['id']} fingerprint does not match "
                 "the experiment candidate."

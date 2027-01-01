@@ -1,29 +1,29 @@
 # Platform Sync Status Report
 
-Generated: 2027-01-01T03:48:08.429302+00:00
+Generated: 2027-01-01T04:30:23.633576+00:00
 
 
-- Last sync: 2027-01-01T03:45:19.102622+00:00
-- Mode: local_catalogue_observations
-- Network requests: 0
-- Verified regions: ASI, CHN
+- Last sync: 2027-01-01T04:04:07.225858+00:00
+- Mode: authenticated OPTIONS /simulations
+- Network requests: 1
+- Verified regions: ALL, AMR, ASI, CHN, DEU, EUR, GBR, GLB, HKG, IND, KOR, USA
 
 ## Region sync status
 
 | Region | Status |
 | --- | --- |
-| ALL | metadata_only |
-| AMR | metadata_only |
+| ALL | verified |
+| AMR | verified |
 | ASI | verified |
 | CHN | verified |
-| DEU | metadata_only |
-| EUR | metadata_only |
-| GBR | metadata_only |
-| GLB | metadata_only |
-| HKG | metadata_only |
-| IND | metadata_only |
-| TWN | unchecked |
-| USA | metadata_only |
+| DEU | verified |
+| EUR | verified |
+| GBR | verified |
+| GLB | verified |
+| HKG | verified |
+| IND | verified |
+| TWN | unsupported |
+| USA | verified |
 
 ## Catalogue counts
 

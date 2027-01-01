@@ -1,0 +1,288 @@
+{
+  "retrieved_at": "2027-01-01T04:04:07.220054+00:00",
+  "endpoint": "/simulations",
+  "method": "OPTIONS",
+  "parsed": {
+    "source": "OPTIONS /simulations",
+    "instrument_type": "EQUITY",
+    "regions": [
+      "ALL",
+      "AMR",
+      "ASI",
+      "CHN",
+      "DEU",
+      "EUR",
+      "GBR",
+      "GLB",
+      "HKG",
+      "IND",
+      "KOR",
+      "USA"
+    ],
+    "universes_by_region": {
+      "ALL": [
+        "LARGE",
+        "MEDIUM",
+        "SMALL"
+      ],
+      "USA": [
+        "TOP1000",
+        "TOP200",
+        "TOP2000",
+        "TOP3000",
+        "TOP500",
+        "TOPSP500"
+      ],
+      "GLB": [
+        "MINVOL10M",
+        "MINVOL1M",
+        "TOP3000",
+        "TOPDIV3000"
+      ],
+      "EUR": [
+        "TOP1200",
+        "TOP2500",
+        "TOP400",
+        "TOP800",
+        "TOPCS1600"
+      ],
+      "ASI": [
+        "MINVOL10M",
+        "MINVOL1M",
+        "TOP500"
+      ],
+      "CHN": [
+        "TOP2000U"
+      ],
+      "KOR": [
+        "TOP600"
+      ],
+      "HKG": [
+        "TOP500",
+        "TOP800"
+      ],
+      "AMR": [
+        "TOP600"
+      ],
+      "IND": [
+        "TOP500"
+      ],
+      "DEU": [
+        "TOP500"
+      ],
+      "GBR": [
+        "TOP700"
+      ]
+    },
+    "delays_by_region": {
+      "ALL": [
+        1
+      ],
+      "USA": [
+        0,
+        1
+      ],
+      "GLB": [
+        1
+      ],
+      "EUR": [
+        0,
+        1
+      ],
+      "ASI": [
+        1
+      ],
+      "CHN": [
+        0,
+        1
+      ],
+      "KOR": [
+        1
+      ],
+      "HKG": [
+        1
+      ],
+      "AMR": [
+        0,
+        1
+      ],
+      "IND": [
+        1
+      ],
+      "DEU": [
+        0,
+        1
+      ],
+      "GBR": [
+        0,
+        1
+      ]
+    },
+    "neutralizations_by_region": {
+      "ALL": [
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "USA": [
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "GLB": [
+        "COUNTRY",
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "EUR": [
+        "COUNTRY",
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "ASI": [
+        "COUNTRY",
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "CHN": [
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "KOR": [
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "HKG": [
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "AMR": [
+        "COUNTRY",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "SECTOR",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "IND": [
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "DEU": [
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ],
+      "GBR": [
+        "CROWDING",
+        "FAST",
+        "INDUSTRY",
+        "MARKET",
+        "NONE",
+        "REVERSION_AND_MOMENTUM",
+        "SECTOR",
+        "SLOW",
+        "SLOW_AND_FAST",
+        "STATISTICAL",
+        "SUBINDUSTRY"
+      ]
+    },
+    "complete_schema": true,
+    "request_log": [
+      {
+        "method": "OPTIONS",
+        "url": "https://api.worldquantbrain.com/simulations",
+        "status_code": 200,
+        "attempt": 1
+      }
+    ]
+  }
+}

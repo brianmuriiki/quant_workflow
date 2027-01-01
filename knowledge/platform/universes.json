@@ -1,6 +1,12 @@
 {
-  "ALL": [],
-  "AMR": [],
+  "ALL": [
+    "LARGE",
+    "MEDIUM",
+    "SMALL"
+  ],
+  "AMR": [
+    "TOP600"
+  ],
   "ASI": [
     "MINVOL10M",
     "MINVOL1M",
@@ -9,13 +15,42 @@
   "CHN": [
     "TOP2000U"
   ],
-  "DEU": [],
-  "EUR": [],
-  "GBR": [],
-  "GLB": [],
-  "HKG": [],
-  "IND": [],
-  "KOR": [],
+  "DEU": [
+    "TOP500"
+  ],
+  "EUR": [
+    "TOP1200",
+    "TOP2500",
+    "TOP400",
+    "TOP800",
+    "TOPCS1600"
+  ],
+  "GBR": [
+    "TOP700"
+  ],
+  "GLB": [
+    "MINVOL10M",
+    "MINVOL1M",
+    "TOP3000",
+    "TOPDIV3000"
+  ],
+  "HKG": [
+    "TOP500",
+    "TOP800"
+  ],
+  "IND": [
+    "TOP500"
+  ],
+  "KOR": [
+    "TOP600"
+  ],
   "TWN": [],
-  "USA": []
+  "USA": [
+    "TOP1000",
+    "TOP200",
+    "TOP2000",
+    "TOP3000",
+    "TOP500",
+    "TOPSP500"
+  ]
 }

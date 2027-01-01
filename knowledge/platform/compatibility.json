@@ -32,6 +32,375 @@
           "status": "observed_with_results"
         }
       }
+    },
+    "USA": {
+      "region": "USA",
+      "delay": 0,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "TOP1000": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP200": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP2000": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP3000": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP500": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOPSP500": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "GLB": {
+      "region": "GLB",
+      "delay": 1,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "MINVOL10M": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "MINVOL1M": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP3000": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOPDIV3000": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "GBR": {
+      "region": "GBR",
+      "delay": 0,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "TOP700": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "EUR": {
+      "region": "EUR",
+      "delay": 0,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "TOP1200": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP2500": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP400": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP800": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOPCS1600": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "AMR": {
+      "region": "AMR",
+      "delay": 0,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "TOP600": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "HKG": {
+      "region": "HKG",
+      "delay": 1,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "TOP500": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP800": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "DEU": {
+      "region": "DEU",
+      "delay": 0,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "TOP500": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            0,
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "IND": {
+      "region": "IND",
+      "delay": 1,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "TOP500": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "ALL": {
+      "region": "ALL",
+      "delay": 1,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "LARGE": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "MEDIUM": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "SMALL": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
+    },
+    "KOR": {
+      "region": "KOR",
+      "delay": 1,
+      "instrument_type": "EQUITY",
+      "universes": {
+        "TOP600": {
+          "dataset_count": 0,
+          "field_count": 0,
+          "delays": [
+            1
+          ],
+          "status": "verified",
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
+      "evidence_level": "authenticated_simulation_options"
     }
   },
   "tested_zero_results": {
@@ -57,8 +426,18 @@
     "Only delay 1 has been observed in these tests."
   ],
   "verified_regions": [
+    "ALL",
+    "AMR",
     "ASI",
-    "CHN"
+    "CHN",
+    "DEU",
+    "EUR",
+    "GBR",
+    "GLB",
+    "HKG",
+    "IND",
+    "KOR",
+    "USA"
   ],
   "requested_regions": [
     "CHN",
@@ -77,16 +456,16 @@
   "region_statuses": {
     "CHN": "verified",
     "ASI": "verified",
-    "USA": "metadata_only",
-    "GLB": "metadata_only",
-    "GBR": "metadata_only",
-    "EUR": "metadata_only",
-    "TWN": "unchecked",
-    "AMR": "metadata_only",
-    "HKG": "metadata_only",
-    "DEU": "metadata_only",
-    "IND": "metadata_only",
-    "ALL": "metadata_only"
+    "USA": "verified",
+    "GLB": "verified",
+    "GBR": "verified",
+    "EUR": "verified",
+    "TWN": "unsupported",
+    "AMR": "verified",
+    "HKG": "verified",
+    "DEU": "verified",
+    "IND": "verified",
+    "ALL": "verified"
   },
-  "regional_intelligence_synced_at": "2027-01-01T03:45:19.101847+00:00"
+  "regional_intelligence_synced_at": "2027-01-01T04:04:07.225506+00:00"
 }

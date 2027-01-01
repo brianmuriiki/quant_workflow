@@ -1,0 +1,222 @@
+"""Strict alpha qualification against completed simulation evidence.
+
+Qualification is intentionally separate from the aspirational research
+filters used for result classification. Only actual completed BRAIN results
+with supplied Sharpe and Fitness metrics can qualify; missing metrics are
+never imputed.
+"""
+
+from __future__ import annotations
+
+import json
+import math
+
+from brain_research.ledger import get_experiment
+from brain_research.simulation.queue import get_job
+from brain_research.simulation.results import list_simulation_results
+
+TERMINAL_SUCCESS_STATUSES = {"COMPLETE", "WARNING"}
+
+
+def _number(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    value = float(value)
+    if not math.isfinite(value):
+        return None
+    return value
+
+
+def _result_metrics(result):
+    metrics = result.get("metrics")
+    if isinstance(metrics, dict):
+        return metrics
+    raw = result.get("metrics_json")
+    if isinstance(raw, str) and raw:
+        try:
+            parsed = json.loads(raw)
+        except (TypeError, ValueError):
+            return {}
+        return parsed if isinstance(parsed, dict) else {}
+    return {}
+
+
+def _experiment_field_ids(experiment):
+    if not isinstance(experiment, dict):
+        return []
+    field_ids = experiment.get("field_ids")
+    if isinstance(field_ids, list):
+        return [str(item) for item in field_ids if item]
+    raw = experiment.get("field_ids_json")
+    if isinstance(raw, str) and raw:
+        try:
+            parsed = json.loads(raw)
+        except (TypeError, ValueError):
+            return []
+        if isinstance(parsed, list):
+            return [str(item) for item in parsed if item]
+    return []
+
+
+def evaluate_result_qualification(result, policy, experiment=None):
+    """Evaluate one stored result against strict qualification conditions."""
+    reasons = []
+    if not isinstance(result, dict):
+        return {
+            "qualifies": False,
+            "reasons": ["No stored simulation result."],
+            "sharpe": None,
+            "fitness": None,
+        }
+
+    status = str(result.get("simulation_status") or "").upper()
+    if status not in TERMINAL_SUCCESS_STATUSES:
+        reasons.append(
+            f"Simulation status is {result.get('simulation_status')!r}, "
+            "not a completed success status."
+        )
+    if result.get("error_message"):
+        reasons.append("Simulation result has an error message.")
+
+    metrics = _result_metrics(result)
+    sharpe = _number(metrics.get("sharpe"))
+    fitness = _number(metrics.get("fitness"))
+    target_sharpe = float(policy.target_sharpe)
+    target_fitness = float(policy.target_fitness)
+    allowed_counts = set(
+        int(item) for item in getattr(
+            policy, "allowed_distinct_field_counts", (2, 3)
+        )
+    )
+
+    if sharpe is None:
+        reasons.append("Sharpe is missing.")
+    elif not sharpe > target_sharpe:
+        reasons.append(
+            f"Sharpe {sharpe} does not exceed {target_sharpe}."
+        )
+    if fitness is None:
+        reasons.append("Fitness is missing.")
+    elif not fitness > target_fitness:
+        reasons.append(
+            f"Fitness {fitness} does not exceed {target_fitness}."
+        )
+
+    simulation_id = result.get("simulation_id")
+    if not simulation_id:
+        reasons.append("Simulation ID is missing.")
+
+    if experiment is not None:
+        validation_status = experiment.get("validation_status")
+        if validation_status != "valid":
+            reasons.append(
+                f"Experiment validation_status is {validation_status!r}."
+            )
+        field_ids = list(dict.fromkeys(_experiment_field_ids(experiment)))
+        if len(field_ids) not in allowed_counts:
+            reasons.append(
+                f"Distinct field count {len(field_ids)} is not in "
+                f"{sorted(allowed_counts)}."
+            )
+    else:
+        reasons.append("Associated experiment record is missing.")
+
+    return {
+        "qualifies": len(reasons) == 0,
+        "reasons": reasons,
+        "sharpe": sharpe,
+        "fitness": fitness,
+        "target_sharpe": target_sharpe,
+        "target_fitness": target_fitness,
+        "allowed_distinct_field_counts": sorted(allowed_counts),
+        "simulation_id": result.get("simulation_id"),
+        "alpha_id": result.get("alpha_id"),
+    }
+
+
+def qualifying_alphas(conn, policy):
+    """Return unique qualifying alpha records from actual stored results.
+
+    A candidate is counted once; duplicate expression fingerprints are
+    excluded after the first qualifying occurrence.
+    """
+    results = list_simulation_results(conn)
+    results.sort(key=lambda item: (item.get("id") or 0))
+    seen_fingerprints = set()
+    qualifying = []
+    rejected = []
+
+    for result in results:
+        experiment = get_experiment(conn, result.get("experiment_id"))
+        evaluation = evaluate_result_qualification(
+            result, policy, experiment
+        )
+        fingerprint = None
+        if isinstance(experiment, dict):
+            fingerprint = (
+                experiment.get("expression_fingerprint")
+                or experiment.get("fingerprint")
+            )
+        if evaluation["qualifies"]:
+            if fingerprint and fingerprint in seen_fingerprints:
+                evaluation["qualifies"] = False
+                evaluation["reasons"].append(
+                    "Duplicate expression fingerprint already qualified."
+                )
+            else:
+                if fingerprint:
+                    seen_fingerprints.add(fingerprint)
+                job = get_job(conn, result.get("job_id"))
+                qualifying.append({
+                    "result_id": result.get("id"),
+                    "job_id": result.get("job_id"),
+                    "experiment_id": result.get("experiment_id"),
+                    "simulation_id": result.get("simulation_id")
+                    or (job or {}).get("simulation_id"),
+                    "alpha_id": result.get("alpha_id"),
+                    "expression": result.get("expression")
+                    or (experiment or {}).get("expression"),
+                    "expression_fingerprint": fingerprint,
+                    "region": result.get("region"),
+                    "universe": result.get("universe"),
+                    "delay": result.get("delay"),
+                    "decay": result.get("decay"),
+                    "neutralization": result.get("neutralization"),
+                    "sharpe": evaluation["sharpe"],
+                    "fitness": evaluation["fitness"],
+                    "metrics": _result_metrics(result),
+                    "simulation_status": result.get("simulation_status"),
+                    "classification": result.get("classification"),
+                    "target_sharpe": evaluation["target_sharpe"],
+                    "target_fitness": evaluation["target_fitness"],
+                })
+                continue
+        if not evaluation["qualifies"]:
+            rejected.append({
+                "result_id": result.get("id"),
+                "experiment_id": result.get("experiment_id"),
+                "simulation_id": result.get("simulation_id"),
+                "alpha_id": result.get("alpha_id"),
+                "sharpe": evaluation.get("sharpe"),
+                "fitness": evaluation.get("fitness"),
+                "reasons": evaluation.get("reasons", []),
+            })
+
+    return qualifying
+
+
+def qualification_progress(conn, policy):
+    alphas = qualifying_alphas(conn, policy)
+    target = int(policy.max_qualifying_alphas)
+    return {
+        "qualifying_alphas_found": len(alphas),
+        "target": target,
+        "remaining": max(0, target - len(alphas)),
+        "target_reached": len(alphas) >= target,
+        "target_sharpe": float(policy.target_sharpe),
+        "target_fitness": float(policy.target_fitness),
+        "allowed_distinct_field_counts": list(
+            getattr(policy, "allowed_distinct_field_counts", (2, 3))
+        ),
+        "alphas": alphas,
+    }

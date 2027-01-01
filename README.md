@@ -63,3 +63,7 @@ Run with `PYTHONPATH=src .venv/bin/python`.
 See `howtouse.md`, `docs/ARCHITECTURE.md`, `docs/RESEARCH_DATA_DICTIONARY.md`,
 `docs/INGESTION_STATUS.md`, `docs/PROJECT_ROADMAP.md`, `docs/TODO.md`,
 `docs/SIMULATION_ENGINE.md`, and `docs/SIMULATION_SAFETY.md`.
+
+
+  Session   WorldQuant BRAIN research pipeline
+  Continue  opencode -s ses_d32a805acffe1DoVaJfXANzR03

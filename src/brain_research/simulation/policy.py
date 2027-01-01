@@ -18,6 +18,10 @@ from brain_research.simulation.exceptions import (
 
 DEFAULT_POLLING_INTERVAL_SECONDS = 10.0
 DEFAULT_MAX_WAIT_SECONDS = 600.0
+DEFAULT_MAX_QUALIFYING_ALPHAS = 10
+DEFAULT_TARGET_SHARPE = 2.2
+DEFAULT_TARGET_FITNESS = 1.0
+DEFAULT_ALLOWED_DISTINCT_FIELD_COUNTS = (2, 3)
 
 
 def _as_bool(value, default=False):
@@ -68,6 +72,43 @@ def _as_float(value, default):
     return number
 
 
+def _as_field_count_list(value, default):
+    """Parse allowed distinct-field counts; only 2 and 3 are supported."""
+    if value is None:
+        raw = list(default)
+    elif isinstance(value, str):
+        raw = [item.strip() for item in value.split(",") if item.strip()]
+    elif isinstance(value, (list, tuple)):
+        raw = list(value)
+    else:
+        raise SimulationPolicyError(
+            "allowed_distinct_field_counts must be a list."
+        )
+    if not raw:
+        raise SimulationPolicyError(
+            "allowed_distinct_field_counts must not be empty."
+        )
+    counts = []
+    for item in raw:
+        if isinstance(item, bool):
+            raise SimulationPolicyError(
+                "allowed_distinct_field_counts cannot contain boolean."
+            )
+        try:
+            number = int(item)
+        except (TypeError, ValueError) as exc:
+            raise SimulationPolicyError(
+                f"Invalid allowed field count: {item!r}"
+            ) from exc
+        if number not in (2, 3):
+            raise SimulationPolicyError(
+                "Only two and three distinct data fields are supported."
+            )
+        if number not in counts:
+            counts.append(number)
+    return tuple(sorted(counts))
+
+
 @dataclass(frozen=True)
 class SimulationPolicy:
     enabled: bool = False
@@ -76,12 +117,21 @@ class SimulationPolicy:
     max_submissions_per_batch: int = 5
     max_submissions_per_day: int = 20
     max_concurrent_simulations: int = 1
+    require_human_approval: bool = False
+    max_qualifying_alphas: int = DEFAULT_MAX_QUALIFYING_ALPHAS
+    target_sharpe: float = DEFAULT_TARGET_SHARPE
+    target_fitness: float = DEFAULT_TARGET_FITNESS
+    allowed_distinct_field_counts: tuple = DEFAULT_ALLOWED_DISTINCT_FIELD_COUNTS
     require_validated_expression: bool = True
     require_compatible_fields: bool = True
     require_verified_fields: bool = False
     require_compatible_configuration: bool = False
     require_unique_fingerprint: bool = True
     prevent_duplicate_active_jobs: bool = True
+    prevent_duplicate_submissions: bool = True
+    automatic_monitoring: bool = True
+    automatic_result_collection: bool = True
+    automatic_research_feedback: bool = True
     # Legacy direct-construction default is False so existing archives remain
     # inspectable; policy_from_config defaults this to True for Phase 2.
     require_two_or_three_fields: bool = False
@@ -201,6 +251,23 @@ def policy_from_config(config):
         max_concurrent_simulations=_as_int(
             raw.get("max_concurrent_simulations", legacy_concurrent), 4
         ),
+        require_human_approval=_as_bool(
+            raw.get("require_human_approval"), False
+        ),
+        max_qualifying_alphas=_as_int(
+            raw.get("max_qualifying_alphas"),
+            DEFAULT_MAX_QUALIFYING_ALPHAS,
+        ),
+        target_sharpe=_as_float(
+            raw.get("target_sharpe"), DEFAULT_TARGET_SHARPE
+        ),
+        target_fitness=_as_float(
+            raw.get("target_fitness"), DEFAULT_TARGET_FITNESS
+        ),
+        allowed_distinct_field_counts=_as_field_count_list(
+            raw.get("allowed_distinct_field_counts"),
+            DEFAULT_ALLOWED_DISTINCT_FIELD_COUNTS,
+        ),
         require_validated_expression=_as_bool(
             raw.get("require_validated_expression", raw.get("require_validation")),
             True,
@@ -215,6 +282,18 @@ def policy_from_config(config):
         ),
         prevent_duplicate_active_jobs=_as_bool(
             raw.get("prevent_duplicate_active_jobs"), True
+        ),
+        prevent_duplicate_submissions=_as_bool(
+            raw.get("prevent_duplicate_submissions"), True
+        ),
+        automatic_monitoring=_as_bool(
+            raw.get("automatic_monitoring"), True
+        ),
+        automatic_result_collection=_as_bool(
+            raw.get("automatic_result_collection"), True
+        ),
+        automatic_research_feedback=_as_bool(
+            raw.get("automatic_research_feedback"), True
         ),
         require_two_or_three_fields=_as_bool(
             raw.get("require_two_or_three_fields"), True
@@ -238,6 +317,10 @@ def policy_from_config(config):
 
     if policy.max_wait_seconds <= 0:
         raise SimulationPolicyError("max_wait_seconds must be positive.")
+    if policy.max_qualifying_alphas <= 0:
+        raise SimulationPolicyError(
+            "max_qualifying_alphas must be positive."
+        )
     if _as_bool(legacy_stop, True) is False:
         raise SimulationPolicyError(
             "Stopping on auth/quota errors is mandatory and cannot be disabled."

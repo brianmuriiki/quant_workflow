@@ -1,16 +1,16 @@
 # Experiment Summary Report
 
-Generated: 2027-01-01T03:48:08.420530+00:00
+Generated: 2027-01-01T04:30:23.630089+00:00
 
 
-- Experiments recorded: 13
+- Experiments recorded: 15
 - Simulation submission remains disabled; no simulation results are invented.
 
 ## Status counts
 
 | Status | Experiments |
 | --- | --- |
-| validated | 13 |
+| validated | 15 |
 
 ## Simulation status counts
 
@@ -18,7 +18,8 @@ Generated: 2027-01-01T03:48:08.420530+00:00
 | --- | --- |
 | needs_improvement | 5 |
 | not_submitted | 7 |
-| rejected | 1 |
+| rejected | 2 |
+| submitted | 1 |
 
 ## Experiments
 
@@ -37,3 +38,5 @@ Generated: 2027-01-01T03:48:08.420530+00:00
 | 11 | H-ASI-TRISIG-05 | validated | needs_improvement | ASI | MINVOL1M | 1 | 71380bba2dffb68a | group_neutralize(add(add(rank(mdl250_malta_eq_score), rank(analyst_revision_score_5d_long)), rank(mdl39_d1_val_mo_region_rank)), subindustry) |
 | 12 | H-ASI-VALMOM-03 | validated | needs_improvement | ASI | MINVOL1M | 1 | 9afbe5a917af081f | group_neutralize(add(mdl39_d1_val_mo_region_rank, mdl39_d1_price_mo_region_rank), subindustry) |
 | 13 | H-ASI-QUALVAL-04 | validated | needs_improvement | ASI | MINVOL1M | 1 | 2162d5eadf45fb92 | group_neutralize(add(rank(earnings_quality_score_current), rank(industry_relative_valuation_score)), subindustry) |
+| 14 | H-A-c24e317a | validated | rejected | CHN | TOP2000U | 1 | f9e058c8786bf3f7 | group_neutralize(add(rank(ts_zscore(ts_delta(gross_margin_update_from_actual, 20), 252)), rank(ts_zscore(ts_delta(gross_margin_update_from_performance, 20), 252))), subindustry) |
+| 15 | H-A-fe131242 | validated | submitted | ASI | MINVOL1M | 1 | f5eeac2b41d83998 | group_neutralize(add(rank(ts_zscore(ts_delta(analyst_revision_score_5d_long, 20), 252)), rank(ts_zscore(ts_delta(earnings_quality_score_current, 20), 252))), subindustry) |

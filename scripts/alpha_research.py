@@ -40,10 +40,26 @@ def main():
     parser.add_argument("--db", type=Path, default=DB_PATH)
     parser.add_argument("--hypothesis-id")
     parser.add_argument("--family")
+    parser.add_argument(
+        "--field-counts",
+        nargs="+",
+        type=int,
+        default=None,
+        help="Restrict to exact distinct field counts (2 and/or 3).",
+    )
     parser.add_argument("--limit", type=int)
     parser.add_argument("--list", action="store_true")
     parser.add_argument("--json", action="store_true", dest="as_json")
     args = parser.parse_args()
+    if args.field_counts is not None:
+        invalid = [
+            value for value in args.field_counts if value not in (2, 3)
+        ]
+        if invalid:
+            parser.error(
+                "--field-counts accepts only 2 and 3 (exactly 2 or 3 "
+                "distinct fields)."
+            )
 
     config = load_config()
     generation = alpha_generation_config(config)
@@ -98,6 +114,7 @@ def main():
         limit=args.limit,
         field_count_rule=field_count_rule,
         require_verified_compatibility=require_verified_compatibility,
+        allowed_field_counts=args.field_counts,
     )
 
     if args.as_json:
@@ -107,6 +124,11 @@ def main():
         print(f"Created experiments: {summary['created_experiments']}")
         print(f"Validated candidates: {summary['validated_candidates']}")
         print(f"Rejected candidates: {summary['rejected_candidates']}")
+        if summary.get("skipped_by_field_count"):
+            print(
+                "Skipped by field-count filter: "
+                f"{summary['skipped_by_field_count']}"
+            )
         print("Simulation submitted: False (disabled)")
 
         for result in summary["results"]:

@@ -1,0 +1,665 @@
+"""Continuous, evidence-grounded candidate generation for autonomous runs.
+
+Generation is deterministic for a given cycle/seed, uses only catalogued
+fields/operators with verified region/universe/delay compatibility, enforces
+the strict two-or-three distinct-field rule, and never repeats an expression
+already recorded in the ledger. Actual simulation feedback is used to order
+configurations and families, never to claim performance that was not observed.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from collections import defaultdict
+from pathlib import Path
+
+from brain_research.alpha_research.engine import build_candidate
+from brain_research.expression_intelligence.templates import (
+    available_templates,
+    render_template,
+)
+from brain_research.expression_intelligence.validator import (
+    validate_expression,
+)
+from brain_research.hypothesis_engine.engine import (
+    HYPOTHESIS_FAMILIES,
+    _priority,
+    _candidate_fields,
+    _candidate_item,
+    _supplement_same_category,
+    field_matches_profile,
+    profile_compatibility_evidence,
+)
+from brain_research.ledger import (
+    add_event,
+    add_experiment,
+    get_experiment,
+    list_experiments,
+    utc_now,
+)
+from brain_research.simulation.exceptions import QueueRejectionError
+from brain_research.simulation.queue import (
+    enqueue_experiment,
+    list_jobs,
+)
+from brain_research.synchronization.multi_region import build_sync_plan
+
+
+UNVERIFIED_EVIDENCE = {
+    "metadata_only",
+    "category_metadata",
+    "requested_unverified",
+    "unverified",
+    "inferred",
+    "unknown",
+}
+
+PARAMETER_ROTATIONS = {
+    "d": [5, 10, 20, 40, 60],
+    "window": [60, 120, 252],
+    "decay": [0, 2, 4, 5, 8],
+    "neutralization": ["SUBINDUSTRY", "INDUSTRY", "MARKET"],
+}
+
+
+def _stable_int(*parts):
+    raw = "|".join(str(part) for part in parts)
+    return int(hashlib.sha256(raw.encode("utf-8")).hexdigest()[:12], 16)
+
+
+def _verified_field_pool(field_catalogue, region, universe, delay):
+    pool = []
+    for field in field_catalogue.get("fields", []):
+        if not isinstance(field, dict) or not field.get("id"):
+            continue
+        if not field_matches_profile(field, region, universe, delay):
+            continue
+        valid = False
+        for observation in field.get("compatibility", []) or []:
+            if not isinstance(observation, dict):
+                continue
+            if (
+                observation.get("region") == region
+                and observation.get("universe") == universe
+                and observation.get("delay") == delay
+                and str(observation.get("evidence") or "").strip()
+                and str(observation.get("evidence")).strip().lower()
+                not in UNVERIFIED_EVIDENCE
+            ):
+                valid = True
+                break
+        if valid:
+            pool.append(field)
+    pool.sort(key=lambda item: str(item.get("id")))
+    return pool
+
+
+def _existing_expression_fingerprints(conn):
+    fingerprints = set()
+    for record in list_experiments(conn):
+        value = record.get("expression_fingerprint")
+        if value:
+            fingerprints.add(str(value))
+        # Also suppress legacy rows that only stored a simulation fingerprint.
+        if not value and record.get("expression"):
+            from brain_research.expression_intelligence.validator import (
+                expression_fingerprint,
+            )
+
+            fingerprints.add(expression_fingerprint(record["expression"]))
+    return fingerprints
+
+
+def _existing_candidate_fingerprints(conn):
+    values = set()
+    for record in list_experiments(conn):
+        if record.get("fingerprint"):
+            values.add(str(record["fingerprint"]))
+    for job in list_jobs(conn):
+        if job.get("candidate_fingerprint"):
+            values.add(str(job["candidate_fingerprint"]))
+    return values
+
+
+def _select_field_tuple(pool, count, offset, step):
+    if len(pool) < count:
+        return None
+    selected = []
+    index = offset % len(pool)
+    attempts = 0
+    while len(selected) < count and attempts < len(pool) * 2:
+        candidate = pool[(index + attempts * step) % len(pool)]
+        if candidate.get("id") not in {item.get("id") for item in selected}:
+            selected.append(candidate)
+        attempts += 1
+    if len(selected) < count:
+        return None
+    return selected
+
+
+def _family_pool(compatible_fields, family):
+    keywords = family.get("keywords") or []
+    if family.get("key") == "cross_category":
+        # Prefer distinct categories, then distinct subcategories; never
+        # pretend two fields from the same category are cross-category.
+        categories = defaultdict(list)
+        subcategories = defaultdict(list)
+        for field in compatible_fields:
+            categories[str(field.get("category") or "")].append(field)
+            subcategories[str(field.get("subcategory") or "")].append(field)
+        if len(categories) >= 2:
+            ordered = sorted(
+                (cat for cat in categories if cat),
+                key=lambda cat: (
+                    _stable_int(cat, "cross_category") % 997,
+                    cat,
+                ),
+            )
+            pool = []
+            for cat in ordered:
+                pool.append(categories[cat][0])
+                pool.append(categories[cat][-1])
+            # Keep full pools accessible via all fields sorted by category.
+            return [
+                field for cat in ordered for field in categories[cat]
+            ], "category"
+        if len(subcategories) >= 2:
+            ordered = sorted(
+                (sub for sub in subcategories if sub),
+                key=lambda sub: (_stable_int(sub, "cross_category") % 997, sub),
+            )
+            return [
+                field for sub in ordered for field in subcategories[sub]
+            ], "subcategory"
+        return [], None
+    matched = _candidate_fields(
+        compatible_fields,
+        keywords,
+        region=compatible_fields[0].get("__region__", ""),
+        universe=compatible_fields[0].get("__universe__", ""),
+        delay=compatible_fields[0].get("__delay__", 1),
+    )
+    # _candidate_fields filters by field compatibility itself; above markers
+    # are only used to let it pass. Return the underlying fields in score order.
+    if matched:
+        return [item["field"] for item in matched], "keywords"
+    return [], None
+
+
+def _family_fields(fields, family, region, universe, delay):
+    if family.get("key") == "cross_category":
+        categories = defaultdict(list)
+        subcategories = defaultdict(list)
+        for field in fields:
+            categories[str(field.get("category") or "")].append(field)
+            subcategories[str(field.get("subcategory") or "")].append(field)
+        if len(categories) >= 2:
+            ordered = sorted(
+                (cat for cat in categories if cat),
+                key=lambda cat: (_stable_int(cat, "cross_category") % 997, cat),
+            )
+            return [
+                field for cat in ordered for field in categories[cat]
+            ], "category"
+        if len(subcategories) >= 2:
+            ordered = sorted(
+                (sub for sub in subcategories if sub),
+                key=lambda sub: (_stable_int(sub, "cross_category") % 997, sub),
+            )
+            return [
+                field for sub in ordered for field in subcategories[sub]
+            ], "subcategory"
+        return [], None
+
+    matched = _candidate_fields(
+        fields,
+        family.get("keywords") or [],
+        region,
+        universe,
+        delay,
+    )
+    return [item["field"] for item in matched], "keywords"
+
+
+def _choose_fields(pool, count, offset, step, cross_diversity=None):
+    if cross_diversity and len(pool) >= count:
+        # Pick one field from each of the first `count` distinct groups.
+        groups = []
+        seen = set()
+        for field in pool:
+            key = field.get(cross_diversity)
+            if key and key not in seen:
+                groups.append([f for f in pool if f.get(cross_diversity) == key])
+                seen.add(key)
+            if len(groups) >= count:
+                break
+        if len(groups) >= count:
+            selected = []
+            for group in groups[:count]:
+                selected.append(group[offset % len(group)])
+            if len({f.get("id") for f in selected}) == count:
+                return selected
+    return _select_field_tuple(pool, count, offset, step)
+
+
+def generate_candidates(
+    conn,
+    config,
+    *,
+    field_catalogue,
+    operator_index,
+    regional_report,
+    policy,
+    feedback=None,
+    cycle_index=0,
+    limit=4,
+    queued_buffer=None,
+):
+    """Generate, validate, record, and enqueue new 2/3-field candidates.
+
+    Only fields with verified compatibility for the exact configuration are
+    used. Existing expression fingerprints are never repeated. No network
+    calls are made.
+    """
+    if limit <= 0:
+        return {
+            "generated_at": utc_now(),
+            "cycle_index": cycle_index,
+            "candidates_created": 0,
+            "candidates_enqueued": 0,
+            "candidate_experiments": [],
+            "skipped": {},
+            "configurations": [],
+        }
+
+    allowed_counts = {
+        int(item)
+        for item in getattr(
+            policy, "allowed_distinct_field_counts", (2, 3)
+        )
+    }
+    allowed_counts = {item for item in allowed_counts if item in (2, 3)}
+    if not allowed_counts:
+        allowed_counts = {2, 3}
+
+    existing_expression_fps = _existing_expression_fingerprints(conn)
+    existing_candidate_fps = _existing_candidate_fingerprints(conn)
+    operator_names = operator_index.names()
+    plan = build_sync_plan(regional_report)
+
+    # Order configurations by feedback evidence, with deterministic rotation
+    # across cycles so every verified region gets scheduled fairly.
+    feedback = feedback or {}
+    config_scores = {
+        key: entry
+        for key, entry in (feedback.get("by_configuration") or {}).items()
+        if isinstance(entry, dict)
+    }
+
+    def config_rank(target):
+        key = f"{target['region']}/{target['universe']}/D{target['delay']}"
+        entry = config_scores.get(key) or {}
+        score = 0.0
+        if entry.get("avg_sharpe") is not None:
+            score += float(entry["avg_sharpe"])
+        if entry.get("avg_fitness") is not None:
+            score += float(entry["avg_fitness"])
+        if entry.get("qualifying"):
+            score += 2.0
+        rotation = _stable_int(
+            config.get("autonomous", {}).get("seed", 20270101),
+            cycle_index,
+            key,
+        )
+        return (-score, rotation % 100000, key)
+
+    ordered_plan = sorted(plan, key=config_rank)
+    # Rotate start each cycle among top-ranked configs while preserving score.
+    if ordered_plan:
+        shift = (
+            cycle_index
+            * int(config.get("autonomous", {}).get("candidates_per_cycle", 4))
+        ) % len(ordered_plan)
+        ordered_plan = ordered_plan[shift:] + ordered_plan[:shift]
+
+    skipped = defaultdict(int)
+    configuration_stats = []
+    created_experiments = []
+    queued_jobs = []
+    candidates_created = 0
+    candidates_enqueued = 0
+    family_counts = defaultdict(int)
+
+    seed = int(config.get("autonomous", {}).get("seed", 20270101))
+    default_decay = int(
+        (config.get("alpha_generation") or {}).get("default_decay", 5)
+    )
+    if default_decay not in PARAMETER_ROTATIONS["decay"]:
+        PARAMETER_ROTATIONS["decay"] = sorted(
+            set(PARAMETER_ROTATIONS["decay"]) | {default_decay}
+        )
+
+    for target in ordered_plan:
+        if candidates_created >= limit:
+            break
+        region = target.get("region")
+        universe = target.get("universe")
+        delay = int(target.get("delay", 1))
+        config_key = f"{region}/{universe}/D{delay}"
+        fields = _verified_field_pool(
+            field_catalogue, region, universe, delay
+        )
+        entry = {
+            "configuration": config_key,
+            "verified_field_count": len(fields),
+            "generated": 0,
+            "status": "ready" if fields else "no_verified_fields",
+            "reasons": [],
+        }
+        if not fields:
+            skipped["configuration_without_verified_fields"] += 1
+            configuration_stats.append(entry)
+            continue
+
+        family_rotation = cycle_index % max(1, len(HYPOTHESIS_FAMILIES))
+        rotated_families = (
+            HYPOTHESIS_FAMILIES[family_rotation:]
+            + HYPOTHESIS_FAMILIES[:family_rotation]
+        )
+        # Keep true family priority as primary sort but break ties with
+        # stable cycle rotation so runs explore across families.
+        rotated_families = sorted(
+            HYPOTHESIS_FAMILIES,
+            key=lambda fam: (
+                -int(fam.get("priority_base", 0)),
+                _stable_int(seed, cycle_index, fam.get("key")) % 997,
+            ),
+        )
+
+        for family in rotated_families:
+            if candidates_created >= limit:
+                break
+            templates = available_templates(
+                family.get("template_family"), operator_names
+            )
+            templates = [
+                template
+                for template in templates
+                if int(template.get("field_count", 2)) in allowed_counts
+            ]
+            if not templates:
+                empty_reason = "no_available_template_for_field_counts"
+                if empty_reason not in entry["reasons"]:
+                    entry["reasons"].append(empty_reason)
+                skipped[empty_reason] += 1
+                continue
+
+            pool, diversity = _family_fields(
+                fields, family, region, universe, delay
+            )
+            if not pool:
+                reason = "no_verified_fields_matching_family"
+                if reason not in entry["reasons"]:
+                    entry["reasons"].append(reason)
+                skipped[reason] += 1
+                continue
+
+            template_rotation = _stable_int(
+                seed, cycle_index, family.get("key")
+            ) % len(templates)
+            ordered_templates = (
+                templates[template_rotation:]
+                + templates[:template_rotation]
+            )
+
+            for template in ordered_templates:
+                if candidates_created >= limit:
+                    break
+                field_count = int(template.get("field_count", 2))
+                if field_count not in allowed_counts:
+                    skipped["field_count_not_allowed"] += 1
+                    continue
+                if len(pool) < field_count:
+                    skipped["insufficient_fields"] += 1
+                    continue
+
+                generated_for_template = False
+                attempts = 24
+                base = _stable_int(
+                    seed, cycle_index, config_key, family.get("key"),
+                    template.get("name"),
+                )
+                for attempt in range(attempts):
+                    if candidates_created >= limit:
+                        break
+                    offset = (base + attempt * 7) % max(1, len(pool))
+                    step = 3 + ((base + attempt) % max(1, len(pool) - 1))
+                    selected_fields = _choose_fields(
+                        pool,
+                        field_count,
+                        offset,
+                        step,
+                        cross_diversity=diversity,
+                    )
+                    if not selected_fields:
+                        continue
+                    field_ids = []
+                    for field in selected_fields:
+                        fid = str(field.get("id"))
+                        if fid not in field_ids:
+                            field_ids.append(fid)
+                    if len(field_ids) != field_count:
+                        continue
+
+                    variation = _stable_int(
+                        seed, cycle_index, config_key, family.get("key"),
+                        template.get("name"), attempt,
+                    )
+                    params = {
+                        "d": PARAMETER_ROTATIONS["d"][
+                            variation % len(PARAMETER_ROTATIONS["d"])
+                        ],
+                        "window": PARAMETER_ROTATIONS["window"][
+                            (variation // 5) % len(PARAMETER_ROTATIONS["window"])
+                        ],
+                    }
+                    expression = render_template(
+                        template,
+                        field_a=field_ids[0] if len(field_ids) > 0 else None,
+                        field_b=field_ids[1] if len(field_ids) > 1 else None,
+                        field_c=field_ids[2] if len(field_ids) > 2 else None,
+                        **params,
+                    )
+                    validation = validate_expression(
+                        expression,
+                        field_catalogue,
+                        operator_index,
+                        field_count_rule="2_or_3",
+                    )
+                    if not validation.get("valid"):
+                        skipped["expression_validation_failed"] += 1
+                        continue
+                    expr_fp = validation.get("fingerprint")
+                    if expr_fp in existing_expression_fps:
+                        skipped["duplicate_expression_fingerprint"] += 1
+                        continue
+                    if int(validation.get("distinct_field_count", 0)) not in (
+                        allowed_counts
+                    ):
+                        skipped["field_count_not_allowed"] += 1
+                        continue
+
+                    decay = PARAMETER_ROTATIONS["decay"][
+                        (variation // 17) % len(PARAMETER_ROTATIONS["decay"])
+                    ]
+                    neutralization = PARAMETER_ROTATIONS["neutralization"][
+                        (variation // 31)
+                        % len(PARAMETER_ROTATIONS["neutralization"])
+                    ]
+                    hypothesis = {
+                        "hypothesis_id": "H-AUTO-"
+                        + hashlib.sha256(
+                            f"{config_key}|{family.get('key')}|{expr_fp}".encode(
+                                "utf-8"
+                            )
+                        ).hexdigest()[:10],
+                        "title": (
+                            f"{family.get('label')}: {', '.join(field_ids)}"
+                        ),
+                        "economic_rationale": family.get("rationale"),
+                        "required_fields": field_ids,
+                        "required_operators": list(
+                            template.get("required_operators") or []
+                        ),
+                        "dataset_ids": sorted({
+                            str(field.get("dataset_id"))
+                            for field in selected_fields
+                            if field.get("dataset_id")
+                        }),
+                        "region": region,
+                        "universe": universe,
+                        "delay": delay,
+                        "decay_proposal": decay,
+                        "neutralization_proposal": neutralization,
+                        "candidate_expression": expression,
+                        "research_priority": {
+                            "score": round(
+                                min(
+                                    1.0,
+                                    float(family.get("priority_base", 0))
+                                    / 100.0,
+                                ),
+                                4,
+                            ),
+                            "label": "metadata_priority",
+                        },
+                        "template": {
+                            "name": template.get("name"),
+                            "description": template.get("description"),
+                            "expression_template": template.get(
+                                "expression_template"
+                            ),
+                        },
+                    }
+                    candidate = build_candidate(
+                        hypothesis,
+                        field_catalogue,
+                        operator_index,
+                        field_count_rule="2_or_3",
+                        require_verified_compatibility=True,
+                    )
+                    if candidate["status"] != "validated":
+                        skipped["candidate_validation_failed"] += 1
+                        continue
+                    if candidate["fingerprint"] in existing_candidate_fps:
+                        skipped["duplicate_candidate_fingerprint"] += 1
+                        continue
+                    if (
+                        candidate["expression_fingerprint"]
+                        in existing_expression_fps
+                    ):
+                        skipped["duplicate_expression_fingerprint"] += 1
+                        continue
+
+                    experiment_id = add_experiment(
+                        conn,
+                        candidate["fingerprint"],
+                        candidate["expression"],
+                        candidate["hypothesis_title"]
+                        or candidate["hypothesis_id"],
+                        candidate["settings"]["region"],
+                        candidate["settings"],
+                        status="validated",
+                        hypothesis_id=candidate["hypothesis_id"],
+                        universe=candidate["settings"].get("universe"),
+                        delay=candidate["settings"].get("delay"),
+                        decay=candidate["settings"].get("decay"),
+                        neutralization=candidate["settings"].get(
+                            "neutralization"
+                        ),
+                        expression_fingerprint=candidate[
+                            "expression_fingerprint"
+                        ],
+                        dataset_ids=candidate["datasets"],
+                        field_ids=candidate["fields"],
+                        operator_ids=candidate["operators"],
+                        validation_status=candidate["validation_status"],
+                        validation_errors=candidate["validation_errors"],
+                        rejection_reason=candidate["rejection_reason"],
+                        simulation_status="not_submitted",
+                        source_catalogue_version=str(
+                            field_catalogue.get("generated_at")
+                            or "unknown"
+                        ),
+                        research_rationale=candidate["rationale"],
+                        notes=(
+                            f"Autonomous cycle {cycle_index}; family "
+                            f"{family.get('key')}; template "
+                            f"{template.get('name')}; parameters={params}; "
+                            f"decay={decay}; neutralization={neutralization}"
+                        ),
+                    )
+                    existing_candidate_fps.add(candidate["fingerprint"])
+                    existing_expression_fps.add(
+                        candidate["expression_fingerprint"]
+                    )
+                    candidates_created += 1
+                    family_counts[family.get("key")] += 1
+                    entry["generated"] += 1
+                    created_experiments.append(experiment_id)
+                    add_event(
+                        conn,
+                        experiment_id,
+                        "autonomous_candidate_generated",
+                        {
+                            "cycle_index": cycle_index,
+                            "family": family.get("key"),
+                            "template": template.get("name"),
+                            "parameters": params,
+                            "decay": decay,
+                            "neutralization": neutralization,
+                        },
+                    )
+
+                    try:
+                        job = enqueue_experiment(
+                            conn,
+                            experiment_id,
+                            policy,
+                            field_catalogue,
+                            operator_index,
+                            regional_report=regional_report,
+                        )
+                        queued_jobs.append(job["id"])
+                        candidates_enqueued += 1
+                    except QueueRejectionError as exc:
+                        skipped["queue_rejection"] += 1
+                        add_event(
+                            conn,
+                            experiment_id,
+                            "autonomous_queue_rejected",
+                            {"reason": str(exc)},
+                        )
+                    generated_for_template = True
+                    break
+                if generated_for_template:
+                    continue
+
+        configuration_stats.append(entry)
+
+    return {
+        "generated_at": utc_now(),
+        "cycle_index": cycle_index,
+        "candidates_created": candidates_created,
+        "candidates_enqueued": candidates_enqueued,
+        "candidate_experiments": created_experiments,
+        "queued_jobs": queued_jobs,
+        "skipped": dict(sorted(skipped.items())),
+        "family_counts": dict(sorted(family_counts.items())),
+        "configurations": configuration_stats,
+        "evidence_basis": (
+            "verified field compatibility for exact region/universe/delay; "
+            "local catalogues and ledger only"
+        ),
+    }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T03:45:19.841337+00:00",
+  "generated_at": "2027-01-01T04:04:07.225506+00:00",
   "requested_regions": [
     "CHN",
     "ASI",
@@ -47,10 +47,10 @@
   "summary": {
     "requested_count": 12,
     "observed_total": 13,
-    "verified": 2,
-    "metadata_only": 10,
-    "unchecked": 1,
-    "unsupported": 0,
+    "verified": 12,
+    "metadata_only": 0,
+    "unchecked": 0,
+    "unsupported": 1,
     "temporarily_unavailable": 0
   },
   "regions": {
@@ -58,20 +58,23 @@
       "region": "CHN",
       "requested": true,
       "status": "verified",
-      "evidence_level": "recorded_api_observations",
-      "complete_universe_discovery": false,
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
       "delays": [
+        0,
         1
       ],
       "universes": {
         "TOP2000U": {
           "status": "verified",
           "delays": [
+            0,
             1
           ],
           "dataset_count": 75,
           "field_count": 1052,
           "evidence": [
+            "authenticated_options_schema",
             "compatibility",
             "dataset",
             "field"
@@ -79,6 +82,7 @@
         }
       },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata",
         "compatibility",
         "dataset",
@@ -90,8 +94,8 @@
       "region": "ASI",
       "requested": true,
       "status": "verified",
-      "evidence_level": "recorded_api_observations",
-      "complete_universe_discovery": false,
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
       "delays": [
         1
       ],
@@ -104,6 +108,7 @@
           "dataset_count": 158,
           "field_count": 0,
           "evidence": [
+            "authenticated_options_schema",
             "compatibility"
           ]
         },
@@ -115,6 +120,7 @@
           "dataset_count": 158,
           "field_count": 6,
           "evidence": [
+            "authenticated_options_schema",
             "compatibility",
             "field"
           ]
@@ -127,11 +133,13 @@
           "dataset_count": 158,
           "field_count": 0,
           "evidence": [
+            "authenticated_options_schema",
             "compatibility"
           ]
         }
       },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata",
         "compatibility",
         "field"
@@ -141,190 +149,515 @@
     "USA": {
       "region": "USA",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        0,
+        1
+      ],
+      "universes": {
+        "TOP1000": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP200": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP2000": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP3000": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP500": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOPSP500": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     },
     "GLB": {
       "region": "GLB",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        1
+      ],
+      "universes": {
+        "MINVOL10M": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "MINVOL1M": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP3000": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOPDIV3000": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     },
     "GBR": {
       "region": "GBR",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        0,
+        1
+      ],
+      "universes": {
+        "TOP700": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     },
     "EUR": {
       "region": "EUR",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        0,
+        1
+      ],
+      "universes": {
+        "TOP1200": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP2500": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP400": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP800": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOPCS1600": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     },
     "TWN": {
       "region": "TWN",
       "requested": true,
-      "status": "unchecked",
-      "evidence_level": "no_evidence_collected",
+      "status": "unsupported",
+      "evidence_level": "authenticated_simulation_options",
       "complete_universe_discovery": false,
       "delays": [],
       "universes": {},
       "sources": [],
-      "notes": [
-        "No local or authenticated evidence is available; absence from caches is not proof of unsupported status.",
-        "TWN is a requested identifier and has not been observed in the local metadata cache yet."
-      ]
+      "notes": []
     },
     "AMR": {
       "region": "AMR",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        0,
+        1
+      ],
+      "universes": {
+        "TOP600": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     },
     "HKG": {
       "region": "HKG",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        1
+      ],
+      "universes": {
+        "TOP500": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "TOP800": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     },
     "DEU": {
       "region": "DEU",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        0,
+        1
+      ],
+      "universes": {
+        "TOP500": {
+          "status": "verified",
+          "delays": [
+            0,
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     },
     "IND": {
       "region": "IND",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        1
+      ],
+      "universes": {
+        "TOP500": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     },
     "ALL": {
       "region": "ALL",
       "requested": true,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        1
+      ],
+      "universes": {
+        "LARGE": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "MEDIUM": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        },
+        "SMALL": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
       "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected.",
         "ALL appears in category metadata as an aggregate marker; treat simulation-region support as unverified until an authenticated OPTIONS /simulations response confirms it."
       ]
     },
     "KOR": {
       "region": "KOR",
       "requested": false,
-      "status": "metadata_only",
-      "evidence_level": "category_metadata_only",
-      "complete_universe_discovery": false,
-      "delays": [],
-      "universes": {},
+      "status": "verified",
+      "evidence_level": "authenticated_simulation_options",
+      "complete_universe_discovery": true,
+      "delays": [
+        1
+      ],
+      "universes": {
+        "TOP600": {
+          "status": "verified",
+          "delays": [
+            1
+          ],
+          "dataset_count": 0,
+          "field_count": 0,
+          "evidence": [
+            "authenticated_options_schema"
+          ]
+        }
+      },
       "sources": [
+        "authenticated_options_schema",
         "category_metadata"
       ],
-      "notes": [
-        "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-      ]
+      "notes": []
     }
   },
   "requested_region_statuses": {
     "CHN": "verified",
     "ASI": "verified",
-    "USA": "metadata_only",
-    "GLB": "metadata_only",
-    "GBR": "metadata_only",
-    "EUR": "metadata_only",
-    "TWN": "unchecked",
-    "AMR": "metadata_only",
-    "HKG": "metadata_only",
-    "DEU": "metadata_only",
-    "IND": "metadata_only",
-    "ALL": "metadata_only"
+    "USA": "verified",
+    "GLB": "verified",
+    "GBR": "verified",
+    "EUR": "verified",
+    "TWN": "unsupported",
+    "AMR": "verified",
+    "HKG": "verified",
+    "DEU": "verified",
+    "IND": "verified",
+    "ALL": "verified"
   },
   "verified_regions": [
+    "ALL",
+    "AMR",
     "ASI",
-    "CHN"
+    "CHN",
+    "DEU",
+    "EUR",
+    "GBR",
+    "GLB",
+    "HKG",
+    "IND",
+    "KOR",
+    "USA"
   ],
   "limitations": [
     "Absence from cached metadata does not prove unsupported status.",
     "Universe counts are observations, not a complete platform list, unless evidence_level is authenticated_simulation_options.",
     "Dataset compatibility is never inherited by fields; field compatibility is reported separately in the field catalogue."
-  ]
+  ],
+  "network_calls": 1,
+  "discovery_source": "authenticated OPTIONS /simulations",
+  "discovery_error": null
 }

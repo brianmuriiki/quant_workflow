@@ -1,37 +1,47 @@
 {
   "ALL": {
     "region": "ALL",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "LARGE",
+      "MEDIUM",
+      "SMALL"
+    ],
+    "observed_delays": [
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
     "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected.",
       "ALL appears in category metadata as an aggregate marker; treat simulation-region support as unverified until an authenticated OPTIONS /simulations response confirms it."
     ]
   },
   "AMR": {
     "region": "AMR",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "TOP600"
+    ],
+    "observed_delays": [
+      0,
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   },
   "ASI": {
     "region": "ASI",
     "status": "verified",
-    "evidence_level": "recorded_api_observations",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
     "observed_universes": [
       "MINVOL10M",
@@ -42,6 +52,7 @@
       1
     ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata",
       "compatibility",
       "field"
@@ -51,15 +62,17 @@
   "CHN": {
     "region": "CHN",
     "status": "verified",
-    "evidence_level": "recorded_api_observations",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
     "observed_universes": [
       "TOP2000U"
     ],
     "observed_delays": [
+      0,
       1
     ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata",
       "compatibility",
       "dataset",
@@ -69,127 +82,165 @@
   },
   "DEU": {
     "region": "DEU",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "TOP500"
+    ],
+    "observed_delays": [
+      0,
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   },
   "EUR": {
     "region": "EUR",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "TOP1200",
+      "TOP2500",
+      "TOP400",
+      "TOP800",
+      "TOPCS1600"
+    ],
+    "observed_delays": [
+      0,
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   },
   "GBR": {
     "region": "GBR",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "TOP700"
+    ],
+    "observed_delays": [
+      0,
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   },
   "GLB": {
     "region": "GLB",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "MINVOL10M",
+      "MINVOL1M",
+      "TOP3000",
+      "TOPDIV3000"
+    ],
+    "observed_delays": [
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   },
   "HKG": {
     "region": "HKG",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "TOP500",
+      "TOP800"
+    ],
+    "observed_delays": [
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   },
   "IND": {
     "region": "IND",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "TOP500"
+    ],
+    "observed_delays": [
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   },
   "KOR": {
     "region": "KOR",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": false,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "TOP600"
+    ],
+    "observed_delays": [
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   },
   "TWN": {
     "region": "TWN",
-    "status": "unchecked",
-    "evidence_level": "no_evidence_collected",
+    "status": "unsupported",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
     "observed_universes": [],
     "observed_delays": [],
     "sources": [],
-    "notes": [
-      "No local or authenticated evidence is available; absence from caches is not proof of unsupported status.",
-      "TWN is a requested identifier and has not been observed in the local metadata cache yet."
-    ]
+    "notes": []
   },
   "USA": {
     "region": "USA",
-    "status": "metadata_only",
-    "evidence_level": "category_metadata_only",
+    "status": "verified",
+    "evidence_level": "authenticated_simulation_options",
     "requested": true,
-    "observed_universes": [],
-    "observed_delays": [],
+    "observed_universes": [
+      "TOP1000",
+      "TOP200",
+      "TOP2000",
+      "TOP3000",
+      "TOP500",
+      "TOPSP500"
+    ],
+    "observed_delays": [
+      0,
+      1
+    ],
     "sources": [
+      "authenticated_options_schema",
       "category_metadata"
     ],
-    "notes": [
-      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
-    ]
+    "notes": []
   }
 }

@@ -723,12 +723,16 @@ def test_default_config_policy_enforces_phase2_limits():
     from brain_research.config import load_config
 
     policy = policy_from_config(load_config())
-    assert policy.enabled is False
-    assert policy.dry_run is True
-    assert policy.allow_automatic_submission is False
+    assert policy.enabled is True
+    assert policy.dry_run is False
+    assert policy.allow_automatic_submission is True
     assert policy.max_concurrent_simulations == 4
     assert policy.max_submissions_per_batch == 5
     assert policy.require_two_or_three_fields is True
+    assert policy.max_qualifying_alphas == 10
+    assert policy.target_sharpe == 2.2
+    assert policy.target_fitness == 1.0
+    assert policy.allowed_distinct_field_counts == (2, 3)
 
 
 def test_global_four_concurrency_limit_is_enforced(tmp_path):

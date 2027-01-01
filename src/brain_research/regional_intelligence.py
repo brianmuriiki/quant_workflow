@@ -574,7 +574,10 @@ def build_regional_intelligence(
     # Merge compatibility file observations as evidence only when they
     # contain explicit dataset counts from prior API diagnostics.
     for row in compatibility_rows:
-        if row.get("dataset_count") is None:
+        # Zero counts produced by options discovery are not dataset/field
+        # observations; treating them as observations would mask
+        # metadata_only status and imply evidence that was never collected.
+        if not row.get("dataset_count"):
             continue
         key = (
             row["region"],

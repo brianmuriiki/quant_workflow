@@ -250,6 +250,7 @@ def synchronize_platform(
     backoff_seconds=(1, 2),
     sleep_fn=time.sleep,
     status_path=None,
+    max_configurations=None,
 ):
     """Full read-only multi-resource BRAIN synchronization.
 
@@ -302,6 +303,8 @@ def synchronize_platform(
         or {}
     )
     plan = build_sync_plan(regional_report)
+    if max_configurations is not None:
+        plan = plan[: max(0, int(max_configurations))]
     data_report = synchronize_configurations(
         session,
         base_url,
