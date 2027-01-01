@@ -5,6 +5,7 @@ from brain_research.dataset_intelligence.categories import (
     build_and_save,
     search_categories,
 )
+from brain_research.regional_intelligence import normalize_region
 
 
 def main():
@@ -14,7 +15,10 @@ def main():
 
     parser.add_argument("--build", action="store_true")
     parser.add_argument("--search")
-    parser.add_argument("--region", choices=["CHN", "ASI"])
+    parser.add_argument(
+        "--region",
+        help="Region code (normalized; e.g. Twn -> TWN).",
+    )
     parser.add_argument(
         "--level",
         choices=["category", "subcategory"],
@@ -28,7 +32,7 @@ def main():
         results = search_categories(
             catalogue,
             keyword=args.search,
-            region=args.region,
+            region=normalize_region(args.region) if args.region else None,
             level=args.level,
         )
 

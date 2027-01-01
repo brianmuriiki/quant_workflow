@@ -29,6 +29,13 @@
 - [x] Phase 2: 51 mocked tests, total 193 passed; no live BRAIN calls
 - [x] Phase 2: documentation `SIMULATION_ENGINE.md`, `SIMULATION_SAFETY.md`, architecture/roadmap/changelog/TODO
 - [x] Phase 2 local preparation: experiment #8 queued (job 1, queued), OP tag, dry-run preview, report
+- [x] Phase 2 multi-region: requested region normalization + evidence-labelled regional intelligence
+- [x] Phase 2 multi-region: local sync snapshots (0 network), sync plan, gated full read-only sync orchestration
+- [x] Phase 2 multi-region: interruption-safe per-page dataset ingestion
+- [x] Phase 2 multi-region: strict 2/3 distinct-field templates, generation, preparation and queue enforcement
+- [x] Phase 2 multi-region: global 4-concurrency enforcement, batch/run/day limits, verified field/config checks, `SUBMISSION_UNKNOWN`
+- [x] Phase 2 multi-region: region/universe analytics/feedback/reporting + field-rule and concurrency reports
+- [x] Phase 2 multi-region: 19 mocked tests (214 total passed) + docs reconciled; no live BRAIN calls
 
 ## Pending
 
@@ -37,7 +44,7 @@
 - [ ] After approval only: monitor job conservatively (`monitor_simulations.py --once`) and review collected results
 - [ ] Human review of dataset priority ranking before staged ingestion
 - [ ] Staged field ingestion for next selected dataset(s) in ≤5-new-page batches
-- [ ] Apply interruption-safe per-page persistence pattern to dataset ingestion
+- [ ] Authenticated live region/universe verification for the 10 metadata-only/unchecked requested regions
 - [ ] Rebuild unified catalogue/Field Scout/hypotheses after each dataset expansion
 - [ ] Add volume/liquidity, sentiment and cross-category hypotheses once fields exist
 - [ ] Optional specialist-agent review of hypotheses and expressions
@@ -45,6 +52,9 @@
 
 ## Current live-safety state
 
-Simulation remains **disabled** (`enabled: false`, `dry_run: true`,
-`allow_automatic_submission: false`). No live simulation, alpha submission, or
-live trading has been executed.
+Simulation remains **disabled/dry-run** (`enabled: false`, `dry_run: true`,
+`allow_automatic_submission: false`). The Phase 2 multi-region implementation
+and tests made no live BRAIN calls. The ledger preserves earlier recorded
+history (13 experiments, 6 completed simulation results including the prior 5
+ASI MINVOL1M live simulations). No alpha submission or live trading has been
+implemented.

@@ -31,6 +31,11 @@ def main():
         "--operators", type=Path, default=DEFAULT_OPERATORS_PATH
     )
     parser.add_argument("--output", type=Path)
+    parser.add_argument(
+        "--field-count-rule",
+        default=None,
+        help="Optional strict rule, e.g. '2_or_3' for Phase 2 generation.",
+    )
     parser.add_argument("--json", action="store_true", dest="as_json")
     args = parser.parse_args()
 
@@ -45,7 +50,10 @@ def main():
     operator_index = load_operator_index(args.operators)
 
     result = validate_expression(
-        expression, field_catalogue, operator_index
+        expression,
+        field_catalogue,
+        operator_index,
+        field_count_rule=args.field_count_rule,
     )
 
     if args.output:
@@ -63,6 +71,9 @@ def main():
         print("Fingerprint:", result["fingerprint"])
         print("Operators:", ", ".join(result.get("operators", [])) or "-")
         print("Fields:", ", ".join(result.get("fields", [])) or "-")
+        print("Distinct fields:", result.get("distinct_field_count"))
+        print("Field count rule:", result.get("field_count_rule"))
+        print("Field count compliant:", result.get("field_count_compliant"))
 
         for error in result["errors"]:
             print(f"ERROR [{error['code']}]: {error['message']}")

@@ -17,3 +17,33 @@ def get_profile(region, config=None):
         return data["profiles"][region.upper()]
     except KeyError as exc:
         raise ValueError(f"No profile configured for {region}") from exc
+
+
+def requested_regions_from_config(config=None):
+    """Return normalized requested regions from config.
+
+    Region aliases are uppercased so identifiers such as ``Twn`` become
+    ``TWN``. Order is preserved and duplicates are removed.
+    """
+    data = config or load_config()
+    raw = (data.get("regions") or {}).get("requested") or []
+    aliases = (data.get("regions") or {}).get("aliases") or {}
+
+    normalized = []
+    for value in raw:
+        if value is None:
+            continue
+        text = str(value).strip()
+        if not text:
+            continue
+        canonical = aliases.get(text, text)
+        canonical = str(canonical).strip().upper()
+        if canonical not in normalized:
+            normalized.append(canonical)
+    return normalized
+
+
+def alpha_generation_config(config=None):
+    data = config or load_config()
+    raw = data.get("alpha_generation") or {}
+    return dict(raw) if isinstance(raw, dict) else {}

@@ -10,6 +10,16 @@
 Observed account-specific configurations only; no other universe/delay
 compatibility is assumed.
 
+## Requested regions and generation config (`config/research.yaml`)
+
+- `regions.requested`: CHN, ASI, USA, GLB, GBR, EUR, TWN, AMR, HKG, DEU, IND,
+  ALL. Identifiers are uppercased; aliases normalize `Twn` -> `TWN`.
+- `regions.discovery`: read-only `OPTIONS /simulations` and probe settings
+  (`max_429_retries`, `backoff_seconds`, probe universes/delay).
+- `alpha_generation`: `min_distinct_fields: 2`, `max_distinct_fields: 3`,
+  `require_two_or_three_fields`, `require_verified_compatibility`,
+  `forbid_duplicate_field_sets`, candidate/decay/neutralization defaults.
+
 ## Dataset catalogue (`knowledge/fields/dataset_catalogue.json`)
 
 | Key | Meaning |
@@ -86,6 +96,22 @@ operators, direction, neutralization/decay proposals, compatibility evidence,
 limitations, priority and candidate expression fingerprint. Status is
 `hypothesis`, `is_validated_alpha=false`, `alpha_validation_status=not_simulated`.
 
+Hypotheses under Phase 2 carry `distinct_field_count`,
+`field_count_rule: [2, 3]`, `field_count_compliant`, and
+`field_compatibility_evidence`. Duplicate references to one field count once;
+families without enough verified distinct fields are skipped with an explicit
+reason.
+
+## Regional intelligence (`knowledge/platform/regional_intelligence.json`)
+
+Per-region entries carry `status` (`verified`, `metadata_only`, `unchecked`,
+`unsupported`, `temporarily_unavailable`), `evidence_level`,
+`complete_universe_discovery`, `delays`, `universes` (with observation
+counts/evidence), `sources`, and `notes`. Absence of cached evidence never
+proves `unsupported`. `sync_status.json` records last sync mode, network
+request count, region statuses, verified regions, catalogue counts, and
+limitations.
+
 ## Expression validation output
 
 `valid`, original `expression` (never modified), `normalized_expression`
@@ -94,12 +120,14 @@ limitations, priority and candidate expression fingerprint. Status is
 `symbol_operators` (canonical catalogue names for +,-,*,/,comparisons, etc.),
 `operator_count`, `operator_families`, `unknown_operators`, `fields`,
 `field_details`, `field_types`, `unknown_fields`, `platform_identifiers`,
-`constants_used`. Catalogue operators = 103; arithmetic symbols are syntax
-aliases, not extra operators.
+`constants_used`, `distinct_field_count`, `field_count_rule`,
+`field_count_compliant`. Catalogue operators = 103; arithmetic symbols are
+syntax aliases, not extra operators.
 
 ## Experiment ledger (`experiments/brain_research.db`)
 
-Tables: `experiments`, `experiment_events`.
+Tables: `experiments`, `experiment_events`, `experiment_tags`,
+`simulation_jobs`, `simulation_results`, `simulation_state`.
 
 Key columns: `id`, `fingerprint` (unique simulation fingerprint from
 expression + settings), `expression`, `hypothesis`, `hypothesis_id`, `region`,
@@ -110,8 +138,12 @@ expression + settings), `expression`, `hypothesis`, `hypothesis_id`, `region`,
 `research_rationale`, `notes`, `created_at`, `updated_at`.
 
 Statuses: legacy uppercase + Phase 9 lifecycle `draft`, `validated`,
-`rejected`, `ready_for_review`, `simulation_authorized`. Simulation submission
-remains disabled; authorization records a human attestation only.
+`rejected`, `ready_for_review`, `simulation_authorized`. Simulation job
+statuses include `queued`, `submitting`, `submitted`, `running`, `completed`,
+`failed`, `ambiguous`. Ambiguous POST outcomes additionally record
+`SUBMISSION_UNKNOWN` event evidence and are counted as active concurrency.
+Simulation configuration remains disabled/dry-run; authorization records a
+human attestation only.
 
 ## Analytics metrics (`analytics/metrics.py`)
 
@@ -119,4 +151,6 @@ Performance metrics computed only from supplied series: Sharpe ratio,
 total/annualized returns, max drawdown, turnover, fitness (explicit starting
 formula documented in `FORMULAS`), correlation / self-correlation / production
 correlation, group performance, robustness summary, parameter sensitivity.
+`summarize_by_dimension(records, dimension)` groups stored records by
+region/universe/configuration without imputing missing metrics.
 `metric_semantics = performance_metrics_from_supplied_series_only`.

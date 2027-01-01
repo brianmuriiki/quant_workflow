@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "last_sync": "2027-01-01T03:45:19.102622+00:00",
+  "mode": "local_catalogue_observations",
+  "discovery_error": null,
+  "network_requests": 0,
+  "requested_regions": [
+    "CHN",
+    "ASI",
+    "USA",
+    "GLB",
+    "GBR",
+    "EUR",
+    "TWN",
+    "AMR",
+    "HKG",
+    "DEU",
+    "IND",
+    "ALL"
+  ],
+  "region_statuses": {
+    "CHN": "verified",
+    "ASI": "verified",
+    "USA": "metadata_only",
+    "GLB": "metadata_only",
+    "GBR": "metadata_only",
+    "EUR": "metadata_only",
+    "TWN": "unchecked",
+    "AMR": "metadata_only",
+    "HKG": "metadata_only",
+    "DEU": "metadata_only",
+    "IND": "metadata_only",
+    "ALL": "metadata_only"
+  },
+  "verified_regions": [
+    "ASI",
+    "CHN"
+  ],
+  "summary": {
+    "requested_count": 12,
+    "observed_total": 13,
+    "verified": 2,
+    "metadata_only": 10,
+    "unchecked": 1,
+    "unsupported": 0,
+    "temporarily_unavailable": 0
+  },
+  "catalogues": {
+    "field_count": 1058,
+    "dataset_count": 75,
+    "operator_count": 103,
+    "category_count": 17
+  },
+  "limitations": [
+    "Absence from cached metadata does not prove unsupported status.",
+    "Universe counts are observations, not a complete platform list, unless evidence_level is authenticated_simulation_options.",
+    "Dataset compatibility is never inherited by fields; field compatibility is reported separately in the field catalogue."
+  ]
+}

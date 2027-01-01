@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from collections import Counter, defaultdict
 
+from brain_research.analytics.metrics import summarize_by_dimension
 from brain_research.ledger import get_experiment
 from brain_research.simulation.results import (
     ALL_METRIC_KEYS,
@@ -92,6 +93,22 @@ def summarize_simulation_results(conn, filters=None):
         "failed_target_counts": dict(sorted(failed_target_counts.items())),
         "passed_target_counts": dict(sorted(passed_target_counts.items())),
         "error_reason_counts": dict(sorted(error_reasons.items())),
+        "by_region": summarize_by_dimension(results, "region"),
+        "by_universe": summarize_by_dimension(results, "universe"),
+        "by_configuration": summarize_by_dimension(
+            records=[
+                {
+                    **item,
+                    "configuration": (
+                        f"{item.get('region') or 'unknown'}_"
+                        f"{item.get('universe') or 'unknown'}_"
+                        f"D{item.get('delay') if item.get('delay') is not None else '?'}"
+                    ),
+                }
+                for item in results
+            ],
+            dimension="configuration",
+        ),
         "by_hypothesis": {
             hypothesis: dict(sorted(counts.items()))
             for hypothesis, counts in sorted(by_hypothesis.items())
@@ -229,6 +246,27 @@ def generate_research_feedback(conn, filters=None):
                 ],
             })
 
+    if results:
+        region_counts = {
+            region: data["count"]
+            for region, data in summary["by_region"].items()
+        }
+        universe_counts = {
+            universe: data["count"]
+            for universe, data in summary["by_universe"].items()
+        }
+        recommendations.append({
+            "code": "regional_universe_coverage",
+            "message": (
+                "Observed evidence covers regions "
+                f"{region_counts} and universes {universe_counts}. "
+                "Unobserved regions/universes remain unverified and require "
+                "explicit evidence before simulation claims are made."
+            ),
+            "evidence_result_ids": [item["id"] for item in results],
+            "by_region": region_counts,
+            "by_universe": universe_counts,
+        })
     return {
         "summary": summary,
         "recommendations": recommendations,

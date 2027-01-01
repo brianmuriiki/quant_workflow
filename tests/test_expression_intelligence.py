@@ -251,11 +251,17 @@ def test_templates_only_use_catalogued_operators():
         "analyst_estimate_revisions", index.names()
     )
     assert templates
-    rendered = render_template(templates[0], field="field_a")
+    rendered = render_template(
+        templates[0], field_a="field_a", field_b="field_b"
+    )
     result = validate_expression(
-        rendered, make_field_catalogue(), index
+        rendered,
+        make_field_catalogue(),
+        index,
+        field_count_rule="2_or_3",
     )
     assert result["valid"] is True
+    assert result["distinct_field_count"] == 2
 
     unavailable = available_templates(
         "analyst_estimate_revisions", ["rank"]
@@ -278,3 +284,56 @@ def test_external_signature_parse_with_custom_index():
         index,
     )
     assert result["valid"] is True
+
+
+def test_strict_field_count_rule_accepts_two_or_three_and_rejects_others():
+    catalogue = make_field_catalogue()
+    index = operator_index()
+    field_ids = ["field_a", "field_b", "vector_field"]
+
+    one = validate_expression(
+        "rank(field_a)", catalogue, index, field_count_rule="2_or_3"
+    )
+    assert one["valid"] is False
+    assert any(
+        error["code"] == "insufficient_distinct_fields"
+        for error in one["errors"]
+    )
+
+    duplicate_reference = validate_expression(
+        "add(rank(field_a), rank(field_a))",
+        catalogue,
+        index,
+        field_count_rule="2_or_3",
+    )
+    assert duplicate_reference["valid"] is False
+    assert duplicate_reference["distinct_field_count"] == 1
+
+    two = validate_expression(
+        "add(rank(field_a), rank(field_b))",
+        catalogue,
+        index,
+        field_count_rule="2_or_3",
+    )
+    assert two["valid"] is True
+    assert two["distinct_field_count"] == 2
+    assert two["field_count_compliant"] is True
+
+    three = validate_expression(
+        "add(add(rank(field_a), rank(field_b)), rank(vector_field))",
+        catalogue,
+        index,
+        field_count_rule="2_or_3",
+    )
+    assert three["valid"] is True
+    assert three["distinct_field_count"] == 3
+
+    four = validate_expression(
+        "add(add(rank(field_a), rank(field_b)), add(rank(vector_field), rank(field_a)))",
+        catalogue,
+        index,
+        field_count_rule="2_or_3",
+    )
+    # field_a repeated does not count twice; still 3 distinct fields.
+    assert four["distinct_field_count"] == 3
+    assert four["valid"] is True

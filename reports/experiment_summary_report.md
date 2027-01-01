@@ -1,22 +1,24 @@
 # Experiment Summary Report
 
-Generated: 2026-12-31T18:57:35.285440+00:00
+Generated: 2027-01-01T03:48:08.420530+00:00
 
 
-- Experiments recorded: 8
+- Experiments recorded: 13
 - Simulation submission remains disabled; no simulation results are invented.
 
 ## Status counts
 
 | Status | Experiments |
 | --- | --- |
-| validated | 8 |
+| validated | 13 |
 
 ## Simulation status counts
 
 | Simulation status | Experiments |
 | --- | --- |
-| not_submitted | 8 |
+| needs_improvement | 5 |
+| not_submitted | 7 |
+| rejected | 1 |
 
 ## Experiments
 
@@ -29,4 +31,9 @@ Generated: 2026-12-31T18:57:35.285440+00:00
 | 5 | H-F-9699d9c3 | validated | not_submitted | CHN | TOP2000U | 1 | c0481691ac11e272 | -ts_zscore(ts_delta(anl10_prrrevise_ratio_to_close_fy1_3533, 20), 252) |
 | 6 | H-D-eb704a74 | validated | not_submitted | CHN | TOP2000U | 1 | 095b8a18ae12a71b | group_rank(ts_zscore(actual_update_flag_bps, 252), subindustry) |
 | 7 | H-H-fdb4803c | validated | not_submitted | CHN | TOP2000U | 1 | fdce9f373a5b7a39 | rank(ts_mean(anl10_smartest_gps_ff, 20)) |
-| 8 | H-OP-INNOV-BREADTH-01 | validated | not_submitted | CHN | TOP2000U | 1 | 85a8b1431040a5af | group_rank(ts_mean((anl10_analyst_innovation_bps_innovate_increase_fy1 - anl10_analyst_innovation_bps_innovate_decrease_fy1) / (anl10_analyst_innovation_bps_innovate_increase_fy1 + anl10_analyst_innovation_bps_innovate_decrease_fy1 + anl10_analyst_innovation_bps_normal_increase_fy1 + anl10_analyst_innovation_bps_normal_decrease_fy1 + 1), 20), subindustry) |
+| 8 | H-OP-INNOV-BREADTH-01 | validated | rejected | CHN | TOP2000U | 1 | 85a8b1431040a5af | group_rank(ts_mean((anl10_analyst_innovation_bps_innovate_increase_fy1 - anl10_analyst_innovation_bps_innovate_decrease_fy1) / (anl10_analyst_innovation_bps_innovate_increase_fy1 + anl10_analyst_innovation_bps_innovate_decrease_fy1 + anl10_analyst_innovation_bps_normal_increase_fy1 + anl10_analyst_innovation_bps_normal_decrease_fy1 + 1), 20), subindustry) |
+| 9 | H-ASI-MALTA-01 | validated | needs_improvement | ASI | MINVOL1M | 1 | b26362716adec665 | group_neutralize(ts_mean(mdl250_malta_eq_score, 5), subindustry) |
+| 10 | H-ASI-MALTA-REV-02 | validated | needs_improvement | ASI | MINVOL1M | 1 | 75c5d97f9d8a1787 | group_neutralize(add(rank(mdl250_malta_eq_score), rank(analyst_revision_score_5d_long)), subindustry) |
+| 11 | H-ASI-TRISIG-05 | validated | needs_improvement | ASI | MINVOL1M | 1 | 71380bba2dffb68a | group_neutralize(add(add(rank(mdl250_malta_eq_score), rank(analyst_revision_score_5d_long)), rank(mdl39_d1_val_mo_region_rank)), subindustry) |
+| 12 | H-ASI-VALMOM-03 | validated | needs_improvement | ASI | MINVOL1M | 1 | 9afbe5a917af081f | group_neutralize(add(mdl39_d1_val_mo_region_rank, mdl39_d1_price_mo_region_rank), subindustry) |
+| 13 | H-ASI-QUALVAL-04 | validated | needs_improvement | ASI | MINVOL1M | 1 | 2162d5eadf45fb92 | group_neutralize(add(rank(earnings_quality_score_current), rank(industry_relative_valuation_score)), subindustry) |

@@ -10,12 +10,14 @@ ledger at `experiments/brain_research.db`, and generated reports under
 `reports/`. All BRAIN API access goes through the project's authentication and
 API adapters — never call the BRAIN API directly from ad-hoc scripts.
 
-> **Current simulation state:** `config/research.yaml` currently has live
-> simulation submission enabled (`enabled: true`, `dry_run: false`,
-> `allow_automatic_submission: true`) with safety limits. Alpha submission and
-> live trading remain hard-disabled. Some docs (`docs/SIMULATION_SAFETY.md`,
-> `docs/SIMULATION_ENGINE.md`, `README.md`) still describe an earlier disabled
-> state; treat `config/research.yaml` as the authoritative runtime policy.
+> **Current simulation state:** `config/research.yaml` has simulation
+> **disabled and dry-run** (`enabled: false`, `dry_run: true`,
+> `allow_automatic_submission: false`) with global max concurrency **4** and
+> per-batch/per-run/per-day caps 5/5/20. Alpha submission and live trading
+> remain hard-disabled. Phase 2 generation/queueing enforces exactly 2 or 3
+> distinct data fields per expression. The ledger preserves earlier recorded
+> live simulation history (6 completed jobs/results) but the Phase 2
+> multi-region implementation and tests make no live BRAIN calls.
 
 ---
 
@@ -67,8 +69,18 @@ Main config: `config/research.yaml`.
 
 ### Profiles
 
-CHN and ASI are separate profiles. Research tools operate on **one region at a
-time**; keep catalogues, hypotheses, and reports for the two regions separate.
+CHN and ASI are separate configured research profiles. `regions.requested`
+lists 12 requested regions (CHN, ASI, USA, GLB, GBR, EUR, TWN, AMR, HKG, DEU,
+IND, ALL) and normalizes `Twn` to `TWN`. Research tools still operate on **one
+region/universe/delay configuration at a time**; keep catalogues, hypotheses,
+and reports for each configuration separate. Only CHN and ASI have verified
+configuration evidence in the local catalogues; other requested regions are
+reported as `metadata_only` or `unchecked` until authenticated evidence exists.
+
+`alpha_generation` in config sets the strict generation rule
+(`min_distinct_fields: 2`, `max_distinct_fields: 3`,
+`require_two_or_three_fields: true`, `require_verified_compatibility: true`,
+`forbid_duplicate_field_sets: true`).
 
 | Profile | Region | Default universe | Delay |
 |---|---|---|---|
@@ -106,30 +118,40 @@ targets:
 
 ```yaml
 simulation_policy:
-  enabled: true
-  dry_run: false
+  enabled: false
+  dry_run: true
+  max_submissions_per_batch: 5
   max_submissions_per_run: 5
   max_submissions_per_day: 20
-  max_concurrent_simulations: 2
+  max_concurrent_simulations: 4
   require_validated_expression: true
   require_compatible_fields: true
+  require_verified_fields: true
+  require_compatible_configuration: true
   require_unique_fingerprint: true
-  allow_automatic_submission: true
+  prevent_duplicate_active_jobs: true
+  require_two_or_three_fields: true
+  use_submission_unknown_state: true
+  allow_automatic_submission: false
   allow_alpha_submission: false
   allow_live_trading: false
   polling_interval_seconds: 10
   max_wait_seconds: 600
 ```
 
-- `max_submissions_per_run`, `max_submissions_per_day` (UTC day), and
-  `max_concurrent_simulations` are enforced locally. `--max-submissions` can
-  only lower the per-run cap.
+- `max_submissions_per_batch`, `max_submissions_per_run`,
+  `max_submissions_per_day` (UTC day), and global
+  `max_concurrent_simulations` (4) are enforced locally.
+  `--max-submissions` can only lower the effective batch/run cap.
+- Expressions must use exactly 2 or 3 distinct data fields; duplicate
+  references count once. 1-field and 4+-field candidates are rejected.
+- Region/universe/delay and fields must have verified compatibility evidence.
 - `allow_alpha_submission: false` and `allow_live_trading: false` are hard
   prohibitions; alpha submission and trading deployment are not implemented.
 - Live simulation requires all of: `enabled: true`, `dry_run: false`,
   `allow_automatic_submission: true`, the hard prohibitions above remaining
   false, a valid saved BRAIN session, and explicit `--confirm-live`.
-- To work purely offline, pass `--dry-run` to `run_simulations.py` or restore
+- To work purely offline, pass `--dry-run` to `run_simulations.py` or keep
   `enabled: false` / `dry_run: true` in config. Queueing, validation reports,
   and simulation reports never require network access.
 
@@ -207,7 +229,9 @@ Flags:
 
 | Flag | Meaning |
 |---|---|
-| `--region` | `CHN` or `ASI` (default `CHN`) |
+| `--region` | Region code, normalized (e.g. `Twn` -> `TWN`; default `CHN`) |
+| `--universe` | Optional universe override when no profile exists for the region |
+| `--delay` | Optional delay override (default from profile or 1) |
 | `--dataset` | Dataset ID (required for `ingest_fields.py`) |
 | `--limit` | Page size (default 25) |
 | `--max-pages` | Maximum number of **new API pages** per run (default 1) |
@@ -219,8 +243,8 @@ Behavior:
 - Raw API responses are cached under `knowledge/fields/catalogues/raw/...`.
   Cached pages are reused without API calls and do not consume the `max_pages`
   budget.
-- Field ingestion persists after each page atomically and is interruption-safe;
-  rerun to continue where it stopped.
+- Both dataset and field ingestion persist after each page atomically and are
+  interruption-safe; rerun to continue where they stopped.
 - The printed line `Simulation submission: DISABLED` is a legacy label; these
   scripts never submit simulations.
 - Field/dataset outputs are written to
@@ -234,10 +258,18 @@ Optional helper tools (local unless noted):
 # Cached metadata discovery (authenticated on first run)
 PYTHONPATH=src .venv/bin/python scripts/run_research.py [--refresh]
 
-# Local platform sync/validation
+# Local platform sync/validation/regional intelligence (0 network calls)
 PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --sync
 PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --validate
 PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --discover
+PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --regional
+PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --plan
+PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --diff
+PYTHONPATH=src .venv/bin/python scripts/regional_intelligence.py --write
+
+# Explicit authenticated read-only live discovery/full sync (never submits)
+PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --discover-live
+PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --full-sync
 
 # Category intelligence catalogue (local)
 PYTHONPATH=src .venv/bin/python scripts/category_intelligence.py --build
@@ -298,15 +330,16 @@ Generate metadata-grounded hypotheses (only verified fields/operators are used;
 families without evidence are skipped, never invented):
 
 ```bash
-# CHN-generated hypotheses (default output path)
+# CHN-generated strict 2/3-field hypotheses (example distinct output path)
 PYTHONPATH=src .venv/bin/python scripts/generate_hypotheses.py \
-  --region CHN --max-fields 2 --d 20 --window 252 \
-  --output knowledge/hypotheses/hypotheses.json
+  --region CHN --max-fields 3 --d 20 --window 252 \
+  --output knowledge/hypotheses/chn_top2000u_strict_hypotheses.json
 
-# Keep ASI output separate
+# Keep ASI output separate; override universe when not the default profile
 PYTHONPATH=src .venv/bin/python scripts/generate_hypotheses.py \
-  --region ASI --max-fields 2 --d 20 --window 252 \
-  --output knowledge/hypotheses/asi_hypotheses.json
+  --region ASI --universe MINVOL1M --delay 1 --max-fields 3 \
+  --d 20 --window 252 \
+  --output knowledge/hypotheses/asi_minvol1m_strict_hypotheses.json
 ```
 
 Custom hypotheses can be written as JSON with this shape (see
@@ -329,9 +362,9 @@ Custom hypotheses can be written as JSON with this shape (see
       "delay": 1,
       "decay_proposal": 4,
       "neutralization_proposal": "SUBINDUSTRY",
-      "candidate_expression": "group_neutralize(ts_mean(some_field, 5), subindustry)",
-      "required_fields": ["some_field"],
-      "required_operators": ["group_neutralize", "ts_mean"],
+      "candidate_expression": "group_neutralize(add(rank(field_a), rank(field_b)), subindustry)",
+      "required_fields": ["field_a", "field_b"],
+      "required_operators": ["group_neutralize", "add", "rank"],
       "dataset_ids": ["model250"],
       "expected_signal_direction": "Positive: ...",
       "economic_rationale": "...",
@@ -350,6 +383,11 @@ predict returns. Preserve the original hypothesis when refining expressions.
 PYTHONPATH=src .venv/bin/python scripts/validate_expression.py \
   --expression "group_neutralize(ts_mean(mdl250_malta_eq_score, 5), subindustry)"
 
+# enforce Phase 2 distinct-field rule explicitly
+PYTHONPATH=src .venv/bin/python scripts/validate_expression.py \
+  --expression "group_neutralize(add(rank(field_a), rank(field_b)), subindustry)" \
+  --field-count-rule 2_or_3
+
 # or from a file; optional JSON/result output
 PYTHONPATH=src .venv/bin/python scripts/validate_expression.py \
   --expression-file /tmp/opencode/expression.txt --json \
@@ -358,8 +396,11 @@ PYTHONPATH=src .venv/bin/python scripts/validate_expression.py \
 
 - Exit code `0` means valid; `1` means invalid.
 - Validation checks syntax, known operators/fields in the local catalogues,
-  arity/named arguments, field-type advisories, and produces a deterministic
-  fingerprint. The input expression is never modified.
+  arity/named arguments, field-type advisories, distinct-field count, and
+  produces a deterministic fingerprint. The input expression is never modified.
+- Phase 2 candidate preparation and queueing enforce exactly 2 or 3 distinct
+  fields (`duplicate references count once`); legacy expressions are reported
+  as non-compliant rather than rewritten.
 - Unknown fields/operators fail; field compatibility for the target
   region/universe/delay is checked again during candidate preparation and
   queueing.
@@ -415,12 +456,13 @@ Queueing requires all of the following:
 1. The experiment exists and is in a validated state (`validation_status ==
    "valid"`).
 2. The expression and required fields/operators validate against local
-   catalogues.
-3. Field compatibility evidence exists for the candidate's
-   region/universe/delay (when `require_compatible_fields` is true).
+   catalogues and satisfy the strict 2/3 distinct-field rule when enabled.
+3. Field compatibility evidence (not metadata-only placeholders) exists for
+   the candidate's exact region/universe/delay, and regional intelligence has
+   verified configuration evidence.
 4. The stored simulation fingerprint matches expression + settings.
-5. The candidate fingerprint is unique and the experiment has not already been
-   submitted.
+5. The candidate fingerprint is unique, no duplicate active job exists, and
+   the experiment has not already been submitted.
 
 Always review the dry-run output (`valid`, `would_submit`, `blocking_reasons`,
 `payload`, and `limits`) before any live run.
@@ -441,8 +483,8 @@ Preconditions (all must hold):
   `allow_automatic_submission: true`, and both `allow_alpha_submission` and
   `allow_live_trading` remain `false`.
 - A valid saved BRAIN session exists (`scripts/authenticate.py`).
-- The queue is not paused, and per-run/daily/concurrency limits are not
-  exceeded.
+- The queue is not paused, and per-batch/per-run/daily/concurrency limits are
+  not exceeded (global max concurrency 4 in config).
 - `--confirm-live` is passed explicitly.
 
 Behavior and guardrails:
@@ -454,9 +496,9 @@ Behavior and guardrails:
 - An ambiguous POST outcome (timeout/connection error/5xx/missing Location)
   marks the job `ambiguous`; **never automatically resubmit it** — verify on the
   platform first. Ambiguous jobs count toward active concurrency until resolved.
-- It respects `max_concurrent_simulations` (2): if two simulations are active,
-  the run stops with `Concurrent simulation limit reached` even if more jobs are
-  queued.
+- It respects `max_concurrent_simulations` (4): once four simulations are
+  active, the run stops with `Concurrent simulation limit reached` even if more
+  jobs are queued. Per-batch and per-run caps are also enforced.
 - No alpha submission or live trading occurs.
 
 ### Step 9 — Monitor simulations and ingest results
@@ -512,8 +554,10 @@ PYTHONPATH=src .venv/bin/python scripts/generate_reports.py
 `field_inventory_report.md`, `compatibility_report.md`,
 `missing_metadata_report.md`, `field_scout_report.md` (if scout output exists),
 `hypothesis_report.md` (if hypotheses exist), `expression_validation_report.md`,
-and `experiment_summary_report.md` into `reports/`.
-`simulation_report.py` specifically writes `reports/simulation_report.md`.
+`experiment_summary_report.md`, `field_rule_report.md`,
+`regional_intelligence_report.md`, and `sync_status_report.md` into `reports/`.
+`simulation_report.py` writes the requested path (e.g.
+`reports/simulation_report.md` or `reports/simulation_report_phase2.md`).
 
 Feedback recommendations are derived only from stored results and cite the
 supporting result/experiment IDs.
@@ -565,8 +609,11 @@ checks before treating a candidate as high-conviction.
   the original hypothesis when refining expressions, prefer structurally
   different ideas over cosmetic variants, and require out-of-sample and
   robustness checks; do not select solely on in-sample Sharpe.
-- **Current caps:** suggested starting caps are 5 simulations per run, 20 per
-  day, and 2 concurrent (configurable suggestions, not platform quotas).
+- **Current caps:** configured caps are 5 per batch, 5 per run, 20 per day,
+  and 4 concurrent simulations (configurable limits, not platform quotas).
+- **Region evidence honesty:** requested regions start `unchecked` or
+  `metadata_only` unless actual evidence exists; absence from caches is never
+  proof of `unsupported`.
 - **Unsupported:** `SUPER` simulation payloads, non-`FASTEXPR` languages, and
   unknown setting keys are rejected before any network call.
 
@@ -583,12 +630,12 @@ checks before treating a candidate as high-conviction.
 | `SimulationDryRunError` | `simulation_policy.dry_run` is true. For previews this is expected; live requires `dry_run: false`. |
 | `SimulationPolicyError` | One or more policy gates are missing/invalid (e.g. `allow_automatic_submission` false, alpha/live flags true, bad limits). Fix `config/research.yaml`. |
 | `LiveConfirmationRequired` | Missing `--confirm-live`. Review the dry-run payload first, then pass it only if you intend a live run. |
-| Job stays `queued`, `Stopped: Concurrent simulation limit reached` | Two simulations are already active (`max_concurrent_simulations: 2`). Monitor the active jobs; submit remaining queued jobs after a slot frees. |
+| Job stays `queued`, `Stopped: Concurrent simulation limit reached` | Four simulations are already active (`max_concurrent_simulations: 4`). Monitor the active jobs; submit remaining queued jobs after a slot frees. |
 | `AmbiguousSubmissionError` / job status `ambiguous` | The POST outcome is unknown. **Do not resubmit.** Verify acceptance on the BRAIN platform manually; it counts toward limits until resolved. |
 | `SimulationTimeoutError` / monitoring timed out | Polling exceeded `max_wait_seconds`. Job remains resumable; run `monitor_simulations.py --once` later. |
 | `PollingNetworkError` | Recorded in `last_poll_error`; job preserved. Rerun monitoring later. |
 | `AlphaDetailsUnavailableError` (503/`Retry-After`) | Alpha metrics are still computing. Job stays pending; poll again later. |
-| `QueueRejectionError` | Experiment failed queue validation (invalid expression, unknown/incompatible fields, unvalidated state, fingerprint mismatch). Fix the candidate or verify catalogues/compatibility, then create/prepare a valid experiment. |
+| `QueueRejectionError` | Experiment failed queue validation (invalid expression, wrong distinct-field count, unknown/incompatible or unverified fields, unverified configuration, unvalidated state, fingerprint mismatch). Fix the candidate or verify catalogues/compatibility, then prepare a valid candidate. |
 | `DuplicateCandidateError` | The candidate fingerprint or experiment already has a job. Inspect with `simulation_queue.py inspect` and `alpha_research.py --list`; do not create cosmetic duplicates to bypass uniqueness. |
 | `self_correlation` / `production_correlation` is `null` | Metric was unavailable at simulation time and recorded in `missing_metrics`; expected and not estimated. |
 | Reports show old numbers | Regenerate `simulation_report.py --output reports/simulation_report.md` and/or `generate_reports.py`. |
@@ -604,7 +651,8 @@ checks before treating a candidate as high-conviction.
 PYTHONPATH=src .venv/bin/python scripts/authenticate.py
 
 # 2. Validate and preview locally (no network)
-PYTHONPATH=src .venv/bin/python scripts/validate_expression.py --expression "<expression>"
+PYTHONPATH=src .venv/bin/python scripts/sync_platform.py --sync
+PYTHONPATH=src .venv/bin/python scripts/validate_expression.py --expression "<expression>" --field-count-rule 2_or_3
 PYTHONPATH=src .venv/bin/python scripts/research_catalogue.py search --region ASI --query "<topic>"
 PYTHONPATH=src .venv/bin/python scripts/alpha_research.py --hypotheses <file> --limit 5
 PYTHONPATH=src .venv/bin/python scripts/alpha_research.py --list

@@ -13,6 +13,37 @@ profiles:
     universe: TOP500
     delay: 1
     research_tracks: [fundamental, analyst_estimates, valuation, predictive_models, technical_price_volume, alternative_data]
+regions:
+  requested:
+    - CHN
+    - ASI
+    - USA
+    - GLB
+    - GBR
+    - EUR
+    - TWN
+    - AMR
+    - HKG
+    - DEU
+    - IND
+    - ALL
+  aliases:
+    Twn: TWN
+  discovery:
+    simulation_options_endpoint: /simulations
+    probe_universes: [TOP3000, TOP2500, TOP2000U, TOP2000, TOP1000, TOP500, MINVOL1M, MINVOL10M, LARGE, MEDIUM, SMALL]
+    probe_delay: 1
+    max_429_retries: 2
+    backoff_seconds: [1, 2]
+alpha_generation:
+  min_distinct_fields: 2
+  max_distinct_fields: 3
+  require_two_or_three_fields: true
+  require_verified_compatibility: true
+  max_candidates_per_configuration: 8
+  forbid_duplicate_field_sets: true
+  default_decay: 5
+  default_neutralization: SUBINDUSTRY
 targets:
   sharpe_aspiration: 3.0
   fitness_aspiration: 2.0
@@ -22,15 +53,23 @@ targets:
   production_correlation_max: 0.65
   note: Aspirational targets, not universal pass/fail gates.
 simulation_policy:
-  enabled: true
-  dry_run: false
+  # Safe default: simulation remains disabled and dry-run until a human
+  # explicitly reviews the config/payload and enables live submission.
+  enabled: false
+  dry_run: true
+  max_submissions_per_batch: 5
   max_submissions_per_run: 5
   max_submissions_per_day: 20
-  max_concurrent_simulations: 2
+  max_concurrent_simulations: 4
   require_validated_expression: true
   require_compatible_fields: true
+  require_verified_fields: true
+  require_compatible_configuration: true
   require_unique_fingerprint: true
-  allow_automatic_submission: true
+  prevent_duplicate_active_jobs: true
+  require_two_or_three_fields: true
+  use_submission_unknown_state: true
+  allow_automatic_submission: false
   allow_alpha_submission: false
   allow_live_trading: false
   polling_interval_seconds: 10

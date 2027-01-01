@@ -57,6 +57,16 @@ def main():
         type=Path,
         default=ROOT / "experiments/brain_research.db",
     )
+    parser.add_argument(
+        "--regional",
+        type=Path,
+        default=ROOT / "knowledge/platform/regional_intelligence.json",
+    )
+    parser.add_argument(
+        "--sync-status",
+        type=Path,
+        default=ROOT / "knowledge/platform/sync_status.json",
+    )
     args = parser.parse_args()
 
     dataset_catalogue = read_json_if_exists(args.datasets)
@@ -75,6 +85,8 @@ def main():
         scout_results=read_json_if_exists(args.scout),
         hypotheses_report=read_json_if_exists(args.hypotheses),
         db_path=args.db,
+        regional_report=read_json_if_exists(args.regional),
+        sync_status=read_json_if_exists(args.sync_status),
     )
 
     print(f"Reports written: {len(written)}")

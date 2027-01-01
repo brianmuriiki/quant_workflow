@@ -1,6 +1,6 @@
 # Research Hypothesis Report
 
-Generated: 2026-12-31T18:57:35.282331+00:00
+Generated: 2027-01-01T03:48:08.414901+00:00
 
 
 Hypotheses are metadata-grounded research candidates, not validated alphas. Profitability is unproven without authorized simulation evidence.

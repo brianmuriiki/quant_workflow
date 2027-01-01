@@ -293,12 +293,47 @@ def _walk(node, callback):
         _walk(node[3], callback)
 
 
+def _parse_field_count_rule(field_count_rule):
+    """Return ``(min_fields, max_fields)`` or ``None`` for unrestricted.
+
+    Supported values:
+    * ``None`` / ``False`` / ``"legacy"`` / ``"unrestricted"``: no count check
+    * ``True`` / ``"2_or_3"`` / ``"strict"``: exactly 2 or 3 distinct fields
+    * ``(min, max)`` tuple/list or ``{"min": n, "max": m}``
+    """
+    if field_count_rule in (None, False, "", "legacy", "unrestricted"):
+        return None
+    if field_count_rule in (True, "2_or_3", "strict", "two_or_three"):
+        return (2, 3)
+    if isinstance(field_count_rule, (tuple, list)) and len(
+        field_count_rule
+    ) == 2:
+        return (int(field_count_rule[0]), int(field_count_rule[1]))
+    if isinstance(field_count_rule, dict):
+        return (
+            int(field_count_rule.get("min", 2)),
+            int(field_count_rule.get("max", 3)),
+        )
+    raise ValueError(
+        f"Unsupported field_count_rule: {field_count_rule!r}"
+    )
+
+
 def validate_expression(
     expression,
     field_catalogue,
     operator_index,
+    *,
+    field_count_rule=None,
 ):
-    """Validate an expression against the local field/operator catalogues."""
+    """Validate an expression against the local field/operator catalogues.
+
+    ``field_count_rule`` is opt-in for backward compatibility with archived
+    Phase 1 expressions. Phase 2 generation, candidate preparation and the
+    configured simulation queue pass ``"2_or_3"`` so expressions must use
+    exactly two or three distinct data fields. Duplicate references to the
+    same field count once because fields are collected into a set.
+    """
     original = expression
     errors = []
     warnings = []
@@ -314,6 +349,7 @@ def validate_expression(
     field_advice = set()
 
     fingerprint = expression_fingerprint(original)
+    count_rule = _parse_field_count_rule(field_count_rule)
 
     if not isinstance(original, str) or not original.strip():
         return {
@@ -334,6 +370,10 @@ def validate_expression(
             "unknown_operators": [],
             "fields": [],
             "field_details": [],
+            "field_count": 0,
+            "distinct_field_count": 0,
+            "field_count_rule": list(count_rule) if count_rule else None,
+            "field_count_compliant": False,
             "unknown_fields": [],
             "platform_identifiers": [],
             "constants_used": [],
@@ -362,6 +402,10 @@ def validate_expression(
             "unknown_operators": [],
             "fields": [],
             "field_details": [],
+            "field_count": 0,
+            "distinct_field_count": 0,
+            "field_count_rule": list(count_rule) if count_rule else None,
+            "field_count_compliant": False,
             "unknown_fields": [],
             "platform_identifiers": [],
             "constants_used": [],
@@ -587,6 +631,35 @@ def validate_expression(
     )
     operator_usage_count = len(function_operators) + len(symbol_operators)
 
+    distinct_field_count = len(fields_used)
+    field_count_compliant = True
+    if count_rule is not None:
+        minimum, maximum = count_rule
+        field_count_compliant = minimum <= distinct_field_count <= maximum
+        if distinct_field_count < minimum:
+            errors.append({
+                "code": "insufficient_distinct_fields",
+                "message": (
+                    f"Expression must use at least {minimum} distinct data "
+                    f"fields; found {distinct_field_count}. Duplicate "
+                    "references to the same field count once."
+                ),
+                "distinct_field_count": distinct_field_count,
+                "min_fields": minimum,
+                "max_fields": maximum,
+            })
+        elif distinct_field_count > maximum:
+            errors.append({
+                "code": "too_many_distinct_fields",
+                "message": (
+                    f"Expression must use at most {maximum} distinct data "
+                    f"fields; found {distinct_field_count}."
+                ),
+                "distinct_field_count": distinct_field_count,
+                "min_fields": minimum,
+                "max_fields": maximum,
+            })
+
     field_details = []
 
     for field_id in sorted(fields_used):
@@ -618,6 +691,10 @@ def validate_expression(
         "unknown_operators": sorted(unknown_operators),
         "fields": sorted(fields_used),
         "field_details": field_details,
+        "field_count": distinct_field_count,
+        "distinct_field_count": distinct_field_count,
+        "field_count_rule": list(count_rule) if count_rule else None,
+        "field_count_compliant": field_count_compliant,
         "field_types": {
             field_type: sum(
                 1

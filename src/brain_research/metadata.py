@@ -53,9 +53,13 @@ def discover_metadata(
     base_url: str,
     resources=None,
     force=False,
+    stats=None,
 ):
     resources = resources or list(ENDPOINTS.keys())
     results = {}
+    if stats is not None:
+        stats.setdefault("network_requests", 0)
+        stats.setdefault("resources", {})
 
     for name in resources:
         if name not in ENDPOINTS:
@@ -69,11 +73,18 @@ def discover_metadata(
                 count = len(cached) if isinstance(cached, list) else "available"
                 print(f"{name}: using local cache ({count})")
                 results[name] = cached
+                if stats is not None:
+                    stats["resources"][name] = {
+                        "source": "cache",
+                        "records": len(cached) if isinstance(cached, list) else None,
+                    }
                 continue
 
         url = f"{base_url.rstrip('/')}{ENDPOINTS[name]}"
 
         print(f"Retrieving {name}...")
+        if stats is not None:
+            stats["network_requests"] += 1
 
         try:
             response = session.get(url, timeout=(10, 60))
@@ -97,6 +108,11 @@ def discover_metadata(
 
         save_metadata(name, data)
         results[name] = data
+        if stats is not None:
+            stats["resources"][name] = {
+                "source": "api",
+                "records": len(data) if isinstance(data, list) else None,
+            }
 
         count = len(data) if isinstance(data, list) else "available"
         print(f"{name}: retrieved {count}")

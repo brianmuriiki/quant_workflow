@@ -96,8 +96,15 @@ def test_default_config_policy_is_disabled_and_dry_run():
     assert policy.allow_automatic_submission is False
     assert policy.allow_alpha_submission is False
     assert policy.allow_live_trading is False
-    assert policy.max_submissions_per_run == 3
-    assert policy.max_concurrent_simulations == 1
+    assert policy.max_submissions_per_run == 5
+    assert policy.max_submissions_per_batch == 5
+    assert policy.max_submissions_per_day == 20
+    assert policy.max_concurrent_simulations == 4
+    assert policy.require_two_or_three_fields is True
+    assert policy.require_verified_fields is True
+    assert policy.require_compatible_configuration is True
+    assert policy.prevent_duplicate_active_jobs is True
+    assert policy.use_submission_unknown_state is True
     with pytest.raises(SimulationDisabledError):
         policy.require_live_submission_allowed()
 

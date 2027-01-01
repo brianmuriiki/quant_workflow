@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 from brain_research.alpha_research.engine import prepare_candidates
-from brain_research.config import load_config
+from brain_research.config import alpha_generation_config, load_config
 from brain_research.expression_intelligence.operators import (
     DEFAULT_OPERATORS_PATH,
     load_operator_index,
@@ -46,6 +46,15 @@ def main():
     args = parser.parse_args()
 
     config = load_config()
+    generation = alpha_generation_config(config)
+    field_count_rule = (
+        "2_or_3"
+        if generation.get("require_two_or_three_fields", True)
+        else None
+    )
+    require_verified_compatibility = bool(
+        generation.get("require_verified_compatibility", True)
+    )
     enabled = bool(
         (config.get("simulation_policy") or {}).get("enabled")
     )
@@ -87,6 +96,8 @@ def main():
         hypothesis_id=args.hypothesis_id,
         family_key=args.family,
         limit=args.limit,
+        field_count_rule=field_count_rule,
+        require_verified_compatibility=require_verified_compatibility,
     )
 
     if args.as_json:

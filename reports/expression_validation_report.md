@@ -1,10 +1,10 @@
 # Expression Validation Report
 
-Generated: 2026-12-31T18:57:35.284636+00:00
+Generated: 2027-01-01T03:48:08.419759+00:00
 
 
-- Expressions reviewed: 8
-- Valid: 8
+- Expressions reviewed: 13
+- Valid: 13
 - Invalid/Rejected: 0
 
 ## Results
@@ -19,3 +19,8 @@ Generated: 2026-12-31T18:57:35.284636+00:00
 |  | H-D-eb704a74 | group_rank(ts_zscore(actual_update_flag_bps, 252), subindustry) | valid |  |
 |  | H-H-fdb4803c | rank(ts_mean(anl10_smartest_gps_ff, 20)) | valid |  |
 |  | H-OP-INNOV-BREADTH-01 | group_rank(ts_mean((anl10_analyst_innovation_bps_innovate_increase_fy1 - anl10_analyst_innovation_bps_innovate_decrease_fy1) / (anl10_analyst_innovation_bps_innovate_increase_fy1 + anl10_analyst_innovation_bps_innovate_decrease_fy1 + anl10_analyst_innovation_bps_normal_increase_fy1 + anl10_analyst_innovation_bps_normal_decrease_fy1 + 1), 20), subindustry) | valid |  |
+|  | H-ASI-MALTA-01 | group_neutralize(ts_mean(mdl250_malta_eq_score, 5), subindustry) | valid |  |
+|  | H-ASI-MALTA-REV-02 | group_neutralize(add(rank(mdl250_malta_eq_score), rank(analyst_revision_score_5d_long)), subindustry) | valid |  |
+|  | H-ASI-TRISIG-05 | group_neutralize(add(add(rank(mdl250_malta_eq_score), rank(analyst_revision_score_5d_long)), rank(mdl39_d1_val_mo_region_rank)), subindustry) | valid |  |
+|  | H-ASI-VALMOM-03 | group_neutralize(add(mdl39_d1_val_mo_region_rank, mdl39_d1_price_mo_region_rank), subindustry) | valid |  |
+|  | H-ASI-QUALVAL-04 | group_neutralize(add(rank(earnings_quality_score_current), rank(industry_relative_valuation_score)), subindustry) | valid |  |

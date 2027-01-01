@@ -1,10 +1,21 @@
 {
+  "ALL": [],
+  "AMR": [],
+  "ASI": [
+    "MINVOL10M",
+    "MINVOL1M",
+    "TOP500"
+  ],
   "CHN": [
     "TOP2000U"
   ],
-  "ASI": [
-    "TOP500",
-    "MINVOL1M",
-    "MINVOL10M"
-  ]
+  "DEU": [],
+  "EUR": [],
+  "GBR": [],
+  "GLB": [],
+  "HKG": [],
+  "IND": [],
+  "KOR": [],
+  "TWN": [],
+  "USA": []
 }

@@ -73,8 +73,31 @@ def _job_row_to_dict(row):
     return item
 
 
-def field_supports_config(field, settings):
-    """Return True only when verified compatibility evidence exists."""
+def _fields_by_id(field_catalogue):
+    return {
+        str(field.get("id")): field
+        for field in (field_catalogue or {}).get("fields", [])
+        if isinstance(field, dict) and field.get("id")
+    }
+
+
+UNVERIFIED_EVIDENCE_LABELS = {
+    "",
+    "metadata_only",
+    "category_metadata",
+    "requested_unverified",
+    "unverified",
+    "inferred",
+    "unknown",
+}
+
+
+def field_supports_config(field, settings, *, verified_only=False):
+    """Return True only when compatibility evidence exists.
+
+    ``verified_only`` rejects placeholder/metadata-only evidence labels so
+    Phase 2 policies never treat unverified annotations as API evidence.
+    """
     if not isinstance(field, dict) or not isinstance(settings, dict):
         return False
 
@@ -85,18 +108,57 @@ def field_supports_config(field, settings):
             observation.get("region") == settings.get("region")
             and observation.get("universe") == settings.get("universe")
             and observation.get("delay") == settings.get("delay")
-            and observation.get("evidence")
         ):
+            evidence = str(observation.get("evidence") or "").strip().lower()
+            if not evidence:
+                continue
+            if verified_only and evidence in UNVERIFIED_EVIDENCE_LABELS:
+                continue
             return True
     return False
 
 
-def _fields_by_id(field_catalogue):
-    return {
-        str(field.get("id")): field
-        for field in (field_catalogue or {}).get("fields", [])
-        if isinstance(field, dict) and field.get("id")
-    }
+def configuration_supports_settings(settings, regional_report=None):
+    """Check that region/universe/delay has explicit verified evidence.
+
+    Uses the saved regional intelligence report when present and otherwise
+    derives the local evidence map from catalogues. Returns ``(bool, notes)``.
+    """
+    if not isinstance(settings, dict):
+        return False, ["Simulation settings must be a mapping."]
+    region = settings.get("region")
+    universe = settings.get("universe")
+    delay = settings.get("delay")
+    if not region or not universe or delay is None:
+        return False, ["region, universe and delay are required."]
+
+    if regional_report is None:
+        from brain_research import regional_intelligence
+
+        regional_report = (
+            regional_intelligence.load_regional_intelligence()
+            or regional_intelligence.build_local_regional_intelligence()
+        )
+
+    region_entry = (regional_report.get("regions") or {}).get(region)
+    if not region_entry:
+        return False, [f"Region {region} has no recorded regional evidence."]
+    if region_entry.get("status") != "verified":
+        return False, [
+            f"Region {region} is {region_entry.get('status')}, not verified."
+        ]
+    universe_entry = (region_entry.get("universes") or {}).get(universe)
+    if not universe_entry:
+        return False, [
+            f"Universe {universe} has no verified evidence for {region}."
+        ]
+    delays = universe_entry.get("delays") or region_entry.get("delays") or []
+    if delay not in delays:
+        return False, [
+            f"Delay {delay} has no verified evidence for "
+            f"{region} {universe} (observed delays: {delays})."
+        ]
+    return True, []
 
 
 def validate_candidate_for_simulation(
@@ -104,6 +166,7 @@ def validate_candidate_for_simulation(
     policy,
     field_catalogue,
     operator_index,
+    regional_report=None,
 ):
     """Validate an experiment record before queueing or submission.
 
@@ -177,7 +240,12 @@ def validate_candidate_for_simulation(
     # 2. Structural/expression validation against local catalogues.
     if isinstance(expression, str) and expression.strip():
         validation = validate_expression(
-            expression, field_catalogue or {}, operator_index
+            expression,
+            field_catalogue or {},
+            operator_index,
+            field_count_rule=(
+                "2_or_3" if policy.require_two_or_three_fields else None
+            ),
         )
         if policy.require_validated_expression and not validation["valid"]:
             for item in validation["errors"]:
@@ -201,35 +269,17 @@ def validate_candidate_for_simulation(
                     })
         warnings.extend(validation.get("warnings", []))
 
-    # 3. Field compatibility evidence.
-    if isinstance(validation, dict) and validation.get("valid"):
-        if policy.require_compatible_fields:
-            catalogue_fields = _fields_by_id(field_catalogue)
-            used_fields = list(validation.get("fields", []))
-            for field_id in used_fields:
-                field = catalogue_fields.get(field_id)
-                if field is None:
-                    errors.append({
-                        "code": "unknown_field",
-                        "message": (
-                            f"Field {field_id!r} is not in the local field "
-                            "catalogue."
-                        ),
-                    })
-                elif not field_supports_config(field, settings):
-                    errors.append({
-                        "code": "incompatible_field",
-                        "message": (
-                            f"Field {field_id!r} has no verified "
-                            "compatibility for "
-                            f"{settings.get('region')} "
-                            f"{settings.get('universe')} "
-                            f"D{settings.get('delay')}."
-                        ),
-                    })
-    else:
+    # 3. Field compatibility evidence and verified configuration.
+    verified_only = bool(policy.require_verified_fields)
+    if policy.require_compatible_fields or verified_only:
         catalogue_fields = _fields_by_id(field_catalogue)
-        for field_id in (record.get("field_ids") or []):
+        if isinstance(validation, dict) and validation.get("valid"):
+            used_fields = list(validation.get("fields", []))
+        else:
+            used_fields = [
+                str(field_id) for field_id in (record.get("field_ids") or [])
+            ]
+        for field_id in used_fields:
             field = catalogue_fields.get(str(field_id))
             if field is None:
                 errors.append({
@@ -239,18 +289,32 @@ def validate_candidate_for_simulation(
                         "catalogue."
                     ),
                 })
-            elif policy.require_compatible_fields and not field_supports_config(
-                field, settings
+            elif not field_supports_config(
+                field, settings, verified_only=verified_only
             ):
                 errors.append({
                     "code": "incompatible_field",
                     "message": (
-                        f"Field {field_id!r} has no verified compatibility "
-                        f"for {settings.get('region')} "
+                        f"Field {field_id!r} has no verified "
+                        "compatibility for "
+                        f"{settings.get('region')} "
                         f"{settings.get('universe')} "
                         f"D{settings.get('delay')}."
                     ),
                 })
+
+    if policy.require_compatible_configuration:
+        supported, notes = configuration_supports_settings(
+            settings, regional_report=regional_report
+        )
+        if not supported:
+            errors.append({
+                "code": "unverified_configuration",
+                "message": (
+                    "Simulation configuration is not verified: "
+                    + "; ".join(notes)
+                ),
+            })
 
     # 4. Fingerprint integrity and payload construction.
     if isinstance(expression, str) and expression.strip():
@@ -364,6 +428,7 @@ def enqueue_experiment(
     policy,
     field_catalogue,
     operator_index,
+    regional_report=None,
 ):
     """Validate a ledger experiment and add it to the local queue.
 
@@ -377,7 +442,11 @@ def enqueue_experiment(
         )
 
     report = validate_candidate_for_simulation(
-        record, policy, field_catalogue, operator_index
+        record,
+        policy,
+        field_catalogue,
+        operator_index,
+        regional_report=regional_report,
     )
     if not report["valid"]:
         messages = "; ".join(
@@ -393,9 +462,30 @@ def enqueue_experiment(
     if policy.require_unique_fingerprint:
         existing = get_job_by_fingerprint(conn, fingerprint)
         if existing is not None:
+            if (
+                policy.prevent_duplicate_active_jobs
+                and existing["status"] in ACTIVE_JOB_STATUSES
+            ):
+                raise DuplicateCandidateError(
+                    "Candidate fingerprint already has an active "
+                    f"simulation job (job {existing['id']}, "
+                    f"status {existing['status']})."
+                )
             raise DuplicateCandidateError(
                 "Candidate fingerprint is already queued or submitted "
                 f"(job {existing['id']}, status {existing['status']})."
+            )
+    elif policy.prevent_duplicate_active_jobs:
+        active = conn.execute(
+            "SELECT id, status FROM simulation_jobs "
+            "WHERE candidate_fingerprint = ? AND status IN "
+            "('submitting', 'submitted', 'running', 'ambiguous')",
+            (fingerprint,),
+        ).fetchone()
+        if active is not None:
+            raise DuplicateCandidateError(
+                "Candidate fingerprint already has an active simulation "
+                f"job (job {active['id']}, status {active['status']})."
             )
 
     existing_for_experiment = conn.execute(
@@ -474,6 +564,7 @@ def submission_usage(conn, policy, now=None):
         "active_jobs": active,
         "max_submissions_per_day": policy.max_submissions_per_day,
         "max_submissions_per_run": policy.max_submissions_per_run,
+        "max_submissions_per_batch": policy.max_submissions_per_batch,
         "max_concurrent_simulations": policy.max_concurrent_simulations,
     }
 
@@ -483,12 +574,19 @@ def check_submission_limits(
     policy,
     *,
     run_submitted=0,
+    batch_submitted=None,
     additional=1,
     now=None,
 ):
     """Raise SubmissionLimitError when a conservative limit is reached."""
     usage = submission_usage(conn, policy, now=now)
 
+    if batch_submitted is not None:
+        if batch_submitted + additional > policy.max_submissions_per_batch:
+            raise SubmissionLimitError(
+                f"Per-batch submission limit reached "
+                f"({policy.max_submissions_per_batch})."
+            )
     if run_submitted + additional > policy.max_submissions_per_run:
         raise SubmissionLimitError(
             f"Per-run submission limit reached "
@@ -545,3 +643,29 @@ def job_payload(job):
         return json.loads(raw) if raw else None
     except (TypeError, ValueError):
         return None
+
+
+def concurrency_evidence(conn, policy):
+    """Return non-network evidence of the configured concurrency guard."""
+    active_rows = conn.execute(
+        "SELECT id, experiment_id, status, candidate_fingerprint "
+        "FROM simulation_jobs WHERE status IN "
+        "('submitting', 'submitted', 'running', 'ambiguous') ORDER BY id"
+    ).fetchall()
+    active = [dict(row) for row in active_rows]
+    limit = policy.max_concurrent_simulations
+    return {
+        "configured_max_concurrent_simulations": limit,
+        "active_job_count": len(active),
+        "active_jobs": active,
+        "limit_reached": len(active) >= limit,
+        "remaining_capacity": max(0, limit - len(active)),
+        "max_submissions_per_run": policy.max_submissions_per_run,
+        "max_submissions_per_batch": policy.max_submissions_per_batch,
+        "max_submissions_per_day": policy.max_submissions_per_day,
+        "enforcement": (
+            "check_submission_limits counts active jobs with statuses "
+            "submitting/submitted/running/ambiguous and rejects requests "
+            "that would exceed max_concurrent_simulations"
+        ),
+    }

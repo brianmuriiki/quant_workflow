@@ -1,0 +1,864 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-01T03:45:28.065690+00:00",
+  "profile": {
+    "region": "ASI",
+    "universe": "MINVOL1M",
+    "delay": 1
+  },
+  "field_rule": {
+    "min_distinct_fields": 2,
+    "max_distinct_fields": 3,
+    "duplicate_references_count_once": true,
+    "forbid_duplicate_field_sets": true
+  },
+  "source_catalogues": {
+    "field_catalogue_field_count": 1058,
+    "field_catalogue_generated_at": "2026-12-31T19:46:28.498469+00:00",
+    "operator_catalogue_operator_count": 103
+  },
+  "disclaimer": "Hypotheses are metadata-grounded research candidates, not validated alphas. Profitability requires authorized simulation evidence.",
+  "expression_parameters": {
+    "d": 20,
+    "window": 252
+  },
+  "hypothesis_count": 5,
+  "family_status": [
+    {
+      "family_code": "A",
+      "family_key": "analyst_estimate_revisions",
+      "label": "Analyst estimate revisions",
+      "status": "generated",
+      "reason": null,
+      "candidate_field_count": 2,
+      "distinct_field_count": 2,
+      "hypothesis_ids": [
+        "H-A-fe131242"
+      ]
+    },
+    {
+      "family_code": "B",
+      "family_key": "earnings_surprise",
+      "label": "Earnings surprise",
+      "status": "generated",
+      "reason": null,
+      "candidate_field_count": 2,
+      "distinct_field_count": 2,
+      "hypothesis_ids": [
+        "H-B-9dacab95"
+      ]
+    },
+    {
+      "family_code": "C",
+      "family_key": "fundamental_quality",
+      "label": "Fundamental quality",
+      "status": "skipped",
+      "reason": "no_matching_verified_fields",
+      "candidate_field_count": 0,
+      "hypothesis_ids": []
+    },
+    {
+      "family_code": "D",
+      "family_key": "relative_valuation",
+      "label": "Relative valuation",
+      "status": "generated",
+      "reason": null,
+      "candidate_field_count": 2,
+      "distinct_field_count": 2,
+      "hypothesis_ids": [
+        "H-D-1cf62d92"
+      ]
+    },
+    {
+      "family_code": "E",
+      "family_key": "price_momentum",
+      "label": "Price momentum",
+      "status": "generated",
+      "reason": null,
+      "candidate_field_count": 2,
+      "distinct_field_count": 2,
+      "hypothesis_ids": [
+        "H-E-6b243cf0"
+      ]
+    },
+    {
+      "family_code": "F",
+      "family_key": "reversal",
+      "label": "Reversal",
+      "status": "skipped",
+      "reason": "duplicate_expression_or_field_set",
+      "candidate_field_count": 2,
+      "hypothesis_ids": []
+    },
+    {
+      "family_code": "G",
+      "family_key": "volume_liquidity",
+      "label": "Volume and liquidity",
+      "status": "skipped",
+      "reason": "no_matching_verified_fields",
+      "candidate_field_count": 0,
+      "hypothesis_ids": []
+    },
+    {
+      "family_code": "H",
+      "family_key": "predictive_model_signals",
+      "label": "Predictive model signals",
+      "status": "generated",
+      "reason": null,
+      "candidate_field_count": 2,
+      "distinct_field_count": 2,
+      "hypothesis_ids": [
+        "H-H-218f3ec2"
+      ]
+    },
+    {
+      "family_code": "I",
+      "family_key": "sentiment",
+      "label": "Sentiment",
+      "status": "skipped",
+      "reason": "no_matching_verified_fields",
+      "candidate_field_count": 0,
+      "hypothesis_ids": []
+    },
+    {
+      "family_code": "J",
+      "family_key": "cross_category",
+      "label": "Cross-category combinations",
+      "status": "skipped",
+      "reason": "need_two_categories_with_verified_compatibility",
+      "candidate_field_count": 1,
+      "hypothesis_ids": []
+    }
+  ],
+  "families": [
+    {
+      "code": "A",
+      "key": "analyst_estimate_revisions",
+      "label": "Analyst estimate revisions"
+    },
+    {
+      "code": "B",
+      "key": "earnings_surprise",
+      "label": "Earnings surprise"
+    },
+    {
+      "code": "C",
+      "key": "fundamental_quality",
+      "label": "Fundamental quality"
+    },
+    {
+      "code": "D",
+      "key": "relative_valuation",
+      "label": "Relative valuation"
+    },
+    {
+      "code": "E",
+      "key": "price_momentum",
+      "label": "Price momentum"
+    },
+    {
+      "code": "F",
+      "key": "reversal",
+      "label": "Reversal"
+    },
+    {
+      "code": "G",
+      "key": "volume_liquidity",
+      "label": "Volume and liquidity"
+    },
+    {
+      "code": "H",
+      "key": "predictive_model_signals",
+      "label": "Predictive model signals"
+    },
+    {
+      "code": "I",
+      "key": "sentiment",
+      "label": "Sentiment"
+    },
+    {
+      "code": "J",
+      "key": "cross_category",
+      "label": "Cross-category combinations"
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H-A-fe131242",
+      "research_family": "Analyst estimate revisions",
+      "family_code": "A",
+      "family_key": "analyst_estimate_revisions",
+      "title": "Analyst estimate revisions: analyst_revision_score_5d_long, earnings_quality_score_current",
+      "economic_rationale": "Analyst estimate revisions can diffuse gradually into prices because investors under-react to new information. A recent positive estimate change relative to its own history may carry information about future relative returns.",
+      "required_fields": [
+        "analyst_revision_score_5d_long",
+        "earnings_quality_score_current"
+      ],
+      "context_fields": [],
+      "required_field_details": [
+        {
+          "id": "analyst_revision_score_5d_long",
+          "dataset_id": "analyst_revision_horizons",
+          "dataset_name": "Multi Horizon Analyst Revision Signals",
+          "category": "Model",
+          "subcategory": "Reversion Models",
+          "type": "MATRIX",
+          "description": "Average analyst revision score over the last 5 days (long horizon).",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "analyst",
+            "revision"
+          ]
+        },
+        {
+          "id": "earnings_quality_score_current",
+          "dataset_id": "model25",
+          "dataset_name": "Earnings Quality",
+          "category": "Model",
+          "subcategory": "Revisions Models",
+          "type": "MATRIX",
+          "description": "Current region-relative percentile ranking for earnings quality.",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "revision"
+          ]
+        }
+      ],
+      "dataset_ids": [
+        "analyst_revision_horizons",
+        "model25"
+      ],
+      "required_operators": [
+        "group_neutralize",
+        "add",
+        "rank",
+        "ts_zscore",
+        "ts_delta"
+      ],
+      "operator_availability": {
+        "verified_in_catalogue": true,
+        "catalogue_operator_count": 103
+      },
+      "expected_signal_direction": "Positive tilt toward positive estimate revisions; verify sign conventions per field before simulation.",
+      "neutralization_proposal": "SUBINDUSTRY",
+      "decay_proposal": 4,
+      "region": "ASI",
+      "universe": "MINVOL1M",
+      "delay": 1,
+      "distinct_field_count": 2,
+      "field_count_rule": [
+        2,
+        3
+      ],
+      "field_count_compliant": true,
+      "field_compatibility_evidence": {
+        "analyst_revision_score_5d_long": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ],
+        "earnings_quality_score_current": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ]
+      },
+      "known_limitations": [
+        "Hypothesis has not been simulated; profitability is unproven.",
+        "Signal direction depends on exact field definition and sign.",
+        "Coverage, survivorship and universe effects must be tested in simulation.",
+        "Neutralization, decay and horizon proposals are starting points only.",
+        "Expressions are restricted to two or three distinct data fields by the configured Phase 2 rule."
+      ],
+      "research_priority": {
+        "score": 0.8269,
+        "label": "high",
+        "components": {
+          "relevance": 0.625,
+          "coverage": 0.9327,
+          "metadata_quality": 1.0,
+          "family_priority_base": 0.9
+        },
+        "score_semantics": "research_priority_metadata_not_alpha_performance",
+        "explanation": "Combines keyword relevance, data coverage, metadata completeness and a configured family research priority. Not a predicted alpha return."
+      },
+      "template": {
+        "name": "revision_pair_composite",
+        "description": "Composite of two distinct standardized analyst estimate revision signals, neutralized within subindustry.",
+        "expression_template": "group_neutralize(add(rank(ts_zscore(ts_delta({field_a}, {d}), {window})), rank(ts_zscore(ts_delta({field_b}, {d}), {window}))), subindustry)",
+        "parameters": {
+          "d": 20,
+          "window": 252
+        },
+        "candidate_expression": "group_neutralize(add(rank(ts_zscore(ts_delta(analyst_revision_score_5d_long, 20), 252)), rank(ts_zscore(ts_delta(earnings_quality_score_current, 20), 252))), subindustry)",
+        "expression_fingerprint": "ba5e931c04d3b379a04b859dece23cb8dfcd96f385a2cab01367949706fa316f"
+      },
+      "candidate_expression": "group_neutralize(add(rank(ts_zscore(ts_delta(analyst_revision_score_5d_long, 20), 252)), rank(ts_zscore(ts_delta(earnings_quality_score_current, 20), 252))), subindustry)",
+      "status": "hypothesis",
+      "alpha_validation_status": "not_simulated",
+      "is_validated_alpha": false
+    },
+    {
+      "hypothesis_id": "H-B-9dacab95",
+      "research_family": "Earnings surprise",
+      "family_code": "B",
+      "family_key": "earnings_surprise",
+      "title": "Earnings surprise: earnings_quality_score_current, industry_relative_valuation_score",
+      "economic_rationale": "Earnings surprises and subsequent estimate adjustments can predict continued relative outperformance due to delayed investor reaction and analyst herding.",
+      "required_fields": [
+        "earnings_quality_score_current",
+        "industry_relative_valuation_score"
+      ],
+      "context_fields": [],
+      "required_field_details": [
+        {
+          "id": "earnings_quality_score_current",
+          "dataset_id": "model25",
+          "dataset_name": "Earnings Quality",
+          "category": "Model",
+          "subcategory": "Revisions Models",
+          "type": "MATRIX",
+          "description": "Current region-relative percentile ranking for earnings quality.",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "earnings"
+          ]
+        },
+        {
+          "id": "industry_relative_valuation_score",
+          "dataset_id": "model38",
+          "dataset_name": "Growth Valuation Model",
+          "category": "Model",
+          "subcategory": "Valuation Models",
+          "type": "MATRIX",
+          "description": "Floating-point percentile rank of the stock in the relative valuation model within its industry; higher scores signal more attractive valuation",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "same_category_compatibility_supplement"
+          ]
+        }
+      ],
+      "dataset_ids": [
+        "model25",
+        "model38"
+      ],
+      "required_operators": [
+        "group_neutralize",
+        "add",
+        "rank",
+        "ts_zscore",
+        "ts_mean"
+      ],
+      "operator_availability": {
+        "verified_in_catalogue": true,
+        "catalogue_operator_count": 103
+      },
+      "expected_signal_direction": "Positive tilt toward positive surprise/earnings revisions.",
+      "neutralization_proposal": "SUBINDUSTRY",
+      "decay_proposal": 4,
+      "region": "ASI",
+      "universe": "MINVOL1M",
+      "delay": 1,
+      "distinct_field_count": 2,
+      "field_count_rule": [
+        2,
+        3
+      ],
+      "field_count_compliant": true,
+      "field_compatibility_evidence": {
+        "earnings_quality_score_current": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ],
+        "industry_relative_valuation_score": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ]
+      },
+      "known_limitations": [
+        "Hypothesis has not been simulated; profitability is unproven.",
+        "Signal direction depends on exact field definition and sign.",
+        "Coverage, survivorship and universe effects must be tested in simulation.",
+        "Neutralization, decay and horizon proposals are starting points only.",
+        "Expressions are restricted to two or three distinct data fields by the configured Phase 2 rule."
+      ],
+      "research_priority": {
+        "score": 0.7697,
+        "label": "high",
+        "components": {
+          "relevance": 0.475,
+          "coverage": 0.9639,
+          "metadata_quality": 1.0,
+          "family_priority_base": 0.85
+        },
+        "score_semantics": "research_priority_metadata_not_alpha_performance",
+        "explanation": "Combines keyword relevance, data coverage, metadata completeness and a configured family research priority. Not a predicted alpha return."
+      },
+      "template": {
+        "name": "surprise_level_pair",
+        "description": "Smoothed earnings-surprise signal combined with a second distinct earnings-related field.",
+        "expression_template": "group_neutralize(add(rank(ts_zscore(ts_mean({field_a}, {d}), {window})), rank(ts_zscore({field_b}, {window}))), subindustry)",
+        "parameters": {
+          "d": 20,
+          "window": 252
+        },
+        "candidate_expression": "group_neutralize(add(rank(ts_zscore(ts_mean(earnings_quality_score_current, 20), 252)), rank(ts_zscore(industry_relative_valuation_score, 252))), subindustry)",
+        "expression_fingerprint": "34512541edd18e8dd19472ae4455d70b86306a118448d1a0407113e7ab3515fd"
+      },
+      "candidate_expression": "group_neutralize(add(rank(ts_zscore(ts_mean(earnings_quality_score_current, 20), 252)), rank(ts_zscore(industry_relative_valuation_score, 252))), subindustry)",
+      "status": "hypothesis",
+      "alpha_validation_status": "not_simulated",
+      "is_validated_alpha": false
+    },
+    {
+      "hypothesis_id": "H-D-1cf62d92",
+      "research_family": "Relative valuation",
+      "family_code": "D",
+      "family_key": "relative_valuation",
+      "title": "Relative valuation: industry_relative_valuation_score, mdl39_d1_val_mo_region_rank",
+      "economic_rationale": "Relative valuation measures capture compensation for fundamental risk and can mean-revert within industry peers over medium horizons.",
+      "required_fields": [
+        "industry_relative_valuation_score",
+        "mdl39_d1_val_mo_region_rank"
+      ],
+      "context_fields": [],
+      "required_field_details": [
+        {
+          "id": "industry_relative_valuation_score",
+          "dataset_id": "model38",
+          "dataset_name": "Growth Valuation Model",
+          "category": "Model",
+          "subcategory": "Valuation Models",
+          "type": "MATRIX",
+          "description": "Floating-point percentile rank of the stock in the relative valuation model within its industry; higher scores signal more attractive valuation",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "valuation"
+          ]
+        },
+        {
+          "id": "mdl39_d1_val_mo_region_rank",
+          "dataset_id": "model39",
+          "dataset_name": "Valuation Momentum Data",
+          "category": "Model",
+          "subcategory": "Valuation Models",
+          "type": "MATRIX",
+          "description": "Region-relative 1-100 ranking of the Val-Mo model",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "valuation"
+          ]
+        }
+      ],
+      "dataset_ids": [
+        "model38",
+        "model39"
+      ],
+      "required_operators": [
+        "group_rank",
+        "add",
+        "ts_zscore"
+      ],
+      "operator_availability": {
+        "verified_in_catalogue": true,
+        "catalogue_operator_count": 103
+      },
+      "expected_signal_direction": "Direction depends on metric orientation (cheapness vs quality); verify field semantics.",
+      "neutralization_proposal": "INDUSTRY",
+      "decay_proposal": 6,
+      "region": "ASI",
+      "universe": "MINVOL1M",
+      "delay": 1,
+      "distinct_field_count": 2,
+      "field_count_rule": [
+        2,
+        3
+      ],
+      "field_count_compliant": true,
+      "field_compatibility_evidence": {
+        "industry_relative_valuation_score": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ],
+        "mdl39_d1_val_mo_region_rank": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ]
+      },
+      "known_limitations": [
+        "Hypothesis has not been simulated; profitability is unproven.",
+        "Signal direction depends on exact field definition and sign.",
+        "Coverage, survivorship and universe effects must be tested in simulation.",
+        "Neutralization, decay and horizon proposals are starting points only.",
+        "Expressions are restricted to two or three distinct data fields by the configured Phase 2 rule."
+      ],
+      "research_priority": {
+        "score": 0.7416,
+        "label": "medium",
+        "components": {
+          "relevance": 0.5,
+          "coverage": 0.9538,
+          "metadata_quality": 0.9375,
+          "family_priority_base": 0.75
+        },
+        "score_semantics": "research_priority_metadata_not_alpha_performance",
+        "explanation": "Combines keyword relevance, data coverage, metadata completeness and a configured family research priority. Not a predicted alpha return."
+      },
+      "template": {
+        "name": "valuation_pair_group_rank",
+        "description": "Industry-relative rank of two distinct standardized valuation fields.",
+        "expression_template": "group_rank(add(ts_zscore({field_a}, {window}), ts_zscore({field_b}, {window})), subindustry)",
+        "parameters": {
+          "d": 20,
+          "window": 252
+        },
+        "candidate_expression": "group_rank(add(ts_zscore(industry_relative_valuation_score, 252), ts_zscore(mdl39_d1_val_mo_region_rank, 252)), subindustry)",
+        "expression_fingerprint": "589351b8a2c38025ca03247a703680be42578ffd61eee557f2d2ae7954b9d3d9"
+      },
+      "candidate_expression": "group_rank(add(ts_zscore(industry_relative_valuation_score, 252), ts_zscore(mdl39_d1_val_mo_region_rank, 252)), subindustry)",
+      "status": "hypothesis",
+      "alpha_validation_status": "not_simulated",
+      "is_validated_alpha": false
+    },
+    {
+      "hypothesis_id": "H-E-6b243cf0",
+      "research_family": "Price momentum",
+      "family_code": "E",
+      "family_key": "price_momentum",
+      "title": "Price momentum: mdl39_d1_price_mo_region_rank, mdl250_malta_eq_score",
+      "economic_rationale": "Price and volume trends can persist because of gradual information diffusion and institutional herding.",
+      "required_fields": [
+        "mdl39_d1_price_mo_region_rank",
+        "mdl250_malta_eq_score"
+      ],
+      "context_fields": [],
+      "required_field_details": [
+        {
+          "id": "mdl39_d1_price_mo_region_rank",
+          "dataset_id": "model39",
+          "dataset_name": "Valuation Momentum Data",
+          "category": "Model",
+          "subcategory": "Valuation Models",
+          "type": "MATRIX",
+          "description": "Region-relative 1-100 ranking of the Price Mo model",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "price",
+            "momentum"
+          ]
+        },
+        {
+          "id": "mdl250_malta_eq_score",
+          "dataset_id": "model250",
+          "dataset_name": "Nonlinear adaptive model",
+          "category": "Model",
+          "subcategory": "ML/AI Models",
+          "type": "MATRIX",
+          "description": "Primary composite machine learning alpha score for each security, summarizing the overall ML model’s stock selection signal for the model’s target horizon; higher means stronger expected relative return",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "return"
+          ]
+        }
+      ],
+      "dataset_ids": [
+        "model250",
+        "model39"
+      ],
+      "required_operators": [
+        "group_neutralize",
+        "add",
+        "rank",
+        "ts_rank",
+        "ts_delta",
+        "ts_zscore"
+      ],
+      "operator_availability": {
+        "verified_in_catalogue": true,
+        "catalogue_operator_count": 103
+      },
+      "expected_signal_direction": "Positive tilt toward assets with stronger recent momentum.",
+      "neutralization_proposal": "INDUSTRY",
+      "decay_proposal": 4,
+      "region": "ASI",
+      "universe": "MINVOL1M",
+      "delay": 1,
+      "distinct_field_count": 2,
+      "field_count_rule": [
+        2,
+        3
+      ],
+      "field_count_compliant": true,
+      "field_compatibility_evidence": {
+        "mdl39_d1_price_mo_region_rank": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ],
+        "mdl250_malta_eq_score": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ]
+      },
+      "known_limitations": [
+        "Hypothesis has not been simulated; profitability is unproven.",
+        "Signal direction depends on exact field definition and sign.",
+        "Coverage, survivorship and universe effects must be tested in simulation.",
+        "Neutralization, decay and horizon proposals are starting points only.",
+        "Expressions are restricted to two or three distinct data fields by the configured Phase 2 rule."
+      ],
+      "research_priority": {
+        "score": 0.7589,
+        "label": "high",
+        "components": {
+          "relevance": 0.625,
+          "coverage": 0.8982,
+          "metadata_quality": 0.9375,
+          "family_priority_base": 0.7
+        },
+        "score_semantics": "research_priority_metadata_not_alpha_performance",
+        "explanation": "Combines keyword relevance, data coverage, metadata completeness and a configured family research priority. Not a predicted alpha return."
+      },
+      "template": {
+        "name": "momentum_pair_composite",
+        "description": "Recent-change rank of one price/volume field combined with standardized level of a distinct field.",
+        "expression_template": "group_neutralize(add(rank(ts_rank(ts_delta({field_a}, {d}), {window})), rank(ts_zscore({field_b}, {window}))), subindustry)",
+        "parameters": {
+          "d": 20,
+          "window": 252
+        },
+        "candidate_expression": "group_neutralize(add(rank(ts_rank(ts_delta(mdl39_d1_price_mo_region_rank, 20), 252)), rank(ts_zscore(mdl250_malta_eq_score, 252))), subindustry)",
+        "expression_fingerprint": "2a526bddd14356730f82050036fd1790a6211a1363b368211b445148b109f97c"
+      },
+      "candidate_expression": "group_neutralize(add(rank(ts_rank(ts_delta(mdl39_d1_price_mo_region_rank, 20), 252)), rank(ts_zscore(mdl250_malta_eq_score, 252))), subindustry)",
+      "status": "hypothesis",
+      "alpha_validation_status": "not_simulated",
+      "is_validated_alpha": false
+    },
+    {
+      "hypothesis_id": "H-H-218f3ec2",
+      "research_family": "Predictive model signals",
+      "family_code": "H",
+      "family_key": "predictive_model_signals",
+      "title": "Predictive model signals: industry_relative_valuation_score, mdl250_malta_eq_score",
+      "economic_rationale": "Precomputed predictive model scores aggregate multiple weak signals and may carry incremental information if not fully priced in by the market.",
+      "required_fields": [
+        "industry_relative_valuation_score",
+        "mdl250_malta_eq_score"
+      ],
+      "context_fields": [],
+      "required_field_details": [
+        {
+          "id": "industry_relative_valuation_score",
+          "dataset_id": "model38",
+          "dataset_name": "Growth Valuation Model",
+          "category": "Model",
+          "subcategory": "Valuation Models",
+          "type": "MATRIX",
+          "description": "Floating-point percentile rank of the stock in the relative valuation model within its industry; higher scores signal more attractive valuation",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "model",
+            "score",
+            "signal"
+          ]
+        },
+        {
+          "id": "mdl250_malta_eq_score",
+          "dataset_id": "model250",
+          "dataset_name": "Nonlinear adaptive model",
+          "category": "Model",
+          "subcategory": "ML/AI Models",
+          "type": "MATRIX",
+          "description": "Primary composite machine learning alpha score for each security, summarizing the overall ML model’s stock selection signal for the model’s target horizon; higher means stronger expected relative return",
+          "compatibility": [
+            {
+              "region": "ASI",
+              "universe": "MINVOL1M",
+              "delay": 1,
+              "evidence": "observed_field_response"
+            }
+          ],
+          "matched_keywords": [
+            "model",
+            "score",
+            "signal",
+            "machine learning",
+            "ai"
+          ]
+        }
+      ],
+      "dataset_ids": [
+        "model250",
+        "model38"
+      ],
+      "required_operators": [
+        "group_neutralize",
+        "add",
+        "rank",
+        "ts_mean",
+        "ts_zscore"
+      ],
+      "operator_availability": {
+        "verified_in_catalogue": true,
+        "catalogue_operator_count": 103
+      },
+      "expected_signal_direction": "Follow vendor score orientation after verifying sign and scale.",
+      "neutralization_proposal": "INDUSTRY",
+      "decay_proposal": 5,
+      "region": "ASI",
+      "universe": "MINVOL1M",
+      "delay": 1,
+      "distinct_field_count": 2,
+      "field_count_rule": [
+        2,
+        3
+      ],
+      "field_count_compliant": true,
+      "field_compatibility_evidence": {
+        "industry_relative_valuation_score": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ],
+        "mdl250_malta_eq_score": [
+          {
+            "region": "ASI",
+            "universe": "MINVOL1M",
+            "delay": 1,
+            "evidence": "observed_field_response"
+          }
+        ]
+      },
+      "known_limitations": [
+        "Hypothesis has not been simulated; profitability is unproven.",
+        "Signal direction depends on exact field definition and sign.",
+        "Coverage, survivorship and universe effects must be tested in simulation.",
+        "Neutralization, decay and horizon proposals are starting points only.",
+        "Expressions are restricted to two or three distinct data fields by the configured Phase 2 rule."
+      ],
+      "research_priority": {
+        "score": 0.9316,
+        "label": "high",
+        "components": {
+          "relevance": 1.0,
+          "coverage": 0.9264,
+          "metadata_quality": 1.0,
+          "family_priority_base": 0.8
+        },
+        "score_semantics": "research_priority_metadata_not_alpha_performance",
+        "explanation": "Combines keyword relevance, data coverage, metadata completeness and a configured family research priority. Not a predicted alpha return."
+      },
+      "template": {
+        "name": "model_pair_composite",
+        "description": "Composite of two distinct predictive model score fields after smoothing and standardization.",
+        "expression_template": "group_neutralize(add(rank(ts_mean({field_a}, {d})), rank(ts_zscore({field_b}, {window}))), subindustry)",
+        "parameters": {
+          "d": 20,
+          "window": 252
+        },
+        "candidate_expression": "group_neutralize(add(rank(ts_mean(industry_relative_valuation_score, 20)), rank(ts_zscore(mdl250_malta_eq_score, 252))), subindustry)",
+        "expression_fingerprint": "59174f712a24a9f8c24f72c3297941c1fb56e7d9020796ec5db48971f24acd18"
+      },
+      "candidate_expression": "group_neutralize(add(rank(ts_mean(industry_relative_valuation_score, 20)), rank(ts_zscore(mdl250_malta_eq_score, 252))), subindustry)",
+      "status": "hypothesis",
+      "alpha_validation_status": "not_simulated",
+      "is_validated_alpha": false
+    }
+  ]
+}

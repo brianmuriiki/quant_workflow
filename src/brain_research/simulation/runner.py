@@ -92,26 +92,40 @@ def _job_summary(job):
     }
 
 
-def _preview(conn, policy, field_catalogue, operator_index, cap):
+def _preview(
+    conn,
+    policy,
+    field_catalogue,
+    operator_index,
+    cap,
+    regional_report=None,
+):
     jobs = list_jobs(conn, status="queued")
     paused = is_queue_paused(conn)
     usage = submission_usage(conn, policy)
     plans = []
 
+    batch_cap = min(
+        cap, policy.max_submissions_per_run, policy.max_submissions_per_batch
+    )
     for index, job in enumerate(jobs[:cap]):
         record = get_experiment(conn, job["experiment_id"])
         report = validate_candidate_for_simulation(
-            record, policy, field_catalogue, operator_index
+            record,
+            policy,
+            field_catalogue,
+            operator_index,
+            regional_report=regional_report,
         )
         reasons = []
         if paused:
             reasons.append("Simulation queue is paused.")
-        if index >= policy.max_submissions_per_run:
-            reasons.append("Per-run submission limit reached.")
-        if usage["active_jobs"] >= policy.max_concurrent_simulations:
+        if index >= batch_cap:
+            reasons.append("Per-batch submission limit reached.")
+        if usage["active_jobs"] + index >= policy.max_concurrent_simulations:
             reasons.append("Concurrent simulation limit reached.")
         if (
-            usage["submissions_today"]
+            usage["submissions_today"] + index
             >= policy.max_submissions_per_day
         ):
             reasons.append("Daily submission limit reached.")
@@ -179,9 +193,11 @@ def _mark_ambiguous(conn, job, exc, now):
         {
             "job_id": job["id"],
             "error": str(exc),
+            "submission_state": "SUBMISSION_UNKNOWN",
             "note": (
-                "POST result is ambiguous. Do not automatically resubmit; "
-                "verify acceptance with the platform first."
+                "POST result is ambiguous (SUBMISSION_UNKNOWN). Do not "
+                "automatically resubmit; verify acceptance with the "
+                "platform first."
             ),
         },
     )
@@ -348,6 +364,7 @@ def run_simulations(
     dry_run=False,
     max_submissions=None,
     confirm_live=False,
+    regional_report=None,
     now=None,
 ):
     """Preview (dry-run) or submit queued candidates conservatively.
@@ -369,9 +386,17 @@ def run_simulations(
                 "max_submissions must be non-negative."
             )
 
-    effective_cap = policy.max_submissions_per_run
+    effective_cap = min(
+        policy.max_submissions_per_run,
+        policy.max_submissions_per_batch,
+    )
     if max_submissions is not None:
         effective_cap = min(effective_cap, max_submissions)
+    cap_reason = (
+        "Per-batch submission limit reached."
+        if policy.max_submissions_per_batch <= policy.max_submissions_per_run
+        else "Per-run submission limit reached."
+    )
 
     if dry_run:
         return _preview(
@@ -380,6 +405,7 @@ def run_simulations(
             field_catalogue,
             operator_index,
             effective_cap,
+            regional_report=regional_report,
         )
 
     policy.require_live_submission_allowed()
@@ -415,7 +441,7 @@ def run_simulations(
     jobs = list_jobs(conn, status="queued")
     for job in jobs:
         if submitted_count >= effective_cap:
-            stopped_reason = "Per-run submission limit reached."
+            stopped_reason = cap_reason
             break
         if is_queue_paused(conn):
             stopped_reason = "Simulation queue is paused."
@@ -428,7 +454,11 @@ def run_simulations(
 
         record = get_experiment(conn, current["experiment_id"])
         report = validate_candidate_for_simulation(
-            record, policy, field_catalogue, operator_index
+            record,
+            policy,
+            field_catalogue,
+            operator_index,
+            regional_report=regional_report,
         )
         if not report["valid"]:
             messages = "; ".join(
@@ -453,6 +483,7 @@ def run_simulations(
                 conn,
                 policy,
                 run_submitted=submitted_count,
+                batch_submitted=submitted_count,
                 additional=1,
                 now=timestamp,
             )
@@ -474,7 +505,7 @@ def run_simulations(
         submitted_count += 1
 
     if stopped_reason is None and submitted_count >= effective_cap:
-        stopped_reason = "Per-run submission limit reached."
+        stopped_reason = cap_reason
 
     return {
         "mode": "live",

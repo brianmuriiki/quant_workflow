@@ -1,5 +1,13 @@
 # Project Audit — Phase 1 (2026-12-31)
 
+> **Phase 2 status note (2027-01-01):** This document is the historical Phase 1
+audit snapshot. Most limitations listed below were subsequently resolved in the
+Phase 2 multi-region extension: field and dataset ingestion both persist
+per-page atomically with cache reuse/status/resume, and `agents`/`synchronization`
+were extended with regional intelligence, strict 2/3-field generation, global
+4-concurrency enforcement, analytics/feedback/reporting, and mocked tests. See
+`docs/CHANGELOG.md` and `README.md` for current state.
+
 Scope: audit of `~/quantWorkflow/brain-research-phase1` before any code changes.
 Evidence: full file listing, module inspection, SQLite schema inspection, catalogue
 inspection, git status, and `PYTHONPATH=src python -m pytest tests/ -v` (63 passed).

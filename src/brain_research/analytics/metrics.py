@@ -380,3 +380,62 @@ def analyze_simulation_series(
             "No fabricated simulation results are included."
         ),
     }
+
+
+def summarize_by_dimension(records, dimension, metrics=("sharpe", "fitness")):
+    """Group supplied result records by a dimension with no imputation.
+
+    Missing or non-numeric metrics are excluded from averages and reported as
+    unavailable for that group. No values are fabricated.
+    """
+    if not isinstance(records, list):
+        raise ValueError("records must be a list.")
+    groups = {}
+    for record in records:
+        if not isinstance(record, dict):
+            continue
+        key = record.get(dimension)
+        key = "unknown" if key in (None, "") else str(key)
+        bucket = groups.setdefault(key, {
+            "count": 0,
+            "classification_counts": {},
+            "metric_values": {metric: [] for metric in metrics},
+            "missing_metric_counts": {},
+        })
+        bucket["count"] += 1
+        classification = str(record.get("classification") or "UNKNOWN")
+        bucket["classification_counts"][classification] = (
+            bucket["classification_counts"].get(classification, 0) + 1
+        )
+        record_metrics = record.get("metrics")
+        if isinstance(record_metrics, dict):
+            for metric in metrics:
+                value = record_metrics.get(metric)
+                if isinstance(value, (int, float)) and not isinstance(value, bool):
+                    if math.isfinite(float(value)):
+                        bucket["metric_values"][metric].append(float(value))
+        for missing in record.get("missing_metrics") or []:
+            bucket["missing_metric_counts"][missing] = (
+                bucket["missing_metric_counts"].get(missing, 0) + 1
+            )
+    result = {}
+    for key, bucket in sorted(groups.items()):
+        metric_summary = {}
+        for metric, values in bucket["metric_values"].items():
+            metric_summary[metric] = {
+                "count": len(values),
+                "mean": (sum(values) / len(values)) if values else None,
+                "min": min(values) if values else None,
+                "max": max(values) if values else None,
+            }
+        result[key] = {
+            "count": bucket["count"],
+            "classification_counts": dict(
+                sorted(bucket["classification_counts"].items())
+            ),
+            "metrics": metric_summary,
+            "missing_metric_counts": dict(
+                sorted(bucket["missing_metric_counts"].items())
+            ),
+        }
+    return result

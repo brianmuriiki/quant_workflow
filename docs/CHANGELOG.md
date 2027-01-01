@@ -141,3 +141,65 @@
 - No live BRAIN simulation call, alpha submission, or trading/deployment was
   performed. Simulation mode remains disabled/dry-run pending explicit user
   approval of proposed live config and first payload.
+
+## 2027-01-01 — Phase 2 multi-region automated research/simulation extension
+
+### Regional intelligence and sync
+- Added `regional_intelligence.py` with canonical region normalization
+  (`Twn` -> `TWN`, aliases, dedup), DRF-style `OPTIONS /simulations` parsing,
+  evidence aggregation, atomic save/load, bounded read-only 429/5xx retry,
+  universe probing, and evidence statuses `verified`, `metadata_only`,
+  `unchecked`, `unsupported`, `temporarily_unavailable`.
+- Added `scripts/regional_intelligence.py` and generated
+  `knowledge/platform/regional_intelligence.json` (12 requested regions:
+  CHN/ASI verified from recorded observations; 10 metadata_only; TWN
+  unchecked; 0 unsupported). Absence of evidence is never recorded as
+  unsupported.
+- Extended `synchronizer.py` to write evidence-based regional, region,
+  universe, delay, compatibility, and sync-status snapshots locally with zero
+  network calls, plus optional gated read-only OPTIONS discovery.
+- Added `synchronization/multi_region.py`: evidenced sync plans, bounded
+  metadata/dataset/field sync, interruption-safe page accounting, sync stop
+  reasons, and full read-only orchestration (`scripts/sync_platform.py
+  --full-sync`). Local sync confirmed 1,058 fields, 75 datasets, 103
+  operators, 17 categories.
+- Extended dataset ingestion with per-page atomic persistence, cache reuse,
+  bounded API pages, continuation, and 429 progress preservation.
+
+### Strict generation and simulation guards
+- Added 2/3-field operator-verified templates and rewrote hypothesis
+  generation to use exactly 2 or 3 distinct fields, unique expressions and
+  unique field sets, with explicit skip reasons when verified fields are
+  insufficient.
+- Validator now reports `distinct_field_count`, `field_count_rule`,
+  `field_count_compliant`, and rejects 1-field or 4+-field expressions under
+  `2_or_3` (duplicate references count once). Legacy default remains
+  unrestricted for archived expressions.
+- Alpha preparation supports strict field-count and verified-compatibility
+  validation; generated strict artifacts (`chn_top2000u_strict_hypotheses.json`,
+  `asi_minvol1m_strict_hypotheses.json`) without overwriting historical files.
+- Policy supports `max_submissions_per_batch`, `require_verified_fields`,
+  `require_compatible_configuration`, `prevent_duplicate_active_jobs`,
+  `require_two_or_three_fields`, `use_submission_unknown_state`; config
+  defaults remain disabled/dry-run with max concurrency 4 and caps 5/5/20.
+- Queue enforces strict field rule, verified field evidence, verified
+  regional configuration, duplicate active prevention, and batch limits.
+  Runner enforces global 4-concurrency/batch limits and records
+  `SUBMISSION_UNKNOWN` evidence on ambiguous POST results while preserving
+  DB `ambiguous` status and never auto-resubmitting.
+
+### Analytics, reporting, tests, docs
+- Added dimension grouping (`summarize_by_dimension`), feedback by
+  region/universe/configuration, `concurrency_evidence()`, and Markdown
+  reports for regional intelligence, sync status, field-rule compliance, and
+  concurrency evidence. Updated `scripts/simulation_report.py` and
+  `scripts/generate_reports.py`.
+- Added `tests/test_phase2_multi_region.py` (19 mocked/local tests covering
+  regional parsing/evidence/retries, sync stop-on-429, dataset page
+  persistence, strict generation/alpha/queue rejection, verified compatibility,
+  global 4-concurrency, batch limits, ambiguous/`SUBMISSION_UNKNOWN`,
+  analytics/feedback/reporting, full sync orchestration). Full suite: **214
+  passed**, no live BRAIN calls.
+- Reconciled `README.md`, `howtouse.md`, and `docs/` with current
+  disabled/dry-run config, strict 2/3 fields, 4 concurrency, regional
+  evidence states, and preserved historical ledger/backups.

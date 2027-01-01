@@ -73,11 +73,19 @@ class SimulationPolicy:
     enabled: bool = False
     dry_run: bool = True
     max_submissions_per_run: int = 3
+    max_submissions_per_batch: int = 5
     max_submissions_per_day: int = 20
     max_concurrent_simulations: int = 1
     require_validated_expression: bool = True
     require_compatible_fields: bool = True
+    require_verified_fields: bool = False
+    require_compatible_configuration: bool = False
     require_unique_fingerprint: bool = True
+    prevent_duplicate_active_jobs: bool = True
+    # Legacy direct-construction default is False so existing archives remain
+    # inspectable; policy_from_config defaults this to True for Phase 2.
+    require_two_or_three_fields: bool = False
+    use_submission_unknown_state: bool = False
     allow_automatic_submission: bool = False
     allow_alpha_submission: bool = False
     allow_live_trading: bool = False
@@ -120,6 +128,10 @@ class SimulationPolicy:
             raise SimulationPolicyError(
                 "max_submissions_per_run must be positive."
             )
+        if self.max_submissions_per_batch <= 0:
+            raise SimulationPolicyError(
+                "max_submissions_per_batch must be positive."
+            )
         if self.max_concurrent_simulations <= 0:
             raise SimulationPolicyError(
                 "max_concurrent_simulations must be positive."
@@ -152,29 +164,63 @@ def policy_from_config(config):
             "and must be false."
         )
 
+    batch_limit = _as_int(
+        raw.get("max_submissions_per_batch", raw.get("max_submissions_per_run", legacy_run)),
+        5,
+    )
+    run_limit = _as_int(
+        raw.get("max_submissions_per_run", raw.get("max_submissions_per_batch", legacy_run)),
+        batch_limit,
+    )
+    compatible_fields = _as_bool(
+        raw.get(
+            "require_compatible_fields",
+            raw.get("require_verified_fields"),
+        ),
+        True,
+    )
+    verified_fields = _as_bool(
+        raw.get("require_verified_fields", compatible_fields), True
+    )
+    compatible_configuration = _as_bool(
+        raw.get(
+            "require_compatible_configuration",
+            compatible_fields or verified_fields,
+        ),
+        True,
+    )
+
     policy = SimulationPolicy(
         enabled=_as_bool(raw.get("enabled"), False),
         dry_run=_as_bool(raw.get("dry_run"), True),
-        max_submissions_per_run=_as_int(
-            raw.get("max_submissions_per_run", legacy_run), 3
-        ),
+        max_submissions_per_run=run_limit,
+        max_submissions_per_batch=batch_limit,
         max_submissions_per_day=_as_int(
             raw.get("max_submissions_per_day", legacy_day), 20
         ),
         max_concurrent_simulations=_as_int(
-            raw.get("max_concurrent_simulations", legacy_concurrent), 1
+            raw.get("max_concurrent_simulations", legacy_concurrent), 4
         ),
         require_validated_expression=_as_bool(
             raw.get("require_validated_expression", raw.get("require_validation")),
             True,
         ),
-        require_compatible_fields=_as_bool(
-            raw.get("require_compatible_fields"), True
-        ),
+        require_compatible_fields=compatible_fields,
+        require_verified_fields=verified_fields,
+        require_compatible_configuration=compatible_configuration,
         require_unique_fingerprint=_as_bool(
             raw.get("require_unique_fingerprint",
                     raw.get("block_exact_duplicates")),
             True,
+        ),
+        prevent_duplicate_active_jobs=_as_bool(
+            raw.get("prevent_duplicate_active_jobs"), True
+        ),
+        require_two_or_three_fields=_as_bool(
+            raw.get("require_two_or_three_fields"), True
+        ),
+        use_submission_unknown_state=_as_bool(
+            raw.get("use_submission_unknown_state"), True
         ),
         allow_automatic_submission=_as_bool(
             raw.get("allow_automatic_submission"), False

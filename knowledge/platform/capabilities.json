@@ -1,11 +1,48 @@
 {
-  "last_sync": "2026-12-31T14:11:25.177391+00:00",
+  "last_sync": "2027-01-01T03:45:19.190287+00:00",
   "network_discovery_enabled": false,
+  "network_requests": 0,
   "simulation_submission_enabled": false,
   "regions": [
     "CHN",
-    "ASI"
+    "ASI",
+    "USA",
+    "GLB",
+    "GBR",
+    "EUR",
+    "TWN",
+    "AMR",
+    "HKG",
+    "DEU",
+    "IND",
+    "ALL"
   ],
-  "observed_delay": 1,
-  "complete_catalogue": false
+  "verified_regions": [
+    "ASI",
+    "CHN"
+  ],
+  "region_statuses": {
+    "CHN": "verified",
+    "ASI": "verified",
+    "USA": "metadata_only",
+    "GLB": "metadata_only",
+    "GBR": "metadata_only",
+    "EUR": "metadata_only",
+    "TWN": "unchecked",
+    "AMR": "metadata_only",
+    "HKG": "metadata_only",
+    "DEU": "metadata_only",
+    "IND": "metadata_only",
+    "ALL": "metadata_only"
+  },
+  "observed_delay": [
+    1
+  ],
+  "complete_catalogue": false,
+  "catalogues": {
+    "field_count": 1058,
+    "dataset_count": 75,
+    "operator_count": 103,
+    "category_count": 17
+  }
 }

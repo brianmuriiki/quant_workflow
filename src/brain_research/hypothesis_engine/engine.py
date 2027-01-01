@@ -19,6 +19,7 @@ from brain_research.expression_intelligence.templates import (
     FAMILY_TEMPLATES,
     available_templates,
     render_template,
+    select_template,
 )
 from brain_research.expression_intelligence.validator import (
     expression_fingerprint,
@@ -475,25 +476,104 @@ def _priority(field_candidates, family):
     }
 
 
+def _candidate_item(field, relevance=0.5, keyword_hits=None):
+    coverage = _coverage_score(field)
+    metadata = _metadata_score(field)
+    return {
+        "field": field,
+        "relevance": relevance,
+        "coverage": coverage,
+        "metadata": metadata,
+        "score": 0.6 * coverage + 0.4 * metadata,
+        "keyword_hits": list(keyword_hits or []),
+    }
+
+
+def _supplement_same_category(primary, compatible_fields):
+    """Pick a second verified field from the same category when possible.
+
+    This keeps two-field expressions economically interpretable when only one
+    field matches family keywords. Different datasets are preferred to reduce
+    redundancy.
+    """
+    primary_field = primary["field"]
+    category = str(primary_field.get("category") or "").lower()
+    dataset_id = str(primary_field.get("dataset_id") or "")
+    pool = []
+    for field in compatible_fields:
+        if field.get("id") == primary_field.get("id"):
+            continue
+        if category and str(field.get("category") or "").lower() != category:
+            continue
+        pool.append(_candidate_item(
+            field,
+            relevance=0.45,
+            keyword_hits=["same_category_compatibility_supplement"],
+        ))
+    pool.sort(
+        key=lambda item: (
+            str(item["field"].get("dataset_id") or "") == dataset_id,
+            -item["score"],
+            str(item["field"].get("id")),
+        )
+    )
+    return pool[0] if pool else None
+
+
+def _render_multi_field_template(template, field_ids, params):
+    return render_template(
+        template,
+        field_a=field_ids[0] if len(field_ids) > 0 else None,
+        field_b=field_ids[1] if len(field_ids) > 1 else None,
+        field_c=field_ids[2] if len(field_ids) > 2 else None,
+        **params,
+    )
+
+
 def generate_hypotheses(
     field_catalogue,
     operator_index,
     region="CHN",
     universe="TOP2000U",
     delay=1,
-    max_fields_per_hypothesis=2,
+    max_fields_per_hypothesis=3,
     expression_params=None,
+    min_distinct_fields=2,
+    max_distinct_fields=3,
 ):
-    """Generate traceable hypotheses for all families with available data."""
+    """Generate traceable, diversified multi-field hypotheses.
+
+    Phase 2 requires every candidate expression to use exactly two or three
+    distinct data fields (duplicate references count once). Expressions with
+    fewer or more distinct fields are rejected, and duplicate expression
+    fingerprints / field sets are not emitted twice.
+    """
+    if min_distinct_fields < 2 or max_distinct_fields < min_distinct_fields:
+        raise ValueError(
+            "Strict generation requires min_distinct_fields >= 2 and "
+            "max_distinct_fields >= min_distinct_fields."
+        )
+    max_fields_per_hypothesis = max(
+        min_distinct_fields,
+        min(int(max_fields_per_hypothesis), int(max_distinct_fields)),
+    )
+
     params = dict(DEFAULT_EXPRESSION_PARAMS)
     if expression_params:
         params.update(expression_params)
 
     fields = field_catalogue.get("fields", [])
     operator_names = operator_index.names()
+    compatible_fields = [
+        field for field in fields
+        if isinstance(field, dict)
+        and field_matches_profile(field, region, universe, delay)
+    ]
 
     hypotheses = []
     family_status = []
+    seen_expression_fingerprints = set()
+    seen_field_sets = set()
 
     for family in HYPOTHESIS_FAMILIES:
         family_key = family["key"]
@@ -514,54 +594,51 @@ def generate_hypotheses(
             })
             continue
 
+        selected = []
+        target_count = min_distinct_fields
+        available_counts = sorted({
+            int(template.get("field_count", 2))
+            for template in templates
+        })
+
         if family_key == "cross_category":
-            selected = []
-            used_categories = set()
-
-            # Pick the strongest distinct-category fields with verified
-            # profile compatibility. Prefer highest metadata score.
-            candidates = []
-
-            for field in fields:
-                if not field_matches_profile(
-                    field, region, universe, delay
-                ):
-                    continue
-                candidates.append({
-                    "field": field,
-                    "score": 0.6 * _coverage_score(field)
-                    + 0.4 * _metadata_score(field),
-                    "relevance": 0.5,
-                    "coverage": _coverage_score(field),
-                    "metadata": _metadata_score(field),
-                    "keyword_hits": ["cross_category_pair"],
-                })
-
+            candidates = [
+                _candidate_item(field, keyword_hits=["cross_category"])
+                for field in compatible_fields
+            ]
             candidates.sort(
                 key=lambda item: (
                     -item["score"],
                     str(item["field"].get("id")),
                 )
             )
-
+            preferred = min(
+                max_distinct_fields,
+                max(available_counts) if available_counts else 2,
+            )
+            if preferred < min_distinct_fields:
+                family_status.append({
+                    "family_code": family["code"],
+                    "family_key": family_key,
+                    "label": family["label"],
+                    "status": "skipped",
+                    "reason": "no_template_matching_field_count_rule",
+                    "candidate_field_count": 0,
+                    "hypothesis_ids": [],
+                })
+                continue
+            used_categories = set()
             for candidate in candidates:
                 category = str(
                     candidate["field"].get("category") or ""
                 ).lower()
-
-                if not category:
+                if not category or category in used_categories:
                     continue
-
-                if category in used_categories:
-                    continue
-
                 selected.append(candidate)
                 used_categories.add(category)
-
-                if len(selected) >= 2:
+                if len(selected) >= preferred:
                     break
-
-            if len(selected) < 2:
+            if len(selected) < min_distinct_fields:
                 family_status.append({
                     "family_code": family["code"],
                     "family_key": family_key,
@@ -574,15 +651,7 @@ def generate_hypotheses(
                     "hypothesis_ids": [],
                 })
                 continue
-
-            field_ids = [item["field"]["id"] for item in selected]
-            template = templates[0]
-            expression = render_template(
-                template,
-                field_a=field_ids[0],
-                field_b=field_ids[1],
-                **params,
-            )
+            target_count = len(selected)
         else:
             candidates = _candidate_fields(
                 fields,
@@ -591,7 +660,6 @@ def generate_hypotheses(
                 universe,
                 delay,
             )
-
             if not candidates:
                 family_status.append({
                     "family_code": family["code"],
@@ -603,19 +671,96 @@ def generate_hypotheses(
                     "hypothesis_ids": [],
                 })
                 continue
+            selected = candidates[:min_distinct_fields]
+            if len(selected) < min_distinct_fields:
+                supplement = _supplement_same_category(
+                    selected[0], compatible_fields
+                )
+                if supplement is not None:
+                    selected.append(supplement)
+            if len(selected) < min_distinct_fields:
+                family_status.append({
+                    "family_code": family["code"],
+                    "family_key": family_key,
+                    "label": family["label"],
+                    "status": "skipped",
+                    "reason": (
+                        "insufficient_distinct_verified_fields_for_"
+                        "strict_2_or_3_rule"
+                    ),
+                    "candidate_field_count": len(selected),
+                    "hypothesis_ids": [],
+                })
+                continue
+            # Avoid near-identical candidates: if the top field set was
+            # already used by another family, try an alternative pairing
+            # from the verified candidate pool before skipping.
+            if min_distinct_fields == 2:
+                chosen_pair = selected[:2]
+                alternative = None
+                for index, primary in enumerate(candidates):
+                    for other in candidates[index + 1:]:
+                        pair = (primary, other)
+                        if {pair[0]["field"].get("id"),
+                                pair[1]["field"].get("id")} != {
+                            chosen_pair[0]["field"].get("id"),
+                            chosen_pair[1]["field"].get("id")
+                        }:
+                            alternative = list(pair)
+                            break
+                    if alternative:
+                        break
+                if alternative and tuple(sorted(
+                    item["field"].get("id") for item in selected
+                )) in seen_field_sets:
+                    selected = alternative
+            # Use a template matching the selected count (2 or 3 fields).
+            if len(selected) not in available_counts:
+                # Try extending to a supported three-field template when
+                # available and enough distinct candidates exist.
+                fallback = None
+                if 2 in available_counts:
+                    selected = selected[:2]
+                    fallback = 2
+                if fallback is None:
+                    family_status.append({
+                        "family_code": family["code"],
+                        "family_key": family_key,
+                        "label": family["label"],
+                        "status": "skipped",
+                        "reason": "no_template_matching_field_count_rule",
+                        "candidate_field_count": len(selected),
+                        "hypothesis_ids": [],
+                    })
+                    continue
+            target_count = len(selected)
 
-            selected = candidates[:max_fields_per_hypothesis]
-            # One primary field drives the template; additional selected
-            # fields are recorded as research context only.
-            primary = selected[0]
-            field_ids = [primary["field"]["id"]]
-            template = templates[0]
-            expression = render_template(
-                template, field=field_ids[0], **params
-            )
+        field_ids = []
+        for item in selected:
+            field_id = item["field"].get("id")
+            if field_id and field_id not in field_ids:
+                field_ids.append(field_id)
+        if not (min_distinct_fields <= len(field_ids) <= max_distinct_fields):
+            family_status.append({
+                "family_code": family["code"],
+                "family_key": family_key,
+                "label": family["label"],
+                "status": "skipped",
+                "reason": "strict_field_count_rule_not_satisfied",
+                "candidate_field_count": len(field_ids),
+                "hypothesis_ids": [],
+            })
+            continue
 
+        template = select_template(templates, len(field_ids))
+        expression = _render_multi_field_template(
+            template, field_ids, params
+        )
         validation = validate_expression(
-            expression, field_catalogue, operator_index
+            expression,
+            field_catalogue,
+            operator_index,
+            field_count_rule=(min_distinct_fields, max_distinct_fields),
         )
 
         if not validation["valid"]:
@@ -626,14 +771,32 @@ def generate_hypotheses(
                 "status": "skipped",
                 "reason": "template_validation_failed",
                 "errors": validation["errors"],
-                "candidate_field_count": len(selected),
+                "candidate_field_count": len(field_ids),
                 "hypothesis_ids": [],
             })
             continue
 
-        all_selected_fields = [
-            item["field"] for item in selected
-        ]
+        distinct_used = sorted(validation["fields"])
+        field_set_key = tuple(distinct_used)
+        expression_key = validation["fingerprint"]
+        if (
+            expression_key in seen_expression_fingerprints
+            or field_set_key in seen_field_sets
+        ):
+            family_status.append({
+                "family_code": family["code"],
+                "family_key": family_key,
+                "label": family["label"],
+                "status": "skipped",
+                "reason": "duplicate_expression_or_field_set",
+                "candidate_field_count": len(field_ids),
+                "hypothesis_ids": [],
+            })
+            continue
+        seen_expression_fingerprints.add(expression_key)
+        seen_field_sets.add(field_set_key)
+
+        all_selected_fields = [item["field"] for item in selected]
         dataset_ids = sorted({
             str(field.get("dataset_id"))
             for field in all_selected_fields
@@ -645,7 +808,6 @@ def generate_hypotheses(
             )
             for field in all_selected_fields
         }
-
         hypothesis_id = _hypothesis_id(
             family["code"], family_key, field_ids
         )
@@ -660,10 +822,7 @@ def generate_hypotheses(
             ),
             "economic_rationale": family["rationale"],
             "required_fields": field_ids,
-            "context_fields": [
-                field["id"]
-                for field in all_selected_fields[1:]
-            ],
+            "context_fields": [],
             "required_field_details": [
                 {
                     "id": field.get("id"),
@@ -707,6 +866,9 @@ def generate_hypotheses(
             "region": region,
             "universe": universe,
             "delay": delay,
+            "distinct_field_count": len(distinct_used),
+            "field_count_rule": [min_distinct_fields, max_distinct_fields],
+            "field_count_compliant": True,
             "field_compatibility_evidence": field_evidence,
             "known_limitations": [
                 "Hypothesis has not been simulated; profitability is unproven.",
@@ -715,8 +877,8 @@ def generate_hypotheses(
                 "in simulation.",
                 "Neutralization, decay and horizon proposals are starting "
                 "points only.",
-                "Cross-category hypothesis requires fields from distinct "
-                "ingested categories.",
+                "Expressions are restricted to two or three distinct data "
+                "fields by the configured Phase 2 rule.",
             ],
             "research_priority": _priority(selected, family),
             "template": {
@@ -725,9 +887,7 @@ def generate_hypotheses(
                 "expression_template": template["expression_template"],
                 "parameters": dict(params),
                 "candidate_expression": expression,
-                "expression_fingerprint": expression_fingerprint(
-                    expression
-                ),
+                "expression_fingerprint": validation["fingerprint"],
             },
             "candidate_expression": expression,
             "status": "hypothesis",
@@ -742,17 +902,24 @@ def generate_hypotheses(
             "label": family["label"],
             "status": "generated",
             "reason": None,
-            "candidate_field_count": len(selected),
+            "candidate_field_count": len(field_ids),
+            "distinct_field_count": len(distinct_used),
             "hypothesis_ids": [hypothesis_id],
         })
 
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_at": _utc_now(),
         "profile": {
             "region": region,
             "universe": universe,
             "delay": delay,
+        },
+        "field_rule": {
+            "min_distinct_fields": min_distinct_fields,
+            "max_distinct_fields": max_distinct_fields,
+            "duplicate_references_count_once": True,
+            "forbid_duplicate_field_sets": True,
         },
         "source_catalogues": {
             "field_catalogue_field_count": len(fields),

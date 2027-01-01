@@ -2,19 +2,28 @@
 
 ## Status
 
-Implemented and covered by mocked tests only. **No live BRAIN simulation
-submission has been made.** Configuration remains:
+Implemented and covered by mocked tests; the Phase 2 multi-region work made
+**no live BRAIN API calls**. Configuration remains disabled/dry-run:
 
 - `simulation_policy.enabled: false`
 - `simulation_policy.dry_run: true`
 - `simulation_policy.allow_automatic_submission: false`
 - `simulation_policy.allow_alpha_submission: false`
 - `simulation_policy.allow_live_trading: false`
+- `simulation_policy.max_concurrent_simulations: 4`
+- `simulation_policy.max_submissions_per_batch: 5`
+- `simulation_policy.max_submissions_per_run: 5`
+- `simulation_policy.max_submissions_per_day: 20`
+- `require_two_or_three_fields: true`, `require_verified_fields: true`,
+  `require_compatible_configuration: true`,
+  `prevent_duplicate_active_jobs: true`, `use_submission_unknown_state: true`
 
-Local preparation is complete: experiment `#8` is queued locally (job `1`,
-status `queued`, no network call) and carries the `OP` tag. The pre-Phase-2
-ledger backup is preserved at
-`experiments/brain_research.db.pre_phase2.bak`.
+The ledger preserves earlier recorded history: 13 experiments and 6
+simulation jobs/results (including the earlier 5 ASI MINVOL1M live
+simulations and experiment `#8`). Those historical jobs are `completed` and
+their results are immutable. Pre-Phase-2 and earlier backups are preserved
+at `experiments/brain_research.db.pre_phase2.bak` and
+`experiments/brain_research.db.pre_asi_run.bak`.
 
 ## Verified BRAIN protocol
 
@@ -69,10 +78,10 @@ simulations and non-`FASTEXPR` languages are not supported.
 | Module | Responsibility |
 |---|---|
 | `simulation/exceptions.py` | Explicit exception types (disabled, dry-run, confirmation, limits, 429, auth, ambiguous submission, polling/network, malformed response, timeout) |
-| `simulation/policy.py` | Loads/validates `simulation_policy`; legacy key compatibility; research filter targets |
+| `simulation/policy.py` | Loads/validates `simulation_policy` (batch/run/day/concurrency, strict 2/3 fields, verified fields/configuration, duplicate-active guards); legacy key compatibility; research filter targets |
 | `brain_api.py` | `BrainSimulationAdapter`: payload validation, `POST /simulations`, `GET /simulations/<id>`, `GET /alphas/<id>` |
-| `simulation/queue.py` | Candidate re-validation, field compatibility, fingerprint uniqueness, local queue persistence, daily/concurrency/run limit accounting, pause/resume |
-| `simulation/runner.py` | Dry-run preview; guarded live submission; never retries ambiguous POST; stops on limits/auth/429/unexpected errors |
+| `simulation/queue.py` | Candidate re-validation, distinct-field-count rule, verified field/configuration evidence, fingerprint uniqueness, duplicate active prevention, local queue persistence, batch/run/daily/concurrency limit accounting, `concurrency_evidence()`, pause/resume |
+| `simulation/runner.py` | Dry-run preview; guarded live submission; enforces batch/run/daily/concurrency limits; never retries ambiguous POST; records `SUBMISSION_UNKNOWN` evidence for ambiguous outcomes; stops on limits/auth/429/unexpected errors |
 | `simulation/monitor.py` | Conservative polling honoring `Retry-After`/timeouts; terminal failure handling; alpha detail fetch; result ingestion |
 | `simulation/results.py` | Immutable result storage, metric extraction, missing-metric reporting, performance classification |
 | `simulation/feedback.py` | Evidence-linked research feedback derived only from stored results |
@@ -89,15 +98,24 @@ Before a candidate can enter or leave the queue, the engine verifies:
 1. Experiment exists and is in a validated lifecycle state with
    `validation_status == "valid"`.
 2. Expression parses and validates against the local field/operator
-   catalogues (unknown fields/operators never pass).
-3. Field compatibility evidence exists for the candidate's
-   region/universe/delay when `require_compatible_fields` is true.
-4. Stored simulation fingerprint matches expression + settings.
-5. Payload matches the verified `REGULAR` protocol shape.
-6. Candidate fingerprint is not already queued/submitted, and the experiment
-   is not already submitted (`alpha_id` or submitted simulation status).
-7. Submission limits hold: per-run cap, daily cap (UTC date), concurrency cap.
-8. Queue is not paused.
+   catalogues (unknown fields/operators never pass). With Phase 2 policy it
+   must also use exactly 2 or 3 distinct data fields; duplicate references
+   count once and 1-field/4+-field expressions are rejected.
+3. Field compatibility evidence exists for the candidate's exact
+   region/universe/delay when `require_compatible_fields` is true, and
+   placeholder/metadata-only labels are rejected when
+   `require_verified_fields` is true.
+4. The region/universe/delay configuration has explicit verified evidence
+   in regional intelligence when `require_compatible_configuration` is true.
+5. Stored simulation fingerprint matches expression + settings.
+6. Payload matches the verified `REGULAR` protocol shape.
+7. Candidate fingerprint is not already queued/submitted (duplicate active
+   jobs are rejected), and the experiment is not already submitted (`alpha_id`
+   or submitted simulation status).
+8. Submission limits hold: per-batch cap, per-run cap, daily cap (UTC date),
+   and global concurrency cap (default 4). Active statuses are `submitting`,
+   `submitted`, `running`, `ambiguous`.
+9. Queue is not paused.
 
 Two candidate classes are never auto-submitted: `ambiguous` jobs require
 human verification against the platform; `failed`/`completed` jobs are not
@@ -132,6 +150,22 @@ Classification labels:
 
 Targets come from `config/research.yaml` `targets` and are research filters,
 not universal platform submission rules.
+
+## Phase 2 multi-region concurrency and evidence additions
+
+- `max_concurrent_simulations: 4` in config is the global cap counted from
+  SQLite active jobs; `check_submission_limits` rejects the 5th concurrent
+  submission even across multiple runs.
+- `max_submissions_per_batch` is enforced alongside per-run and UTC-day caps;
+  `--max-submissions` can only lower the effective run/batch cap.
+- `queue.concurrency_evidence()` reports configured caps, active jobs,
+  remaining capacity, and limit status for local evidence reports.
+- Ambiguous POST outcomes keep DB status `ambiguous` and add
+  `submission_state: SUBMISSION_UNKNOWN` to the
+  `simulation_submission_ambiguous` event; jobs remain non-resubmittable.
+- Reports include regional intelligence, sync status, field-rule compliance,
+  and concurrency evidence (`scripts/simulation_report.py`,
+  `scripts/generate_reports.py`).
 
 ## Ledger additions
 

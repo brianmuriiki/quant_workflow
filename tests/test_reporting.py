@@ -199,7 +199,7 @@ def test_generate_all_reports_writes_files_with_ledger(tmp_path):
         db_path=db_path,
     )
 
-    assert len(written) == 8
+    assert len(written) == 9
     assert all(Path(path).exists() for path in written)
     assert not list(reports_dir.glob("*.tmp"))
     summary = (reports_dir / "experiment_summary_report.md").read_text()

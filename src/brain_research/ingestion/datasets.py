@@ -199,103 +199,230 @@ def ingest_datasets(
     refresh=False,
     catalogue_path=DATASET_CATALOGUE_PATH,
 ):
-    """
-    Ingest dataset pages into the local catalogue.
+    """Ingest dataset pages interruption-safely into the local catalogue.
 
-    max_pages defaults to 1 for conservative initial ingestion.
+    Each successfully retrieved page is merged and persisted immediately so
+    HTTP 429, network failures or process interruption preserve prior
+    progress. ``max_pages`` bounds new API pages per invocation; cached pages
+    can still be consumed without network calls.
     """
-
     if limit < 1 or max_pages < 1:
         raise ValueError("limit and max_pages must be positive.")
 
-    records = []
-    total_count = None
-    pages_processed = 0
-    offsets = []
+    catalogue_path = Path(catalogue_path)
+    try:
+        catalogue = load_catalogue(catalogue_path)
+    except (OSError, json.JSONDecodeError) as exc:
+        raise DatasetIngestionError(
+            f"Cannot read dataset catalogue: {catalogue_path}"
+        ) from exc
 
-    for page_number in range(max_pages):
-        offset = page_number * limit
-
-        payload = fetch_dataset_page(
-            session=session,
-            base_url=base_url,
-            region=region,
-            universe=universe,
-            delay=delay,
-            limit=limit,
-            offset=offset,
-            refresh=refresh,
-        )
-
-        page_records = payload["results"]
-
-        if total_count is None:
-            total_count = payload["count"]
-        elif payload["count"] != total_count:
-            raise DatasetIngestionError(
-                "Dataset count changed during pagination. "
-                "Stopping to avoid an inconsistent catalogue."
-            )
-
-        records.extend(page_records)
-        offsets.append(offset)
-        pages_processed += 1
-
-        if not page_records:
-            break
-
-        if len(records) >= total_count:
-            break
-
-        if len(page_records) < limit:
-            break
+    if catalogue is None:
+        catalogue = {
+            "schema_version": 2,
+            "record_count": 0,
+            "complete_field_catalogue": False,
+            "datasets": [],
+            "ingestion_history": [],
+            "ingestion_state": {},
+        }
+    catalogue.setdefault("datasets", [])
+    catalogue.setdefault("ingestion_history", [])
+    catalogue.setdefault("ingestion_state", {})
 
     configuration = {
         "region": region,
         "universe": universe,
         "delay": delay,
     }
-
-    incoming = build_catalogue(
-        {"count": len(records), "results": records},
-        region,
-        universe,
-        delay,
-    )
-
-    existing = load_catalogue(catalogue_path)
-
-    if existing:
-        catalogue = merge_catalogues(existing, incoming)
-    else:
-        catalogue = incoming
-
-    collected = len(records)
-    complete = (
-        total_count is not None
-        and collected >= total_count
-    )
-
-    catalogue["last_ingestion"] = {
-        "timestamp": utc_now(),
+    key = configuration_key(region, universe, delay)
+    started = utc_now()
+    run = {
+        "run_id": f"{key}:datasets:{started}",
+        "timestamp": started,
+        "started_at": started,
+        "updated_at": started,
+        "finished_at": None,
         "configuration": configuration,
-        "pages_processed": pages_processed,
-        "offsets": offsets,
         "page_size": limit,
-        "reported_total": total_count,
-        "records_collected": collected,
-        "configuration_complete": complete,
         "source": "BRAIN /data-sets",
+        "status": "in_progress",
+        "reported_total": None,
+        "pages_processed": 0,
+        "api_pages": 0,
+        "cached_pages": 0,
+        "offsets": [],
+        "api_offsets": [],
+        "cached_offsets": [],
+        "records_collected": 0,
+        "records_new": 0,
+        "configuration_complete": False,
+        "complete": False,
+        "completion_reason": None,
+        "error": None,
+        "catalogue_dataset_count": len(catalogue.get("datasets", [])),
     }
+    catalogue["ingestion_history"].append(run)
 
-    save_catalogue(catalogue, catalogue_path)
+    def persist():
+        catalogue["record_count"] = len(catalogue.get("datasets", []))
+        run["catalogue_dataset_count"] = catalogue["record_count"]
+        run["updated_at"] = utc_now()
+        catalogue["ingestion_state"][key] = {
+            "configuration": dict(configuration),
+            "last_run_id": run["run_id"],
+            "status": run["status"],
+            "reported_total": run["reported_total"],
+            "configuration_complete": run["configuration_complete"],
+            "last_updated": run["updated_at"],
+        }
+        catalogue["last_ingestion"] = {
+            "timestamp": run["started_at"],
+            "configuration": configuration,
+            "pages_processed": run["pages_processed"],
+            "offsets": run["offsets"],
+            "page_size": limit,
+            "reported_total": run["reported_total"],
+            "records_collected": run["records_collected"],
+            "configuration_complete": run["configuration_complete"],
+            "source": "BRAIN /data-sets",
+        }
+        save_catalogue(catalogue, catalogue_path)
+
+    def finalize(status, *, complete=False, reason=None, error=None):
+        run["status"] = status
+        run["complete"] = complete
+        run["configuration_complete"] = complete
+        run["completion_reason"] = reason
+        run["error"] = error
+        run["finished_at"] = utc_now()
+        persist()
+
+    persist()
+
+    total_count = None
+    offset = 0
+    status = "partial"
+    complete = False
+    reason = "batch_limit_reached"
+
+    while True:
+        cache_path = raw_cache_path(region, universe, delay, offset)
+        source = None
+        if not refresh and cache_path.exists():
+            try:
+                payload = validate_payload(load_raw_response(cache_path))
+            except DatasetIngestionError as exc:
+                finalize("failed", reason="malformed_cache", error=str(exc))
+                raise
+            source = "cache"
+            run["cached_pages"] += 1
+        else:
+            if run["api_pages"] >= max_pages:
+                break
+            try:
+                payload = fetch_dataset_page(
+                    session=session,
+                    base_url=base_url,
+                    region=region,
+                    universe=universe,
+                    delay=delay,
+                    limit=limit,
+                    offset=offset,
+                    refresh=refresh,
+                )
+            except DatasetRateLimitError as exc:
+                finalize("rate_limited", reason="http_429", error=str(exc))
+                raise
+            except DatasetIngestionError as exc:
+                finalize(
+                    "failed",
+                    reason="request_or_payload_error",
+                    error=str(exc),
+                )
+                raise
+            source = "api"
+            run["api_pages"] += 1
+
+        page_records = payload["results"]
+        count = payload["count"]
+        if total_count is None:
+            total_count = count
+            run["reported_total"] = count
+        elif count != total_count:
+            message = (
+                "Dataset count changed during pagination: "
+                f"{total_count} -> {count}. Stopping to avoid an "
+                "inconsistent catalogue."
+            )
+            finalize("failed", reason="total_changed", error=message)
+            raise DatasetIngestionError(message)
+
+        existing_ids = {
+            str(dataset.get("id"))
+            for dataset in catalogue.get("datasets", [])
+        }
+        incoming = build_catalogue(
+            {"count": count, "results": page_records},
+            region,
+            universe,
+            delay,
+        )
+        base = {
+            key_name: value
+            for key_name, value in catalogue.items()
+            if key_name not in ("schema_version", "record_count",
+                                "complete_field_catalogue", "datasets")
+        }
+        merged = merge_catalogues(catalogue, incoming)
+        merged.update(base)
+        merged["record_count"] = len(merged.get("datasets", []))
+        catalogue = merged
+        run = catalogue["ingestion_history"][-1]
+
+        run["pages_processed"] += 1
+        run["records_collected"] += len(page_records)
+        run["records_new"] += sum(
+            1 for dataset in incoming["datasets"]
+            if str(dataset.get("id")) not in existing_ids
+        )
+        run["offsets"].append(offset)
+        if source == "api":
+            run["api_offsets"].append(offset)
+        else:
+            run["cached_offsets"].append(offset)
+        run["reported_total"] = total_count
+        persist()
+
+        page_len = len(page_records)
+        if total_count == 0:
+            status, complete, reason = "completed", True, "reported_total_zero"
+            break
+        if page_len == 0:
+            if offset >= total_count:
+                status, complete, reason = "completed", True, "end_of_pagination"
+            else:
+                reason = "empty_page_before_reported_total"
+            break
+        if offset + page_len >= total_count:
+            status, complete, reason = "completed", True, "reported_total_reached"
+            break
+        if page_len < limit:
+            reason = "incomplete_final_page"
+            break
+        offset += limit
+        if offset >= total_count:
+            reason = "pagination_gap_before_total"
+            break
+
+    finalize(status, complete=complete, reason=reason)
 
     print("\nDataset ingestion completed.")
     print("Region:", region)
     print("Universe:", universe)
-    print("Records collected:", collected)
+    print("Records collected:", run["records_collected"])
     print("Reported total:", total_count)
-    print("Pages processed:", pages_processed)
+    print("Pages processed:", run["pages_processed"])
     print("Configuration complete:", complete)
     print("Catalogue datasets:", catalogue["record_count"])
     print("Simulation submission: DISABLED")

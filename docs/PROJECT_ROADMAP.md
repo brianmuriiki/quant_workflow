@@ -66,31 +66,56 @@ Local preparation after implementation:
   Phase 1 completion).
 - Phase 12 reporting: done (8 reports + CLI); Phase 2 adds simulation report.
 
+## Phase 2 multi-region extension (completed, mocked/local)
+
+| Task | Description | Status |
+|---|---|---|
+| 1 | Regional intelligence + requested-region normalization (`Twn` -> `TWN`) | Completed (`regional_intelligence.py`, `scripts/regional_intelligence.py`) |
+| 2 | Evidence states (`verified`, `metadata_only`, `unchecked`, `unsupported`, `temporarily_unavailable`) | Completed; 12 requested regions reported honestly |
+| 3 | Multi-region sync plan + local snapshots (`0 network calls`) | Completed (`synchronization/multi_region.py`, `sync_platform.py --sync/--regional/--plan`) |
+| 4 | Full read-only sync orchestration (metadata/operators/categories + OPTIONS + evidenced datasets/fields) | Completed (gated CLI `--full-sync`; mocked test; not run live) |
+| 5 | Interruption-safe dataset ingestion (per-page persistence, bounded 429 handling) | Completed |
+| 6 | Strict 2-or-3 distinct-field generation/preparation/queueing | Completed (`templates.py`, `hypothesis_engine`, `alpha_research`, `queue`) |
+| 7 | Global 4-concurrency + batch/day/run + verified configuration/field enforcement | Completed (`policy.py`, `queue.py`, `runner.py`) |
+| 8 | `SUBMISSION_UNKNOWN` ambiguous evidence | Completed |
+| 9 | Region/universe analytics + feedback + reports + field-rule/concurrency evidence | Completed |
+| 10 | Mocked Phase 2 tests + documentation reconciliation | Completed (19 Phase 2 tests; 214 total passed) |
+
+Verified local evidence remains CHN `TOP2000U` D1 and ASI
+`TOP500`/`MINVOL1M`/`MINVOL10M` D1 from recorded observations. All other
+requested regions are `metadata_only` or `unchecked`; live verification awaits
+interactive authentication and explicit authorization.
+
 ## Phase 2 live status
 
-**Not live.** Simulation configuration remains disabled and dry-run:
+**Disabled/dry-run.** Simulation configuration remains:
 
 - `enabled: false`, `dry_run: true`, `allow_automatic_submission: false`
-- No live simulation POST has been made.
-- First live simulation requires explicit user review of the proposed config
-  and the exact experiment `#8` payload, then explicit user enablement and
+- No new live BRAIN API calls were made by the Phase 2 multi-region
+  implementation or its mocked tests.
+- The ledger preserves earlier recorded history: 13 experiments and 6
+  simulation jobs/results (including 5 ASI MINVOL1M live simulations from
+  prior work). Those historical records are not reset or deleted.
+- First live simulation under the current policy requires explicit human
+  review of config and exact payload, interactive authentication, and
   `--confirm-live`. See `docs/SIMULATION_SAFETY.md`.
 
 ## Next milestones (not started)
 
-1. Human review/approval of Phase 2 live configuration and the experiment
-   `#8` simulation payload before any live run.
-2. After approval only: enable policy, authenticate interactively, run one
-   live simulation with `--max-submissions 1 --confirm-live`, then monitor
+1. Human review/approval of Phase 2 live configuration and the next proposed
+   simulation payload before any live run.
+2. After approval only: enable policy, authenticate interactively (Persona if
+   required), run bounded live discovery/sync if desired, then one live
+   simulation with `--max-submissions 1 --confirm-live` and monitor
    conservatively with `scripts/monitor_simulations.py --once`.
 3. Human review of top dataset priority candidates and staged ingestion of
    one selected dataset (≤5 new pages per batch), starting with
    `china_funda_data` or `analyst69` after review.
-4. Extend dataset ingestion to the same incremental/watchdog semantics as
-   field ingestion (currently still end-of-loop persistence).
+4. Run live authenticated region/universe discovery for the requested
+   regions, then synchronize evidenced datasets/fields using bounded pages.
 5. Run the unified catalogue and Field Scout after each dataset ingestion.
-6. Re-generate hypotheses once multiple categories exist (enables
-   cross-category family and volume/sentiment families).
+6. Re-generate strict 2/3-field hypotheses once multiple categories exist
+   (enables cross-category family and volume/sentiment families).
 7. Optional: invoke specialist agents (`hypothesis-reviewer`,
    `expression-validator`, `field-scout`) for independent review of
    candidates.

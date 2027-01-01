@@ -63,8 +63,15 @@ def build_candidate(
     field_catalogue,
     operator_index,
     settings_overrides=None,
+    field_count_rule=None,
+    require_verified_compatibility=False,
 ):
-    """Create a candidate record (not yet persisted) with validation."""
+    """Create a candidate record (not yet persisted) with validation.
+
+    ``field_count_rule='2_or_3'`` enforces the Phase 2 strict distinct-field
+    rule. ``require_verified_compatibility`` rejects placeholder evidence
+    labels such as metadata_only when verifying fields.
+    """
     settings = build_settings(hypothesis, settings_overrides)
     expression = hypothesis.get("candidate_expression")
 
@@ -91,7 +98,24 @@ def build_candidate(
             missing_field_ids.append(field_id)
             continue
 
-        if not _field_supports_config(field, settings):
+        compatible = _field_supports_config(field, settings)
+        if compatible and require_verified_compatibility:
+            unverified = {
+                "metadata_only", "category_metadata",
+                "requested_unverified", "unverified", "inferred", "unknown",
+            }
+            valid_labels = [
+                observation for observation in field.get("compatibility", [])
+                if isinstance(observation, dict)
+                and observation.get("region") == settings.get("region")
+                and observation.get("universe") == settings.get("universe")
+                and observation.get("delay") == settings.get("delay")
+                and str(observation.get("evidence") or "").strip().lower()
+                not in unverified
+                and str(observation.get("evidence") or "").strip()
+            ]
+            compatible = bool(valid_labels)
+        if not compatible:
             compatibility_errors.append({
                 "code": "field_compatibility_not_verified",
                 "message": (
@@ -110,7 +134,10 @@ def build_candidate(
     ]
 
     validation = validate_expression(
-        expression, field_catalogue, operator_index
+        expression,
+        field_catalogue,
+        operator_index,
+        field_count_rule=field_count_rule,
     )
 
     errors = list(validation["errors"])
@@ -156,6 +183,9 @@ def build_candidate(
         "rejection_reason": rejection_reason,
         "validation_status": "valid" if validation["valid"] else "invalid",
         "validation_errors": errors,
+        "distinct_field_count": validation.get("distinct_field_count"),
+        "field_count_rule": validation.get("field_count_rule"),
+        "field_count_compliant": validation.get("field_count_compliant"),
         "warning_count": len(validation["warnings"]),
         "datasets": list(hypothesis.get("dataset_ids", [])),
         "fields": required_fields,
@@ -181,6 +211,8 @@ def prepare_candidates(
     family_key=None,
     limit=None,
     settings_overrides=None,
+    field_count_rule=None,
+    require_verified_compatibility=False,
 ):
     """Prepare and record candidates for selected hypotheses.
 
@@ -224,6 +256,8 @@ def prepare_candidates(
             field_catalogue,
             operator_index,
             settings_overrides=settings_overrides,
+            field_count_rule=field_count_rule,
+            require_verified_compatibility=require_verified_compatibility,
         )
 
         existing = find_by_fingerprint(conn, candidate["fingerprint"])

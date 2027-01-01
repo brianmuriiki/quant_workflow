@@ -3,7 +3,7 @@
 ## Module boundaries
 
 ```
-config/research.yaml                  Profiles (CHN/ASI) + disabled simulation policy
+config/research.yaml                  Profiles (CHN/ASI), requested regions, alpha_generation, disabled sim policy
 knowledge/                            Canonical local caches & catalogues
 experiments/brain_research.db         SQLite experiment ledger
 reports/                              Generated Markdown reports
@@ -15,24 +15,25 @@ src/brain_research/
   metadata.py                         Cached /operators, /data-categories discovery
   fingerprint.py                      simulation_fingerprint(expression, settings)
   ledger.py                           Extended experiment ledger, events, tags, simulation tables
-  synchronization/                    Platform capability snapshots & validation
+  regional_intelligence.py            Evidence-labelled region/universe status + read-only OPTIONS discovery
+  synchronization/                    Platform capability snapshots, multi-region sync plan and full sync orchestration
   dataset_intelligence/
     datasets.py                       Dataset normalize/merge/search/validate
     categories.py                     Category intelligence catalogue
     priority.py                       Transparent dataset research priority scoring
   field_intelligence/fields.py        Field normalize/merge/search/validate (atomic save)
   ingestion/
-    datasets.py                       Cached read-only dataset pagination
+    datasets.py                       Interruption-safe per-page dataset ingestion
     fields.py                         Interruption-safe per-page field ingestion
   relationship_intelligence/          Dataset-field relationships, orphan detection
   research_catalogue/catalogue.py     Unified build/validate/inspect/search/navigation
   field_scout/scout.py                Metadata/relevance/coverage/compat scoring
-  hypothesis_engine/engine.py         A–J family hypothesis generation
+  hypothesis_engine/engine.py         A–J multi-field hypothesis generation (strict 2/3 distinct fields)
   expression_intelligence/
     operators.py                      Operator catalogue parsing & index (103 ops)
-    validator.py                      Fast Expression parser/validator + fingerprint
-    templates.py                      Operator-verified expression templates
-  alpha_research/engine.py            Candidate preparation + ledger recording
+    validator.py                      Fast Expression parser/validator + fingerprint + distinct-field rule
+    templates.py                      Operator-verified 2/3-field expression templates
+  alpha_research/engine.py            Candidate preparation + strict field/config validation + ledger recording
   simulation/
     exceptions.py                     Explicit policy/API/queue/monitoring exception types
     policy.py                         Simulation policy loading + research filters
@@ -49,32 +50,44 @@ src/brain_research/
 
 1. **Ingestion** → raw API payloads cached under
    `knowledge/fields/catalogues/raw/...`; normalized catalogues in
-   `knowledge/fields/*.json`. Field ingestion merges and atomically persists
-   after every processed page; statuses: `in_progress`, `rate_limited`,
+   `knowledge/fields/*.json`. Dataset and field ingestion merge and atomically
+   persist after every processed page; statuses: `in_progress`, `rate_limited`,
    `failed`, `partial`, `completed`. Cached pages are reused without API
    calls and do not consume the `max_pages` (new API pages) budget.
-2. **Unified catalogue** joins dataset catalogue, field catalogue,
+2. **Regional intelligence and sync** classifies every requested region
+   (`verified`, `metadata_only`, `unchecked`, `unsupported`,
+   `temporarily_unavailable`) from recorded catalogue/metadata evidence.
+   Local `synchronize()` makes zero network calls; optional read-only
+   `OPTIONS /simulations` discovery and full metadata/dataset/field sync
+   require an authenticated session and stop on the first error. Requested
+   region aliases are normalized (`Twn` -> `TWN`). Snapshot files live under
+   `knowledge/platform/` (`regional_intelligence.json`, `sync_status.json`,
+   `regions.json`, `universes.json`, `delays.json`).
+3. **Unified catalogue** joins dataset catalogue, field catalogue,
    relationships (dataset-field IDs), optional category catalogue, platform
    compatibility and dataset priority. Dataset compatibility and field
    compatibility remain separate evidence sources.
-3. **Dataset priority** scores datasets using transparent components
+4. **Dataset priority** scores datasets using transparent components
    (research relevance bucket, metadata completeness, coverage, declared
    field size, observed configuration compatibility, exploration gap).
    Platform `valueScore` is retained as metadata only.
-4. **Field Scout** scores fields with five explained components
+5. **Field Scout** scores fields with five explained components
    (metadata quality, research relevance, coverage, compatibility evidence,
    exploration priority). Scores are explicitly NOT alpha predictions.
-5. **Hypothesis engine** selects actual verified fields and catalogued
+6. **Hypothesis engine** selects actual verified fields and catalogued
    operators only; families A–J; families lacking evidence are skipped, not
-   invented.
-6. **Expression intelligence** parses Fast Expression into an AST, validates
+   invented. Phase 2 templates combine exactly 2 or 3 distinct fields,
+   de-duplicate expressions and field sets, and record field-count compliance.
+7. **Expression intelligence** parses Fast Expression into an AST, validates
    syntax, unknown operators/fields, arity/named args, field-type advisories
-   and computes deterministic fingerprints. The user's expression is never
-   modified.
-7. **Alpha research preparation** turns hypotheses into validated/rejected
-   candidates and stores them in SQLite. Preparation never submits
+   and computes deterministic fingerprints. Optional strict rule rejects 1
+   or 4+ distinct fields; duplicate field references count once. The user's
+   expression is never modified.
+8. **Alpha research preparation** turns hypotheses into validated/rejected
+   candidates with strict 2/3-field validation and verified compatibility
+   evidence, then stores them in SQLite. Preparation never submits
    simulations.
-8. **Ledger** stores reproducibility columns, unique fingerprints and
+9. **Ledger** stores reproducibility columns, unique fingerprints and
    append-only `experiment_events`. Identical fingerprints reuse existing
    rows without overwriting history. `simulation_authorized` requires an
    explicit human attestation via `authorize_simulation()` and still never
@@ -82,39 +95,47 @@ src/brain_research/
    `simulation_results`, and `simulation_state` tables; legacy `tagged`
    events are backfilled into canonical uppercase tags without deleting
    events.
-9. **Simulation queue** (`simulation/queue.py`) re-validates candidates
-   against local field/operator catalogues and compatibility evidence,
-   enforces unique candidate fingerprints, and tracks per-run/daily/
-   concurrency limits plus pause/resume state. Queueing is local only.
-10. **Simulation runner** (`simulation/runner.py`) previews queued payloads
+10. **Simulation queue** (`simulation/queue.py`) re-validates candidates
+    against local field/operator catalogues, the strict 2/3 distinct-field
+    rule, verified field compatibility, and verified regional configuration
+    evidence; enforces unique fingerprints and prevents duplicate active jobs;
+    tracks per-batch/per-run/daily/concurrency limits (global cap 4) plus
+    pause/resume state. Queueing is local only.
+11. **Simulation runner** (`simulation/runner.py`) previews queued payloads
     in dry-run mode with no network access. Live submission requires
     `enabled=true`, `dry_run=false`, `allow_automatic_submission=true`, a
     valid saved session, explicit `--confirm-live`, and passing all limits.
     `POST /simulations` is attempted at most once; ambiguous outcomes mark the
-    job `ambiguous` and are never automatically resubmitted.
-11. **Simulation monitor** (`simulation/monitor.py`) polls
+    job `ambiguous`, record `SUBMISSION_UNKNOWN` evidence, and are never
+    automatically resubmitted.
+12. **Simulation monitor** (`simulation/monitor.py`) polls
     `GET /simulations/<id>`, honors `Retry-After` and configured
     `max_wait_seconds`, stops on HTTP `429`/auth expiry, records polling
     network errors without failing the job, and reads
     `GET /alphas/<id>` for metrics. Terminal failures become `ERROR`
     results; missing metrics stay `None` and are listed as missing.
-12. **Result classification and feedback** (`simulation/results.py`,
+13. **Result classification and feedback** (`simulation/results.py`,
     `simulation/feedback.py`) classify stored results as `SIMULATED`,
     `PROMISING`, `NEEDS_IMPROVEMENT`, `REJECTED`, or `ERROR` against
     aspirational research filters and produce evidence-linked feedback from
-    stored results only.
-13. **Analytics** provides pure metric computations from supplied series only
-    (no fabricated simulation results), semantically separate from metadata
-    scores.
-14. **Reporting** renders local artefacts into `reports/`; simulation
-    reporting via `scripts/simulation_report.py` writes
-    `reports/simulation_report.md`.
+    stored results only, grouped by region/universe/configuration.
+14. **Analytics** provides pure metric computations from supplied records
+    only (no fabricated simulation results), semantically separate from
+    metadata scores.
+15. **Reporting** renders local artefacts into `reports/`; includes regional
+    intelligence, sync status, field-rule compliance, and concurrency
+    evidence. Simulation reporting via `scripts/simulation_report.py` writes
+    the requested report path (e.g. `reports/simulation_report.md`).
 
 ## Safety invariants
 
 - `simulation_policy.enabled: false`, `dry_run: true`,
   `allow_automatic_submission: false` in config; simulation mode stays
   disabled until the user explicitly changes configuration.
+- Phase 2 policy enforces 2/3 distinct fields per expression and a global
+  max concurrency of 4 (configurable) plus batch/run/day caps.
+- Regional evidence statuses are never upgraded without actual evidence;
+  absence of cached evidence is not treated as `unsupported`.
 - `allow_alpha_submission: false`, `allow_live_trading: false` are validated
   as hard prohibitions; alpha submission/deployment are not implemented.
 - Dry-run and policy gates make no network calls. Live submission requires

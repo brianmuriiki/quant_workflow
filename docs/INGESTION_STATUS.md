@@ -1,6 +1,24 @@
 # Ingestion Status
 
-Last updated: 2026-12-31 (UTC)
+Last updated: 2027-01-01 (UTC)
+
+## Phase 2 multi-region ingestion and sync status
+
+- Requested regions: CHN, ASI, USA, GLB, GBR, EUR, TWN, AMR, HKG, DEU, IND,
+  ALL (canonical uppercase; `Twn` -> `TWN`).
+- Local evidence status: CHN `verified` (TOP2000U D1), ASI `verified`
+  (TOP500 / MINVOL1M / MINVOL10M D1), 10 regions `metadata_only`, TWN
+  `unchecked`, 0 `unsupported`. See
+  `knowledge/platform/regional_intelligence.json`.
+- Local sync (`scripts/sync_platform.py --sync`): 0 network requests;
+  category count 17, operator count 103, dataset count 75, field count 1058.
+- Dataset ingestion now persists each page atomically, reuses cached pages,
+  and preserves completed pages when a later page hits HTTP 429.
+- `scripts/sync_platform.py --plan` lists 4 evidenced targets:
+  ASI MINVOL10M D1, ASI MINVOL1M D1, ASI TOP500 D1, CHN TOP2000U D1.
+- No live metadata/OPTIONS/dataset/field sync was executed in Phase 2; full
+  read-only orchestration is gated behind interactive authentication
+  (`--discover-live` / `--full-sync`) and requires explicit approval.
 
 ## Dataset catalogue — CHN / TOP2000U / D1
 
@@ -75,4 +93,6 @@ states and have no `status` field.
   volume/liquidity, sentiment, cross-category).
 - Experiment ledger: 7 validated research candidates stored, all
   `simulation_status=not_submitted`; ledger migrated to extended schema.
-- Reports: 8 Markdown reports in `reports/`.
+- Reports: 12 Markdown reports in `reports/` after Phase 2 multi-region
+  additions (including regional intelligence, sync status, field rule, and
+  Phase 2 simulation evidence report).

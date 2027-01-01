@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from brain_research.config import get_profile, load_config
+from brain_research.regional_intelligence import normalize_region
 from brain_research.dataset_intelligence.priority import (
     build_priority_report,
     save_priority_report,
@@ -28,14 +29,37 @@ def main():
             "Scores are metadata-based, not alpha performance."
         )
     )
-    parser.add_argument("--region", default="CHN", choices=["CHN", "ASI"])
+    parser.add_argument(
+        "--region",
+        default="CHN",
+        help="Region code (normalized; e.g. Twn -> TWN).",
+    )
+    parser.add_argument("--universe", default=None)
+    parser.add_argument("--delay", type=int, default=None)
     parser.add_argument("--datasets", type=Path, default=DATASET_PATH)
     parser.add_argument("--fields", type=Path, default=FIELD_PATH)
     parser.add_argument("--output", type=Path, default=OUTPUT_PATH)
     parser.add_argument("--top", type=int, default=15)
     args = parser.parse_args()
 
-    profile = get_profile(args.region, load_config())
+    config = load_config()
+    region = normalize_region(args.region)
+    try:
+        profile = dict(get_profile(region, config))
+    except ValueError:
+        if not args.universe:
+            parser.error(
+                f"No configured profile for {region}; pass --universe and --delay."
+            )
+        profile = {
+            "region": region,
+            "universe": args.universe,
+            "delay": args.delay if args.delay is not None else 1,
+        }
+    if args.universe:
+        profile["universe"] = args.universe
+    if args.delay is not None:
+        profile["delay"] = args.delay
     report = build_priority_report(
         read_json(args.datasets),
         read_json(args.fields),

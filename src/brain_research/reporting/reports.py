@@ -530,6 +530,176 @@ def experiment_summary_report(experiments):
     return "\n".join(lines)
 
 
+def regional_intelligence_report(regional_report):
+    lines = [_header("Regional Intelligence Report")]
+    lines.append(
+        "Evidence states distinguish verified API/metadata observations "
+        "from metadata-only, unchecked, unsupported and temporarily "
+        "unavailable regions. Absence of evidence is not proof of "
+        "unsupported status."
+    )
+    lines.append("")
+    summary = regional_report.get("summary") or {}
+    lines.append(
+        f"- Requested regions: {summary.get('requested_count')} "
+        f"({', '.join(regional_report.get('requested_regions', []))})"
+    )
+    lines.append(
+        "- Normalization: uppercase canonical region codes; "
+        "`Twn` -> `TWN`"
+    )
+    lines.append(
+        f"- Verified regions: "
+        f"{', '.join(regional_report.get('verified_regions', [])) or 'none'}"
+    )
+    lines.append(
+        f"- Status summary: "
+        + ", ".join(
+            f"{key}={value}" for key, value in sorted(summary.items())
+            if key not in ("observed_total",)
+        )
+    )
+    lines.append("")
+    lines.append("## Regions")
+    lines.append("")
+    rows = []
+    for region in regional_report.get("requested_regions", []):
+        item = (regional_report.get("regions") or {}).get(region, {})
+        items = []
+        for universe, details in sorted(
+            (item.get("universes") or {}).items()
+        ):
+            items.append(
+                f"{universe} D{','.join(str(d) for d in details.get('delays', []))} "
+                f"(ds={details.get('dataset_count')}, "
+                f"fields={details.get('field_count')})"
+            )
+        rows.append([
+            region,
+            item.get("status"),
+            item.get("evidence_level"),
+            "; ".join(items) or "-",
+            ", ".join(item.get("sources") or []) or "-",
+        ])
+    lines.append(_table(
+        ["Region", "Status", "Evidence level", "Universes", "Sources"],
+        rows,
+    ))
+    lines.append("")
+    lines.append("## Limitations")
+    lines.append("")
+    for limitation in regional_report.get("limitations", []):
+        lines.append(f"- {limitation}")
+    lines.append("")
+    notes = []
+    for region in regional_report.get("requested_regions", []):
+        item = (regional_report.get("regions") or {}).get(region, {})
+        for note in item.get("notes") or []:
+            notes.append(f"- {region}: {note}")
+    if notes:
+        lines.append("## Region notes")
+        lines.append("")
+        lines.extend(notes)
+        lines.append("")
+    return "\n".join(lines)
+
+
+def sync_status_report(sync_status, regional_report=None):
+    lines = [_header("Platform Sync Status Report")]
+    lines.append(f"- Last sync: {sync_status.get('last_sync')}")
+    lines.append(f"- Mode: {sync_status.get('mode')}")
+    lines.append(
+        f"- Network requests: {sync_status.get('network_requests')}"
+    )
+    lines.append(
+        f"- Verified regions: "
+        f"{', '.join(sync_status.get('verified_regions', [])) or 'none'}"
+    )
+    lines.append("")
+    lines.append("## Region sync status")
+    lines.append("")
+    lines.append(_table(
+        ["Region", "Status"],
+        sorted((sync_status.get("region_statuses") or {}).items()),
+    ))
+    lines.append("")
+    catalogues = sync_status.get("catalogues") or {}
+    lines.append("## Catalogue counts")
+    lines.append("")
+    lines.append(_table(
+        ["Catalogue", "Count"],
+        sorted(catalogues.items()),
+    ))
+    lines.append("")
+    lines.append(
+        "Synchronization never submits simulations. Statuses reflect only "
+        "recorded local/API evidence."
+    )
+    lines.append("")
+    return "\n".join(lines)
+
+
+def field_rule_report(experiments):
+    lines = [_header("Field Rule Compliance Report")]
+    lines.append(
+        "Phase 2 rule: expressions must use exactly 2 or 3 distinct data "
+        "fields; duplicate references count once. Historical experiments "
+        "created before the rule are reported truthfully as non-compliant "
+        "rather than silently rewritten."
+    )
+    lines.append("")
+    counts = Counter()
+    compliant = 0
+    for experiment in experiments:
+        fields = experiment.get("field_ids") or []
+        distinct = {str(item) for item in fields if item}
+        rule_compliant = 2 <= len(distinct) <= 3
+        if rule_compliant:
+            compliant += 1
+        counts[len(distinct)] += 1
+    lines.append(f"- Experiments inspected: {len(experiments)}")
+    lines.append(f"- Compliant with 2/3 distinct-field rule: {compliant}")
+    lines.append(f"- Non-compliant: {len(experiments) - compliant}")
+    lines.append("")
+    lines.append(_table(
+        ["Distinct fields", "Experiments"],
+        sorted(counts.items()),
+    ))
+    lines.append("")
+    return "\n".join(lines)
+
+
+def concurrency_report(policy, concurrency_data):
+    lines = [_header("Simulation Concurrency Report")]
+    lines.append(
+        f"- Configured global max concurrent simulations: "
+        f"{policy.max_concurrent_simulations}"
+    )
+    lines.append(
+        f"- Configured max submissions per run: "
+        f"{policy.max_submissions_per_run}"
+    )
+    lines.append(
+        f"- Configured max submissions per batch: "
+        f"{policy.max_submissions_per_batch}"
+    )
+    lines.append(
+        f"- Configured max submissions per day: "
+        f"{policy.max_submissions_per_day}"
+    )
+    lines.append(
+        f"- Active jobs observed: {concurrency_data.get('active_job_count')}"
+    )
+    lines.append(
+        f"- Remaining capacity: {concurrency_data.get('remaining_capacity')}"
+    )
+    lines.append(f"- Limit reached: {concurrency_data.get('limit_reached')}")
+    lines.append("")
+    lines.append(f"Enforcement: {concurrency_data.get('enforcement')}")
+    lines.append("")
+    return "\n".join(lines)
+
+
 def read_json_if_exists(path):
     path = Path(path)
 
@@ -548,6 +718,8 @@ def generate_all_reports(
     scout_results=None,
     hypotheses_report=None,
     db_path=None,
+    regional_report=None,
+    sync_status=None,
 ):
     """Write all available reports atomically and return their paths."""
     reports_dir = Path(reports_dir)
@@ -596,5 +768,21 @@ def generate_all_reports(
         reports_dir / "experiment_summary_report.md",
         experiment_summary_report(experiments),
     ))
+    written.append(_write(
+        reports_dir / "field_rule_report.md",
+        field_rule_report(experiments),
+    ))
+
+    if regional_report is not None:
+        written.append(_write(
+            reports_dir / "regional_intelligence_report.md",
+            regional_intelligence_report(regional_report),
+        ))
+
+    if sync_status is not None:
+        written.append(_write(
+            reports_dir / "sync_status_report.md",
+            sync_status_report(sync_status, regional_report=regional_report),
+        ))
 
     return written

@@ -1,29 +1,35 @@
 # Field Inventory Report
 
-Generated: 2026-12-31T18:57:35.256652+00:00
+Generated: 2027-01-01T03:48:08.384914+00:00
 
 
-- Catalogue field_count: 1052
-- Actual field records: 1052
-- Unique field IDs: 1052
+- Catalogue field_count: 1058
+- Actual field records: 1058
+- Unique field IDs: 1058
 
 ## By dataset
 
 | Dataset | Fields |
 | --- | --- |
 | analyst10 | 1052 |
+| model39 | 2 |
+| analyst_revision_horizons | 1 |
+| model25 | 1 |
+| model250 | 1 |
+| model38 | 1 |
 
 ## By category
 
 | Category | Fields |
 | --- | --- |
 | Analyst | 1052 |
+| Model | 6 |
 
 ## By type
 
 | Type | Fields |
 | --- | --- |
-| MATRIX | 856 |
+| MATRIX | 862 |
 | VECTOR | 196 |
 
 ## Metadata completeness
@@ -35,4 +41,4 @@ Generated: 2026-12-31T18:57:35.256652+00:00
 | subcategory | 0 |
 | type | 0 |
 | coverage | 0 |
-| date_coverage | 0 |
+| date_coverage | 2 |

@@ -56,11 +56,25 @@ def full_catalogue():
                 "Analyst estimate revision consensus forecast.",
             ),
             field(
+                "analyst_revision_field_2",
+                "Analyst",
+                "Analyst Estimates",
+                "Second analyst estimate revision forecast consensus.",
+                dataset_id="ds_analyst_2",
+            ),
+            field(
                 "earnings_eps_field",
                 "Analyst",
                 "Earnings",
                 "Earnings surprise and EPS guidance.",
                 dataset_id="ds_earnings",
+            ),
+            field(
+                "earnings_guidance_field",
+                "Analyst",
+                "Earnings",
+                "Earnings guidance surprise and EPS forecast.",
+                dataset_id="ds_earnings_2",
             ),
             field(
                 "fundamental_quality_field",
@@ -70,11 +84,25 @@ def full_catalogue():
                 dataset_id="ds_fund",
             ),
             field(
+                "fundamental_margin_field",
+                "Fundamental",
+                "Fundamental Data",
+                "Fundamental margin and revenue profit quality.",
+                dataset_id="ds_fund_2",
+            ),
+            field(
                 "valuation_field",
                 "Fundamental",
                 "Valuation Models",
                 "Relative valuation multiple and discount.",
                 dataset_id="ds_val",
+            ),
+            field(
+                "valuation_multiple_field",
+                "Fundamental",
+                "Valuation Models",
+                "Second relative valuation book value multiple discount.",
+                dataset_id="ds_val_2",
             ),
             field(
                 "price_momentum_field",
@@ -84,25 +112,53 @@ def full_catalogue():
                 dataset_id="ds_pv",
             ),
             field(
+                "price_trend_field",
+                "Price Volume",
+                "Price Volume",
+                "Price close trend momentum technical signal.",
+                dataset_id="ds_pv_2",
+            ),
+            field(
                 "reversal_field",
                 "Price Volume",
                 "Price Volume",
-                "Short-term price return reversal.",
-                dataset_id="ds_pv",
+                "Short-term price return reversal oversold signal.",
+                dataset_id="ds_pv_rev",
+            ),
+            field(
+                "reversal_close_field",
+                "Price Volume",
+                "Price Volume",
+                "Close price reversal technical oversold return.",
+                dataset_id="ds_pv_rev_2",
             ),
             field(
                 "volume_field",
                 "Price Volume",
                 "Price Volume",
                 "Volume liquidity turnover amount.",
-                dataset_id="ds_pv",
+                dataset_id="ds_pv_vol",
+            ),
+            field(
+                "liquidity_spread_field",
+                "Price Volume",
+                "Price Volume",
+                "Liquidity turnover spread volume amount.",
+                dataset_id="ds_pv_vol_2",
             ),
             field(
                 "model_score_field",
                 "Model",
                 "AI/ML Data",
-                "Predictive model score signal.",
+                "Predictive model score signal prediction.",
                 dataset_id="ds_model",
+            ),
+            field(
+                "model_ml_field",
+                "Model",
+                "AI/ML Data",
+                "Machine learning model predictive score signal.",
+                dataset_id="ds_model_2",
             ),
             field(
                 "sentiment_field",
@@ -110,6 +166,13 @@ def full_catalogue():
                 "Sentiment",
                 "News sentiment opinion score.",
                 dataset_id="ds_sent",
+            ),
+            field(
+                "sentiment_social_field",
+                "Sentiment",
+                "Sentiment",
+                "Social news sentiment mood tone.",
+                dataset_id="ds_sent_2",
             ),
         ],
     }
@@ -122,6 +185,8 @@ def test_all_families_generate_with_full_catalogue():
 
     assert report["hypothesis_count"] == len(HYPOTHESIS_FAMILIES)
     assert report["hypothesis_count"] == 10
+    assert report["field_rule"]["min_distinct_fields"] == 2
+    assert report["field_rule"]["max_distinct_fields"] == 3
     assert all(
         status["status"] == "generated"
         for status in report["family_status"]
@@ -137,6 +202,11 @@ def test_all_families_generate_with_full_catalogue():
         assert hypothesis["alpha_validation_status"] == "not_simulated"
         assert hypothesis["economic_rationale"]
         assert hypothesis["required_fields"]
+        assert 2 <= len(set(hypothesis["required_fields"])) <= 3
+        assert hypothesis["distinct_field_count"] == len(
+            set(hypothesis["required_fields"])
+        )
+        assert hypothesis["field_count_compliant"] is True
         assert set(hypothesis["required_fields"]) <= field_ids
         assert all(
             OPERATOR_INDEX.has(operator)
@@ -155,8 +225,10 @@ def test_all_families_generate_with_full_catalogue():
             hypothesis["candidate_expression"],
             full_catalogue(),
             OPERATOR_INDEX,
+            field_count_rule="2_or_3",
         )
         assert validation["valid"] is True
+        assert 2 <= validation["distinct_field_count"] <= 3
 
 
 def test_hypothesis_ids_and_fingerprints_are_deterministic():
@@ -173,7 +245,7 @@ def test_hypothesis_ids_and_fingerprints_are_deterministic():
     ]
 
 
-def test_families_without_matching_fields_are_skipped_not_invented():
+def test_single_field_catalogue_is_skipped_under_strict_rule():
     catalogue = {
         "fields": [
             field(
@@ -186,16 +258,18 @@ def test_families_without_matching_fields_are_skipped_not_invented():
     }
     report = generate_hypotheses(catalogue, OPERATOR_INDEX)
 
-    assert report["hypothesis_count"] == 1
-    assert report["hypotheses"][0]["family_key"] == (
-        "analyst_estimate_revisions"
-    )
+    assert report["hypothesis_count"] == 0
     skipped = [
         status for status in report["family_status"]
         if status["status"] == "skipped"
     ]
-    assert len(skipped) == len(HYPOTHESIS_FAMILIES) - 1
+    assert len(skipped) == len(HYPOTHESIS_FAMILIES)
     assert all(status["reason"] for status in skipped)
+    assert any(
+        "strict" in (status["reason"] or "")
+        or "insufficient" in (status["reason"] or "")
+        for status in skipped
+    )
 
 
 def test_unverified_compatibility_fields_are_excluded():
@@ -260,3 +334,19 @@ def test_save_hypotheses(tmp_path):
     assert path.exists()
     loaded = json.loads(path.read_text())
     assert loaded["hypothesis_count"] == 0
+
+
+def test_generated_hypotheses_use_unique_expressions_and_field_sets():
+    report = generate_hypotheses(full_catalogue(), OPERATOR_INDEX)
+    expressions = [
+        item["candidate_expression"] for item in report["hypotheses"]
+    ]
+    field_sets = [
+        tuple(sorted(set(item["required_fields"])))
+        for item in report["hypotheses"]
+    ]
+    assert len(expressions) == len(set(expressions))
+    assert len(field_sets) == len(set(field_sets))
+    assert {item["distinct_field_count"] for item in report["hypotheses"]} <= {2, 3}
+    assert any(item["distinct_field_count"] == 2 for item in report["hypotheses"])
+    assert any(item["distinct_field_count"] == 3 for item in report["hypotheses"])

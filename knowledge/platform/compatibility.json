@@ -55,5 +55,38 @@
     "Zero results do not prove unsupported configurations.",
     "CHN MINVOL probes encountered HTTP 429.",
     "Only delay 1 has been observed in these tests."
-  ]
+  ],
+  "verified_regions": [
+    "ASI",
+    "CHN"
+  ],
+  "requested_regions": [
+    "CHN",
+    "ASI",
+    "USA",
+    "GLB",
+    "GBR",
+    "EUR",
+    "TWN",
+    "AMR",
+    "HKG",
+    "DEU",
+    "IND",
+    "ALL"
+  ],
+  "region_statuses": {
+    "CHN": "verified",
+    "ASI": "verified",
+    "USA": "metadata_only",
+    "GLB": "metadata_only",
+    "GBR": "metadata_only",
+    "EUR": "metadata_only",
+    "TWN": "unchecked",
+    "AMR": "metadata_only",
+    "HKG": "metadata_only",
+    "DEU": "metadata_only",
+    "IND": "metadata_only",
+    "ALL": "metadata_only"
+  },
+  "regional_intelligence_synced_at": "2027-01-01T03:45:19.101847+00:00"
 }

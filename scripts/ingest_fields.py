@@ -8,6 +8,7 @@ from dotenv import load_dotenv
 
 from brain_research.authentication import authenticate, get_base_url
 from brain_research.config import get_profile, load_config
+from brain_research.regional_intelligence import normalize_region
 
 from brain_research.ingestion.fields import (
     ingest_fields,
@@ -26,8 +27,10 @@ def main():
     parser.add_argument(
         "--region",
         default="CHN",
-        choices=["CHN", "ASI"],
+        help="Region code (normalized; e.g. Twn -> TWN).",
     )
+    parser.add_argument("--universe", default=None)
+    parser.add_argument("--delay", type=int, default=None)
 
     parser.add_argument(
         "--dataset",
@@ -61,7 +64,23 @@ def main():
     load_dotenv(ROOT / ".env")
 
     config = load_config()
-    profile = get_profile(args.region, config)
+    region = normalize_region(args.region)
+    try:
+        profile = dict(get_profile(region, config))
+    except ValueError:
+        if not args.universe:
+            parser.error(
+                f"No configured profile for {region}; pass --universe and --delay."
+            )
+        profile = {
+            "region": region,
+            "universe": args.universe,
+            "delay": args.delay if args.delay is not None else 1,
+        }
+    if args.universe:
+        profile["universe"] = args.universe
+    if args.delay is not None:
+        profile["delay"] = args.delay
 
     print("\n=== BRAIN FIELD INGESTION ===")
     print("Dataset:", args.dataset)

@@ -1,22 +1,195 @@
 {
-  "CHN": {
-    "region": "CHN",
-    "observed_delays": [
-      1
+  "ALL": {
+    "region": "ALL",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
     ],
-    "observed_universes": [
-      "TOP2000U"
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected.",
+      "ALL appears in category metadata as an aggregate marker; treat simulation-region support as unverified until an authenticated OPTIONS /simulations response confirms it."
+    ]
+  },
+  "AMR": {
+    "region": "AMR",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
     ]
   },
   "ASI": {
     "region": "ASI",
+    "status": "verified",
+    "evidence_level": "recorded_api_observations",
+    "requested": true,
+    "observed_universes": [
+      "MINVOL10M",
+      "MINVOL1M",
+      "TOP500"
+    ],
     "observed_delays": [
       1
     ],
+    "sources": [
+      "category_metadata",
+      "compatibility",
+      "field"
+    ],
+    "notes": []
+  },
+  "CHN": {
+    "region": "CHN",
+    "status": "verified",
+    "evidence_level": "recorded_api_observations",
+    "requested": true,
     "observed_universes": [
-      "TOP500",
-      "MINVOL1M",
-      "MINVOL10M"
+      "TOP2000U"
+    ],
+    "observed_delays": [
+      1
+    ],
+    "sources": [
+      "category_metadata",
+      "compatibility",
+      "dataset",
+      "field"
+    ],
+    "notes": []
+  },
+  "DEU": {
+    "region": "DEU",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
+    ]
+  },
+  "EUR": {
+    "region": "EUR",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
+    ]
+  },
+  "GBR": {
+    "region": "GBR",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
+    ]
+  },
+  "GLB": {
+    "region": "GLB",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
+    ]
+  },
+  "HKG": {
+    "region": "HKG",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
+    ]
+  },
+  "IND": {
+    "region": "IND",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
+    ]
+  },
+  "KOR": {
+    "region": "KOR",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": false,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
+    ]
+  },
+  "TWN": {
+    "region": "TWN",
+    "status": "unchecked",
+    "evidence_level": "no_evidence_collected",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [],
+    "notes": [
+      "No local or authenticated evidence is available; absence from caches is not proof of unsupported status.",
+      "TWN is a requested identifier and has not been observed in the local metadata cache yet."
+    ]
+  },
+  "USA": {
+    "region": "USA",
+    "status": "metadata_only",
+    "evidence_level": "category_metadata_only",
+    "requested": true,
+    "observed_universes": [],
+    "observed_delays": [],
+    "sources": [
+      "category_metadata"
+    ],
+    "notes": [
+      "Region appears in cached category metadata only; no universe/delay API evidence has been collected."
     ]
   }
 }
