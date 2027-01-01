@@ -293,6 +293,8 @@ class OptimizationEngine:
                     parent_experiment_id=exp.get("experiment_id"),
                     parent_expression=exp["expression"],
                     repaired_expression=rep["repaired_expression"],
+                    parent_settings=rep["parent_settings"],
+                    repaired_settings=rep["settings"],
                     failure_category=rep["failure_category"],
                     failure_subcategory=rep["failure_subcategory"],
                     repair_strategy=rep["repair_strategy"],
