@@ -35,6 +35,10 @@ from brain_research.config import ROOT
 from brain_research.expression_intelligence.operators import (
     load_operator_index,
 )
+from brain_research.hypothesis_optimization.loop import (
+    options_from_config,
+    run_hypothesis_step,
+)
 from brain_research.ledger import (
     connect,
     get_experiment,
@@ -600,6 +604,7 @@ def run_autonomous(
     sync_enabled = bool(autonomous.get("sync_enabled", False))
     sync_interval = float(autonomous.get("sync_interval_seconds", 300))
     filters = research_filters_from_config(config)
+    hypothesis_options = options_from_config(config)
 
     previous_status = _load_json(paths["status_path"], {})
     clear_stop_request(paths["status_path"])
@@ -927,12 +932,43 @@ def run_autonomous(
                         },
                     }
 
-                # 5. Refill the local queue from verified fields.
+                # 5. Refill the local queue: hypothesis work first, up to its
+                # share, then the template generator.
                 queued_before = _queue_snapshot(conn)["queued"]
+                if hypothesis_options.enabled:
+                    try:
+                        step = run_hypothesis_step(
+                            conn,
+                            policy,
+                            hypothesis_options,
+                            field_catalogue=field_catalogue,
+                            operator_index=operator_index,
+                            regional_report=regional_report,
+                            slots=max(
+                                0, min(buffer_size - queued_before, per_cycle)
+                            ),
+                        )
+                    except Exception as exc:
+                        # A planning problem must not stop monitoring or the
+                        # template generator.
+                        step = {"error": f"{type(exc).__name__}: {exc}"}
+                    status["hypothesis_optimization"] = {
+                        "at": utc_now(), **step
+                    }
+                    if step.get("error"):
+                        append_event(
+                            paths["events_path"], "hypothesis_error", step
+                        )
+                    elif step["results_processed"] or step["queued"]:
+                        append_event(
+                            paths["events_path"], "hypothesis_cycle", step
+                        )
+                added = _queue_snapshot(conn)["queued"] - queued_before
+                queued_before += added
                 generated = {"candidates_created": 0, "candidates_enqueued": 0}
                 if queued_before < buffer_size:
                     needed = max(
-                        0, min(buffer_size - queued_before, per_cycle)
+                        0, min(buffer_size - queued_before, per_cycle - added)
                     )
                     if needed:
                         generated = generate_candidates(

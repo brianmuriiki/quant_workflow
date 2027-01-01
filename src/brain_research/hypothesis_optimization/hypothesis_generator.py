@@ -84,6 +84,17 @@ def _pick_tuple(pool: list[dict], count: int, offset: int) -> list[dict] | None:
     return None
 
 
+def _mix_datasets(fields: list[dict]) -> list[dict]:
+    """Alternate datasets, so neighbouring picks are not near-identical fields."""
+    position: dict[str, int] = {}
+    keyed = []
+    for field in fields:
+        dataset = str(field.get("dataset_id") or "")
+        position[dataset] = position.get(dataset, -1) + 1
+        keyed.append((position[dataset], dataset, field))
+    return [item[2] for item in sorted(keyed, key=lambda item: item[:2])]
+
+
 def _build_rationale(fields: list[dict], pattern: str, region: str, universe: str, delay: int) -> tuple[str, str]:
     labels = [f"{f['id']} ({f.get('category') or 'unknown'}/{classify_field_utilization(f)})" for f in fields]
     rationale = (
@@ -116,7 +127,7 @@ def generate_hypotheses(
 ) -> list[dict]:
     """Generate diverse 2- and 3-field hypotheses including UNDERUTILISED mixes."""
     region_u = str(region).upper()
-    pool = _verified_fields(field_catalogue, region_u, universe, delay)
+    pool = _mix_datasets(_verified_fields(field_catalogue, region_u, universe, delay))
     if len(pool) < 2:
         return []
 
@@ -154,7 +165,7 @@ def generate_hypotheses(
     attempts = 0
     cursor = offset
     while len(hypotheses) < limit and attempts < max(24, limit * 8):
-        pattern = COMBINATION_PATTERNS[attempts % len(COMBINATION_PATTERNS)]
+        pattern = COMBINATION_PATTERNS[(offset + attempts) % len(COMBINATION_PATTERNS)]
         picked = _assemble(pattern, cursor)
         attempts += 1
         cursor += 1

@@ -60,6 +60,13 @@ expression_validation:
   validate_cross_region_expressions: true
   validate_region_agnostic_expressions: true
 hypothesis_optimization:
+  # Lets the autonomous loop register hypotheses, repair promising alphas and
+  # test qualifying ones in other regions.
+  enabled: true
+  # Its share of queued and running candidates; the rest stay with templates.
+  max_open_candidates: 4
+  # Hypotheses and repairs below this in-sample Sharpe get no more simulations.
+  min_sharpe_to_continue: 1.0
   max_variations_per_hypothesis: 24
   max_repairs_per_hypothesis: 12
   max_cross_region_targets: 6

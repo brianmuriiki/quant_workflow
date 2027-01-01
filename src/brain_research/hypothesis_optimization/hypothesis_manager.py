@@ -89,7 +89,11 @@ class HypothesisManager:
         if xr_rows:
             updates["cross_region_classification"] = classify_generalization(xr_rows)
 
-        if readiness["state"] in ("SUBMISSION_ELIGIBLE", "SUBMITTED"):
+        if (
+            readiness["state"] in ("SUBMISSION_ELIGIBLE", "SUBMITTED")
+            # A later regional test does not undo an alpha that is ready.
+            or hyp["status"] == "SUBMISSION_READY"
+        ):
             updates["status"] = "SUBMISSION_READY"
         elif readiness["state"] in ("PERFORMANCE_QUALIFIED", "BRAIN_CHECKS_PASSED"):
             if len(all_repairs) < self.max_repairs and any(d.get("repairable") for d in diagnoses):

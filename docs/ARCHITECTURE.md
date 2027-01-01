@@ -69,6 +69,7 @@ src/brain_research/
     submission_readiness.py           SIMULATED -> PERFORMANCE_QUALIFIED -> BRAIN_CHECKS_PASSED -> SUBMISSION_ELIGIBLE -> SUBMITTED
     hypothesis_manager.py             10-state lifecycle manager & dashboard metrics
     optimization_engine.py            End-to-end hypothesis-first orchestrator on existing ledger
+    loop.py                           Per-cycle step that connects the engine to autonomous/orchestrator.py
   reporting/reports.py                Markdown report generation
 ```
 

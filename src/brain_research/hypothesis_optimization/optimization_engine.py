@@ -57,6 +57,10 @@ from brain_research.simulation.exceptions import DuplicateCandidateError, QueueR
 from brain_research.simulation.queue import enqueue_experiment
 
 
+# Structurally distinct expressions tried before varying a hypothesis.
+INITIAL_EXPRESSIONS = 4
+
+
 class OptimizationEngine:
     """Orchestrates hypothesis-first research on top of the existing ledger."""
 
@@ -149,7 +153,7 @@ class OptimizationEngine:
             validation_status="valid",
             simulation_status="not_submitted",
             research_rationale=hyp.get("economic_rationale"),
-            notes=f"hypothesis_optimization stage={stage} op_count={validation['operator_count']}",
+            notes=f"family hypothesis_optimization; stage={stage}; op_count={validation['operator_count']}",
         )
         try:
             job = enqueue_experiment(
@@ -185,6 +189,7 @@ class OptimizationEngine:
             universe,
             delay,
             limit=limit,
+            offset=len(existing),
             existing_field_sets=existing,
         )
         registered = []
@@ -193,36 +198,51 @@ class OptimizationEngine:
             registered.append(self.registry.register_hypothesis(**payload))
         return registered
 
-    def expand_hypothesis(self, hypothesis_id: str, *, max_variants: int = 6) -> dict:
+    def expand_hypothesis(
+        self,
+        hypothesis_id: str,
+        *,
+        max_variants: int = 6,
+        allow_variations: bool = True,
+    ) -> dict:
+        """Propose untried initial expressions first, then variations of them."""
         hyp = self.registry.get_hypothesis(hypothesis_id)
         if hyp is None:
             raise ValueError(f"Unknown hypothesis: {hypothesis_id}")
         existing = self.registry.list_experiments(hypothesis_id)
-        if not existing:
-            initials = generate_initial_expressions(
+        tried = {e["expression_fingerprint"] for e in existing}
+        initials = [
+            cand
+            for cand in generate_initial_expressions(
                 hyp,
                 self.field_catalogue,
                 self.operator_index,
                 max_operators=self.max_operators,
-                max_candidates=min(4, max_variants),
+                max_candidates=INITIAL_EXPRESSIONS,
             )
+            if cand["valid"] and cand["expression_fingerprint"] not in tried
+        ][:max_variants]
+        variants = []
+        if initials:
             for cand in initials:
-                if cand["valid"] and not hyp.get("original_expression"):
+                if not hyp.get("original_expression"):
                     self.registry.update_hypothesis(hypothesis_id, original_expression=cand["expression"])
                     hyp = self.registry.get_hypothesis(hypothesis_id) or hyp
-            variants = []
             for cand in initials:
-                if not cand["valid"]:
-                    continue
                 novelty, _ = compute_novelty_score(cand["expression"], hyp["settings"], existing)
                 variants.append({
+                    "hypothesis_id": hypothesis_id,
                     "stage": "initial",
                     "expression": cand["expression"],
                     "settings": dict(hyp["settings"]),
                     "novelty_score": novelty,
                     "lookbacks": cand["lookbacks"],
+                    "expression_fingerprint": cand["expression_fingerprint"],
+                    "operator_count": cand["operator_count"],
+                    "distinct_field_count": cand["distinct_field_count"],
+                    "validation_result": cand["validation_result"],
                 })
-        else:
+        elif allow_variations:
             variants = generate_variations(
                 hyp,
                 self.field_catalogue,
@@ -311,15 +331,23 @@ class OptimizationEngine:
         xr_plan = None
         raa_check = None
         if readiness["performance_qualified"]:
+            # Test elsewhere with the settings that worked, not the defaults.
+            tested = {**hyp, "settings": exp["settings"]}
             xr_plan = build_cross_region_candidates(
-                hyp,
+                tested,
                 exp["expression"],
                 self.field_catalogue,
                 self.operator_index,
                 self.regional_report,
                 max_operators=self.max_operators,
             )
+            known = {
+                (row["region"], row["universe"], row["delay"])
+                for row in self.registry.list_cross_region(hypothesis_id)
+            } | {(exp["region"], exp["universe"], exp["delay"])}
             for t in xr_plan["targets"]:
+                if (t["region"], t["universe"], t["delay"]) in known:
+                    continue  # keep earlier tests and their results
                 self.registry.upsert_cross_region(
                     hypothesis_id=hypothesis_id,
                     region=t["region"],
@@ -330,24 +358,25 @@ class OptimizationEngine:
                     expression=t["expression"],
                 )
             raa_check = check_raa_eligibility(
-                hyp,
+                tested,
                 exp["expression"],
                 self.field_catalogue,
                 self.operator_index,
                 self.regional_report,
                 max_operators=self.max_operators,
             )
-            self.registry.upsert_raa(
-                hypothesis_id=hypothesis_id,
-                status=raa_check["status"],
-                eligible=raa_check["eligible"],
-                supported_regions=raa_check["supported_regions"],
-                required_min_regions=raa_check["required_min_regions"],
-                config=raa_check["config"],
-                expression=exp["expression"],
-                limitation_reason=raa_check["limitation_reason"],
-            )
-            self.registry.update_hypothesis(hypothesis_id, raa_status=raa_check["status"])
+            if (self.registry.get_raa(hypothesis_id) or {}).get("experiment_id") is None:
+                self.registry.upsert_raa(
+                    hypothesis_id=hypothesis_id,
+                    status=raa_check["status"],
+                    eligible=raa_check["eligible"],
+                    supported_regions=raa_check["supported_regions"],
+                    required_min_regions=raa_check["required_min_regions"],
+                    config=raa_check["config"],
+                    expression=exp["expression"],
+                    limitation_reason=raa_check["limitation_reason"],
+                )
+                self.registry.update_hypothesis(hypothesis_id, raa_status=raa_check["status"])
 
         return {
             "hypothesis": updated_hyp,
@@ -366,16 +395,15 @@ class OptimizationEngine:
             hyp = self.registry.get_hypothesis(item["hypothesis_id"])
             if hyp is None:
                 continue
-            outcomes.append(
-                self._enqueue_candidate(
-                    hyp,
-                    item["expression"],
-                    item["settings"],
-                    stage=item.get("stage", "initial"),
-                    novelty=float(item.get("novelty_score") or 0.5),
-                    lookbacks=item.get("lookbacks"),
-                )
+            outcome = self._enqueue_candidate(
+                hyp,
+                item["expression"],
+                item["settings"],
+                stage=item.get("stage", "initial"),
+                novelty=float(item.get("novelty_score") or 0.5),
+                lookbacks=item.get("lookbacks"),
             )
+            outcomes.append({**outcome, "candidate": item})
         return outcomes
 
     def record_repair_comparison(self, repair_id: int, parent_metrics: dict, repaired_metrics: dict) -> bool | None:

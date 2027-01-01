@@ -248,6 +248,23 @@
   generator field-count distribution, and CLI shortcuts. Full suite: **223 passed**.
 
 
+## 2027-01-01 — Hypothesis optimization in the autonomous loop
+
+- Each cycle the loop learns from finished simulations, then fills up to
+  `hypothesis_optimization.max_open_candidates` (default 4) queue places with
+  repairs, regional tests, further expressions and new hypotheses. The template
+  generator fills the rest. Queue validation, daily caps, dry run and the
+  concurrency limit apply unchanged. Set `enabled: false` to turn it off.
+- Hypotheses whose best in-sample Sharpe stays below `min_sharpe_to_continue`
+  (default 1.0) stop after their initial expressions. Hypotheses with a
+  qualifying alpha stop after their regional tests.
+- An alpha that fails the loop's own rules, such as the test period, is no
+  longer marked `SUBMISSION_READY` by the hypothesis registry.
+- New hypotheses rotate through the field patterns and mix datasets.
+- `max_variations_per_hypothesis`, `max_repairs_per_hypothesis`,
+  `max_cross_region_targets` and the two `enable_*_validation` settings under
+  `hypothesis_optimization` now take effect.
+
 ## 2027-01-01 — Idea family limit
 
 - At most `autonomous.max_open_candidates_per_family` (default 2, `0` disables)

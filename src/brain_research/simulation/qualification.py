@@ -121,18 +121,40 @@ def _out_of_sample_sharpe(result):
     return _number(test_block.get("sharpe"))
 
 
-def _extract_platform_checks(result):
-    """Extract platform checks, preferring ones requested after simulation."""
+def _merged_checks(result):
+    """Return the alpha's checks, preferring ones requested after simulation."""
     is_block = _raw_alpha(result).get("is")
     checks = is_block.get("checks") if isinstance(is_block, dict) else []
     if not isinstance(checks, list):
         checks = []
     later = result.get("submission_checks") or []
     replaced = {item.get("name") for item in later if isinstance(item, dict)}
-    checks = [
+    return [
         item for item in checks
         if isinstance(item, dict) and item.get("name") not in replaced
     ] + later
+
+
+def with_submission_checks(result):
+    """Return a copy whose metrics and checks include later submission checks."""
+    raw_alpha = _raw_alpha(result)
+    is_block = raw_alpha.get("is")
+    return {
+        **result,
+        "metrics": _result_metrics(result),
+        "raw_alpha": {
+            **raw_alpha,
+            "is": {
+                **(is_block if isinstance(is_block, dict) else {}),
+                "checks": _merged_checks(result),
+            },
+        },
+    }
+
+
+def _extract_platform_checks(result):
+    """Sort platform checks into all, failed and pending."""
+    checks = _merged_checks(result)
     cleaned = []
     failed = []
     pending = []
