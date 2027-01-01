@@ -248,6 +248,12 @@
   generator field-count distribution, and CLI shortcuts. Full suite: **223 passed**.
 
 
+## 2027-01-01 — Idea family limit
+
+- At most `autonomous.max_open_candidates_per_family` (default 2, `0` disables)
+  candidates of one idea family can be queued or running at a time. Without it
+  the top-ranked family filled the whole queue.
+
 ## 2027-01-01 — Hypothesis repair fixes
 
 - **Lookback repairs change only lookback windows.** They used to rewrite the
