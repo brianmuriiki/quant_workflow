@@ -633,6 +633,15 @@ class HypothesisRegistry:
         self.conn.commit()
         return int(cursor.lastrowid)
 
+    def link_repair(self, repair_id: int, experiment_id: int | None, rejection_reason: str | None) -> None:
+        """Record which experiment tests a repair, or why it was not queued."""
+        self.conn.execute(
+            "UPDATE hypothesis_repairs SET repaired_experiment_id = ?, "
+            "rejection_reason = ? WHERE id = ?",
+            (experiment_id, rejection_reason, repair_id),
+        )
+        self.conn.commit()
+
     def list_repairs(self, hypothesis_id: str | None = None) -> list[dict]:
         if hypothesis_id:
             rows = self.conn.execute(
