@@ -248,6 +248,27 @@
   generator field-count distribution, and CLI shortcuts. Full suite: **223 passed**.
 
 
+## 2027-01-01 — Loop safety and alpha evidence
+
+- **`BRAIN_DRY_RUN` now works** (environment or `.env`): when true, nothing is
+  submitted or polled even if the config is live. It can never turn live mode
+  on. **A `.env` copied from `.env.example` contains `BRAIN_DRY_RUN=true`; set
+  it to `false` to keep running live.**
+- **Single instance**: a second loop now exits without touching the running
+  one's status or pending stop request, and taking the lock is atomic.
+- **Daily cap**: the loop keeps collecting running simulations and requested
+  checks before stopping with `limit_reached`.
+- **Catalogue sync**: bounded passes continue through all datasets of a
+  configuration instead of repeating the first ones, and a configuration that
+  returns no fields no longer blocks the rotation.
+- **Stricter qualification** (`simulation_policy`):
+  - `require_correlation_checks`: for alphas that otherwise qualify, the loop
+    calls `GET /alphas/<id>/check` (read-only) and waits for the self-correlation
+    result, and production correlation when BRAIN lists it.
+  - `test_period: P1Y` and `min_test_sharpe: 1.0`: simulations hold back the last
+    year, and its Sharpe must exceed the minimum. Results simulated without a
+    test period no longer qualify.
+
 ## 2027-01-01 — Loop reliability fixes
 
 - **Stuck jobs**: a simulation with no final state after

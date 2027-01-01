@@ -135,6 +135,14 @@ def build_status_report(conn, config, policy):
                 "completed successful simulation with actual Sharpe > "
                 "target and Fitness > target, exactly 2 or 3 distinct "
                 "verified fields, unique fingerprint"
+                + (
+                    ", completed correlation checks"
+                    if policy.require_correlation_checks else ""
+                )
+                + (
+                    f", test-period Sharpe > {policy.min_test_sharpe}"
+                    if policy.test_period else ""
+                )
             ),
         },
         "counts": {

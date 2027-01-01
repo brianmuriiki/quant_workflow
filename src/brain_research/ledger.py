@@ -149,6 +149,19 @@ CREATE TABLE IF NOT EXISTS simulation_state (
 );
 '''
 
+SUBMISSION_CHECK_SCHEMA = '''
+CREATE TABLE IF NOT EXISTS submission_checks (
+ alpha_id TEXT PRIMARY KEY,
+ status TEXT NOT NULL CHECK (status IN ('computing', 'completed', 'failed')),
+ checks_json TEXT,
+ failures INTEGER NOT NULL DEFAULT 0,
+ last_error TEXT,
+ first_requested_at TEXT NOT NULL,
+ updated_at TEXT NOT NULL,
+ next_request_at TEXT
+);
+'''
+
 SIMULATION_INDEX_SCHEMA = '''
 CREATE INDEX IF NOT EXISTS idx_sim_jobs_experiment
  ON simulation_jobs(experiment_id);
@@ -165,6 +178,7 @@ EXTENDED_SCHEMA = (
     + SIMULATION_JOBS_SCHEMA
     + SIMULATION_RESULTS_SCHEMA
     + SIMULATION_STATE_SCHEMA
+    + SUBMISSION_CHECK_SCHEMA
     + SIMULATION_INDEX_SCHEMA
 )
 

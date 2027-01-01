@@ -13,7 +13,12 @@ import math
 
 from brain_research.ledger import get_experiment
 from brain_research.simulation.queue import get_job
-from brain_research.simulation.results import list_simulation_results
+from brain_research.simulation.results import (
+    PRODUCTION_CORRELATION_CHECK_NAMES,
+    SELF_CORRELATION_CHECK_NAMES,
+    extract_alpha_metrics,
+    list_simulation_results,
+)
 
 TERMINAL_SUCCESS_STATUSES = {"COMPLETE", "WARNING"}
 
@@ -28,6 +33,19 @@ def _number(value):
 
 
 def _result_metrics(result):
+    """Return stored metrics plus correlations from later checks."""
+    metrics = _stored_metrics(result)
+    checks = result.get("submission_checks")
+    if not checks:
+        return metrics
+    later = extract_alpha_metrics({"is": {"checks": checks}})["metrics"]
+    return {
+        **metrics,
+        **{key: value for key, value in later.items() if value is not None},
+    }
+
+
+def _stored_metrics(result):
     metrics = result.get("metrics")
     if isinstance(metrics, dict):
         return metrics
@@ -58,8 +76,29 @@ def _experiment_field_ids(experiment):
     return []
 
 
-def _extract_platform_checks(result):
-    """Extract recorded platform eligibility checks from raw_alpha_json."""
+def unresolved_correlation_checks(checks):
+    """Return correlation checks that BRAIN has not decided yet.
+
+    Self-correlation must be present. Production correlation counts only when
+    BRAIN lists it for the alpha.
+    """
+    outcomes = {
+        str(item.get("name") or "").upper(): str(
+            item.get("result") or ""
+        ).upper()
+        for item in checks
+        if isinstance(item, dict)
+    }
+    names = SELF_CORRELATION_CHECK_NAMES | (
+        PRODUCTION_CORRELATION_CHECK_NAMES & outcomes.keys()
+    )
+    return sorted(
+        name for name in names
+        if outcomes.get(name) not in ("PASS", "WARNING", "FAIL")
+    )
+
+
+def _raw_alpha(result):
     raw_alpha = result.get("raw_alpha")
     if not isinstance(raw_alpha, dict):
         raw_text = result.get("raw_alpha_json")
@@ -71,10 +110,29 @@ def _extract_platform_checks(result):
                 raw_alpha = {}
         else:
             raw_alpha = {}
-    is_block = raw_alpha.get("is")
+    return raw_alpha
+
+
+def _out_of_sample_sharpe(result):
+    """Return BRAIN's Sharpe for the held-out test period, if reported."""
+    test_block = _raw_alpha(result).get("test")
+    if not isinstance(test_block, dict):
+        return None
+    return _number(test_block.get("sharpe"))
+
+
+def _extract_platform_checks(result):
+    """Extract platform checks, preferring ones requested after simulation."""
+    is_block = _raw_alpha(result).get("is")
     checks = is_block.get("checks") if isinstance(is_block, dict) else []
     if not isinstance(checks, list):
         checks = []
+    later = result.get("submission_checks") or []
+    replaced = {item.get("name") for item in later if isinstance(item, dict)}
+    checks = [
+        item for item in checks
+        if isinstance(item, dict) and item.get("name") not in replaced
+    ] + later
     cleaned = []
     failed = []
     pending = []
@@ -163,6 +221,22 @@ def evaluate_result_qualification(result, policy, experiment=None):
     platform_checks, failed_checks, pending_checks = _extract_platform_checks(result)
     self_corr = _number(metrics.get("self_correlation"))
     prod_corr = _number(metrics.get("production_correlation"))
+    test_sharpe = _out_of_sample_sharpe(result)
+    if policy.require_correlation_checks:
+        unresolved = unresolved_correlation_checks(platform_checks)
+        if unresolved:
+            reasons.append(
+                "Correlation checks not completed: "
+                + ", ".join(unresolved) + "."
+            )
+    if policy.test_period:
+        if test_sharpe is None:
+            reasons.append("Out-of-sample Sharpe is missing.")
+        elif not test_sharpe > policy.min_test_sharpe:
+            reasons.append(
+                f"Out-of-sample Sharpe {test_sharpe} does not exceed "
+                f"{policy.min_test_sharpe}."
+            )
     platform_submitable = bool(
         len(reasons) == 0
         and len(failed_checks) == 0
@@ -177,6 +251,7 @@ def evaluate_result_qualification(result, policy, experiment=None):
         "reasons": reasons,
         "sharpe": sharpe,
         "fitness": fitness,
+        "test_sharpe": test_sharpe,
         "target_sharpe": target_sharpe,
         "target_fitness": target_fitness,
         "allowed_distinct_field_counts": sorted(allowed_counts),
@@ -239,6 +314,7 @@ def qualifying_alphas(conn, policy):
                     "neutralization": result.get("neutralization"),
                     "sharpe": evaluation["sharpe"],
                     "fitness": evaluation["fitness"],
+                    "test_sharpe": evaluation["test_sharpe"],
                     "metrics": _result_metrics(result),
                     "simulation_status": result.get("simulation_status"),
                     "classification": result.get("classification"),

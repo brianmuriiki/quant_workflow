@@ -27,7 +27,8 @@ Hard prohibitions remain enforced in code and config:
   `SUBMISSION_UNKNOWN` and block further submissions until reconciled
 - Global max concurrency: **4** active simulations across all regions/universes
 - Strict distinct-field rule: **exactly 2 or 3 distinct data fields**
-- Qualification target: **10** distinct qualifying alphas with actual completed
+- Qualification target: **10** distinct qualifying alphas, each with completed
+  correlation checks and a test-period Sharpe above 1.0, and with actual completed
   results meeting **`Sharpe > 2.2` AND `Fitness > 1.0`** simultaneously
 
 ## Core commands

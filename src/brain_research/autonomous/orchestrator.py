@@ -45,6 +45,10 @@ from brain_research.ledger import (
 from brain_research.regional_intelligence import (
     load_regional_intelligence,
 )
+from brain_research.simulation.checks import (
+    alphas_awaiting_checks,
+    request_submission_checks,
+)
 from brain_research.simulation.exceptions import (
     AmbiguousSubmissionError,
     AuthenticationExpiredError,
@@ -181,7 +185,10 @@ def _choose_sync_target(plan, regional_report, field_catalogue, sync_cursor):
         item for item in plan
         if counts.get((item.get("region"), item.get("universe"), int(item.get("delay", 1))), 0) == 0
     ]
-    pool = unsynced if unsynced else plan
+    # After one full rotation stop prioritizing, otherwise a configuration
+    # that never returns fields would keep the others from being synced again.
+    first_pass = int(sync_cursor or 0) < len(plan)
+    pool = unsynced if unsynced and first_pass else plan
     idx = int(sync_cursor or 0) % len(pool)
     return pool[idx], int(sync_cursor or 0) + 1
 
@@ -250,22 +257,29 @@ def _pid_alive(pid):
 def acquire_lock(lock_path):
     path = Path(lock_path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    if path.exists():
-        try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            data = {}
-        pid = data.get("pid")
-        if pid and _pid_alive(pid) and int(pid) != os.getpid():
-            raise RuntimeError(
-                f"Autonomous run lock is already held by PID {pid}: {path}"
-            )
     payload = {"pid": os.getpid(), "acquired_at": utc_now()}
-    path.write_text(
+    temporary = path.with_name(f"{path.name}.{os.getpid()}.tmp")
+    temporary.write_text(
         json.dumps(payload, indent=2, sort_keys=True) + "\n",
         encoding="utf-8",
     )
-    return path
+    try:
+        while True:
+            try:
+                # Linking is atomic, so two instances starting together
+                # cannot both take the lock.
+                os.link(temporary, path)
+                return path
+            except FileExistsError:
+                pid = _load_json(path, {}).get("pid")
+                if pid and _pid_alive(pid) and int(pid) != os.getpid():
+                    raise RuntimeError(
+                        "Autonomous run lock is already held by PID "
+                        f"{pid}: {path}"
+                    ) from None
+                path.unlink(missing_ok=True)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def release_lock(lock_path):
@@ -532,6 +546,18 @@ def run_autonomous(
         path.parent.mkdir(parents=True, exist_ok=True)
     logger = _configure_logger(paths["log_path"])
 
+    # Take the lock before touching shared files: a second instance must not
+    # overwrite the running one's status or cancel its stop request.
+    try:
+        acquire_lock(paths["lock_path"])
+    except RuntimeError as exc:
+        return {
+            "status": None,
+            "state": "lock_held",
+            "stop_reason": str(exc),
+            "lock_error": str(exc),
+        }
+
     # Database integrity check before mutating anything.
     ok_db, db_err = _check_db_integrity(conn)
     if not ok_db:
@@ -543,6 +569,7 @@ def run_autonomous(
         _atomic_json(paths["status_path"], status)
         append_event(paths["events_path"], "database_error", {"error": db_err})
         _log_structured(logger, "database_error", {"error": db_err})
+        release_lock(paths["lock_path"])
         return {"status": status, "state": "database_error", "stop_reason": db_err}
 
     if field_catalogue is None:
@@ -588,15 +615,6 @@ def run_autonomous(
         "dry_run": dry_run,
         "resumed": bool(previous_status),
     })
-
-    try:
-        acquire_lock(paths["lock_path"])
-    except RuntimeError as exc:
-        status["state"] = "lock_held"
-        status["stop_reason"] = str(exc)
-        status["updated_at"] = utc_now()
-        _atomic_json(paths["status_path"], status)
-        return {"status": status, "lock_error": str(exc)}
 
     stop_signal = {"requested": False, "reason": None}
 
@@ -736,6 +754,14 @@ def run_autonomous(
                             paths["events_path"],
                             "monitor_cycle",
                             status["last_monitor"],
+                        )
+
+                # 1b. Ask for the checks simulations leave pending (read-only).
+                if not dry_run and adapter is not None:
+                    checked = request_submission_checks(conn, adapter, policy)
+                    if checked and checked["status"] != "computing":
+                        append_event(
+                            paths["events_path"], "submission_checks", checked
                         )
 
                 progress = _update_status_from_db(status, conn, policy)
@@ -993,6 +1019,14 @@ def run_autonomous(
                         )
                     except LiveConfirmationRequired:
                         raise
+                    except SubmissionLimitError as exc:
+                        # Submit nothing more, but collect what is already
+                        # running before stopping.
+                        if not snapshot["active"] and not (
+                            alphas_awaiting_checks(conn, policy)
+                        ):
+                            raise
+                        submit_result["stopped_reason"] = str(exc)
                     except QueueRejectionError as exc:
                         # run_simulations already marked the offending job
                         # failed/quarantined. Do not touch unrelated queued jobs.
@@ -1045,6 +1079,9 @@ def run_autonomous(
                 status["last_heartbeat"] = utc_now()
                 status["updated_at"] = utc_now()
                 _update_status_from_db(status, conn, policy)
+                status["submissions_paused_reason"] = submit_result.get(
+                    "stopped_reason"
+                )
                 _atomic_json(paths["status_path"], status)
                 append_event(paths["events_path"], "iteration_completed", {
                     "cycle_index": cycle_index,
