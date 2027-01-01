@@ -34,6 +34,10 @@ class DatasetRateLimitError(DatasetIngestionError):
     pass
 
 
+class DatasetAuthenticationError(DatasetIngestionError):
+    """Raised when BRAIN returns HTTP 401 or 403."""
+
+
 def utc_now():
     return datetime.now(timezone.utc).isoformat()
 
@@ -158,7 +162,7 @@ def fetch_dataset_page(
         )
 
     if response.status_code in (401, 403):
-        raise DatasetIngestionError(
+        raise DatasetAuthenticationError(
             f"Authentication or permission error: HTTP "
             f"{response.status_code}"
         )

@@ -631,7 +631,7 @@ checks before treating a candidate as high-conviction.
 | `SimulationPolicyError` | One or more policy gates are missing/invalid (e.g. `allow_automatic_submission` false, alpha/live flags true, bad limits). Fix `config/research.yaml`. |
 | `LiveConfirmationRequired` | Missing `--confirm-live`. Review the dry-run payload first, then pass it only if you intend a live run. |
 | Job stays `queued`, `Stopped: Concurrent simulation limit reached` | Four simulations are already active (`max_concurrent_simulations: 4`). Monitor the active jobs; submit remaining queued jobs after a slot frees. |
-| `AmbiguousSubmissionError` / job status `ambiguous` | The POST outcome is unknown. **Do not resubmit.** Verify acceptance on the BRAIN platform manually; it counts toward limits until resolved. |
+| `AmbiguousSubmissionError` / job status `ambiguous` | The POST outcome is unknown. **Do not resubmit.** Verify acceptance on the BRAIN platform manually; it counts toward limits until resolved. Then run `scripts/simulation_queue.py reconcile --job-id N` with `--accepted SIMULATION_ID`, `--not-accepted`, or `--abandon`. |
 | `SimulationTimeoutError` / monitoring timed out | Polling exceeded `max_wait_seconds`. Job remains resumable; run `monitor_simulations.py --once` later. |
 | `PollingNetworkError` | Recorded in `last_poll_error`; job preserved. Rerun monitoring later. |
 | `AlphaDetailsUnavailableError` (503/`Retry-After`) | Alpha metrics are still computing. Job stays pending; poll again later. |

@@ -36,6 +36,10 @@ class FieldRateLimitError(FieldIngestionError):
     pass
 
 
+class FieldAuthenticationError(FieldIngestionError):
+    """Raised when BRAIN returns HTTP 401 or 403."""
+
+
 def utc_now():
     return datetime.now(timezone.utc).isoformat()
 
@@ -200,7 +204,7 @@ def fetch_field_page(
         )
 
     if response.status_code in (401, 403):
-        raise FieldIngestionError(
+        raise FieldAuthenticationError(
             f"Authentication or permission error: "
             f"HTTP {response.status_code}"
         )

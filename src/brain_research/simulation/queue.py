@@ -7,6 +7,7 @@ enabled. Every queued candidate is re-validated before a submission attempt.
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timezone
 
 from brain_research.brain_api import (
@@ -22,6 +23,7 @@ from brain_research.ledger import (
     get_experiment,
     get_state,
     set_state,
+    update_experiment_simulation_info,
     utc_now,
 )
 from brain_research.simulation.exceptions import (
@@ -47,6 +49,9 @@ SUBMITTED_SIMULATION_STATUSES = {
 }
 
 ACTIVE_JOB_STATUSES = ("submitting", "submitted", "running", "ambiguous")
+
+# Job released because it never reached a final state (see monitor.py).
+STALLED_ERROR_CODE = "stalled"
 
 QUEUE_PAUSED_KEY = "simulation_queue_paused"
 QUEUE_PAUSE_REASON_KEY = "simulation_queue_pause_reason"
@@ -552,6 +557,102 @@ def enqueue_experiment(
         },
     )
     return get_job(conn, job_id)
+
+
+def reconcile_job(
+    conn, job_id, *, simulation_id=None, not_accepted=False, abandon=False
+):
+    """Apply a human decision to an ambiguous or stalled job (no network).
+
+    Exactly one resolution is required:
+
+    * ``simulation_id``: BRAIN accepted it; resume polling that simulation.
+    * ``not_accepted``: BRAIN never received it; return it to the queue.
+    * ``abandon``: give up on it; it is never resubmitted.
+
+    A stalled job was accepted, so only polling its own simulation can resume.
+    """
+    if sum((simulation_id is not None, not_accepted, abandon)) != 1:
+        raise ValueError(
+            "Choose exactly one of simulation_id, not_accepted or abandon."
+        )
+    job = get_job(conn, job_id)
+    if job is None:
+        raise ValueError(f"Simulation job {job_id} not found.")
+
+    stalled = (
+        job["status"] == "failed" and job["error_code"] == STALLED_ERROR_CODE
+    )
+    if job["status"] != "ambiguous" and not stalled:
+        raise ValueError(
+            f"Job {job_id} is {job['status']!r}; only ambiguous or stalled "
+            "jobs can be reconciled."
+        )
+    if stalled and simulation_id != job["simulation_id"]:
+        raise ValueError(
+            f"Job {job_id} stalled after BRAIN accepted it; it can only "
+            f"resume as simulation {job['simulation_id']}."
+        )
+
+    cleared = {
+        "completed_at": None,
+        "error_code": None,
+        "error_message": None,
+        "last_poll_error": None,
+        "last_polled_at": None,
+        "last_poll_metadata_json": None,
+    }
+    if simulation_id is not None:
+        if not re.fullmatch(r"[A-Za-z0-9_-]+", simulation_id):
+            raise ValueError(f"Invalid simulation id: {simulation_id!r}.")
+        other = conn.execute(
+            "SELECT id FROM simulation_jobs WHERE simulation_id = ? "
+            "AND id != ?",
+            (simulation_id, job_id),
+        ).fetchone()
+        if other is not None:
+            raise ValueError(
+                f"Simulation {simulation_id} already belongs to job "
+                f"{other['id']}."
+            )
+        resolution, experiment_status = "accepted", "submitted"
+        updates = {
+            **cleared,
+            "status": "submitted",
+            "simulation_id": simulation_id,
+            "submitted_at": (
+                job["submitted_at"]
+                or job["request_metadata"].get("submission_attempted_at")
+                or utc_now()
+            ),
+        }
+    elif not_accepted:
+        resolution, experiment_status = "not_accepted", "not_submitted"
+        updates = {**cleared, "status": "queued", "submitted_at": None}
+    else:
+        resolution, experiment_status = "abandoned", "failed"
+        updates = {
+            "status": "failed",
+            "completed_at": utc_now(),
+            "error_code": "abandoned",
+        }
+
+    update_experiment_simulation_info(
+        conn, job["experiment_id"], simulation_status=experiment_status
+    )
+    add_event(
+        conn,
+        job["experiment_id"],
+        "simulation_reconciled",
+        {
+            "job_id": job_id,
+            "resolution": resolution,
+            "previous_status": job["status"],
+            "previous_error_code": job["error_code"],
+            "simulation_id": simulation_id,
+        },
+    )
+    return update_job(conn, job_id, **updates)
 
 
 def submission_usage(conn, policy, now=None):

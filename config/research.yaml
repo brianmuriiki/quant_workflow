@@ -118,6 +118,7 @@ autonomous:
   poll_interval_seconds: 10
   idle_sleep_seconds: 20
   max_iterations: 0
+  max_job_runtime_seconds: 3600
   max_consecutive_errors: 5
   max_consecutive_rate_limits: 3
   queued_candidate_buffer: 8

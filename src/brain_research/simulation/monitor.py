@@ -9,9 +9,11 @@ and are recorded in ``missing_metrics``.
 from __future__ import annotations
 
 import time
+from datetime import datetime
 
 from brain_research.ledger import (
     add_event,
+    get_events,
     get_experiment,
     update_experiment_simulation_info,
     utc_now,
@@ -24,7 +26,11 @@ from brain_research.simulation.exceptions import (
     RateLimitError,
     SimulationTimeoutError,
 )
-from brain_research.simulation.queue import get_job, update_job
+from brain_research.simulation.queue import (
+    STALLED_ERROR_CODE,
+    get_job,
+    update_job,
+)
 from brain_research.simulation.results import (
     CORRELATION_KEYS,
     METRIC_KEYS,
@@ -109,6 +115,70 @@ def _poll_metadata(sim_result, now, extra=None):
     return meta
 
 
+def _close_job(conn, job, result, filters):
+    """Propagate a stored result to the experiment, event log and job.
+
+    Every step is safe to repeat and the job row is closed last, so an
+    interrupted run leaves the job pending and the next poll finishes it.
+    """
+    failed = result["classification"] == "ERROR"
+    details = {
+        "job_id": job["id"],
+        "simulation_id": job.get("simulation_id"),
+        "simulation_status": result.get("simulation_status"),
+        "classification": result["classification"],
+    }
+    if failed:
+        event_type = "simulation_failed"
+        details["error_message"] = result.get("error_message")
+        update_experiment_simulation_info(
+            conn, job["experiment_id"], simulation_status="error"
+        )
+    else:
+        event_type = "simulation_completed"
+        metrics = result.get("metrics") or {}
+        evaluation = evaluate_performance(metrics, filters)
+        details.update({
+            "alpha_id": result.get("alpha_id"),
+            "available_metrics": result.get("available_metrics") or [],
+            "missing_metrics": result.get("missing_metrics") or [],
+            "metrics": metrics,
+            "passed_targets": evaluation["passed_targets"],
+            "failed_targets": evaluation["failed_targets"],
+            "unavailable_metrics": evaluation["unavailable_metrics"],
+        })
+        update_experiment_simulation_info(
+            conn,
+            job["experiment_id"],
+            simulation_status=result["classification"].lower(),
+            simulation_metrics=metrics,
+            alpha_id=result.get("alpha_id"),
+        )
+
+    already_logged = any(
+        event["event_type"] == event_type
+        and event["details"].get("job_id") == job["id"]
+        for event in get_events(conn, job["experiment_id"])
+    )
+    if not already_logged:
+        add_event(conn, job["experiment_id"], event_type, details)
+
+    status = "failed" if failed else "completed"
+    update_job(
+        conn,
+        job["id"],
+        status=status,
+        completed_at=result.get("completion_at"),
+        error_code=(
+            str(result.get("simulation_status") or "error").lower()
+            if failed else None
+        ),
+        error_message=result.get("error_message") if failed else None,
+        last_poll_error=None,
+    )
+    return {"status": status, "result": get_result_for_job(conn, job["id"])}
+
+
 def _finalize_failure(
     conn,
     job,
@@ -125,7 +195,7 @@ def _finalize_failure(
     missing = list(metrics.keys())
     context = _candidate_context(conn, job)
 
-    store_simulation_result(
+    stored = store_simulation_result(
         conn,
         job_id=job["id"],
         experiment_id=job["experiment_id"],
@@ -151,34 +221,7 @@ def _finalize_failure(
         raw_alpha=None,
         response_metadata=response_metadata or {},
     )
-    update_job(
-        conn,
-        job["id"],
-        status="failed",
-        completed_at=now,
-        error_code=str(simulation_status or "error").lower(),
-        error_message=error_message,
-        last_poll_error=None,
-    )
-    update_experiment_simulation_info(
-        conn,
-        job["experiment_id"],
-        simulation_status="error",
-    )
-    add_event(
-        conn,
-        job["experiment_id"],
-        "simulation_failed",
-        {
-            "job_id": job["id"],
-            "simulation_id": job.get("simulation_id"),
-            "simulation_status": simulation_status,
-            "classification": "ERROR",
-            "error_message": error_message,
-        },
-    )
-    result = get_result_for_job(conn, job["id"])
-    return {"status": "failed", "result": result}
+    return _close_job(conn, job, stored, filters)
 
 
 def _finalize_success(
@@ -194,8 +237,9 @@ def _finalize_success(
     alpha_id = extract_alpha_id(body)
     alpha_body = (alpha_result or {}).get("body") or {}
     extracted = extract_alpha_metrics(alpha_body)
-    evaluation = evaluate_performance(extracted["metrics"], filters)
-    classification = evaluation["classification"]
+    classification = evaluate_performance(
+        extracted["metrics"], filters
+    )["classification"]
     metrics = extracted["metrics"]
 
     response_metadata = {
@@ -204,7 +248,7 @@ def _finalize_success(
     }
     context = _candidate_context(conn, job)
 
-    store_simulation_result(
+    stored = store_simulation_result(
         conn,
         job_id=job["id"],
         experiment_id=job["experiment_id"],
@@ -230,52 +274,102 @@ def _finalize_success(
         raw_alpha=alpha_body,
         response_metadata=response_metadata,
     )
-    update_job(
-        conn,
-        job["id"],
-        status="completed",
-        completed_at=now,
-        error_code=None,
-        error_message=None,
-        last_poll_error=None,
-        simulation_id=job.get("simulation_id"),
-    )
-    update_experiment_simulation_info(
-        conn,
-        job["experiment_id"],
-        simulation_status=classification.lower(),
-        simulation_metrics=metrics,
-        alpha_id=alpha_id,
-    )
-    add_event(
-        conn,
-        job["experiment_id"],
-        "simulation_completed",
-        {
-            "job_id": job["id"],
-            "simulation_id": job.get("simulation_id"),
-            "alpha_id": alpha_id,
-            "simulation_status": sim_result.get("status"),
-            "classification": classification,
-            "available_metrics": extracted["available_metrics"],
-            "missing_metrics": extracted["missing_metrics"],
-            "metrics": metrics,
-            "passed_targets": evaluation["passed_targets"],
-            "failed_targets": evaluation["failed_targets"],
-            "unavailable_metrics": evaluation["unavailable_metrics"],
-        },
-    )
-    result = get_result_for_job(conn, job["id"])
-    return {"status": "completed", "result": result}
+    return _close_job(conn, job, stored, filters)
 
 
 def _record_poll_error(conn, job, exc, now):
+    current = get_job(conn, job["id"]) or job
+    metadata = dict(current.get("last_poll_metadata") or {})
+    metadata["last_error"] = {
+        "type": type(exc).__name__,
+        "status_code": (getattr(exc, "metadata", None) or {}).get(
+            "status_code"
+        ),
+        "at": now,
+    }
     update_job(
         conn,
         job["id"],
         last_poll_error=f"{type(exc).__name__}: {exc}",
+        last_poll_metadata_json=metadata,
         last_polled_at=now,
     )
+
+
+def _platform_answered(job):
+    """Return True when the last poll got a real answer about this job.
+
+    Connection failures, 429, auth errors and 5xx say nothing about the job.
+    """
+    metadata = job.get("last_poll_metadata") or {}
+    error = metadata.get("last_error")
+    if error is not None:
+        code = error.get("status_code")
+    else:
+        code = (metadata.get("response_metadata") or {}).get(
+            "status_code", 200
+        )
+    return isinstance(code, int) and (
+        code == 200 or (400 <= code < 500 and code not in (401, 403, 429))
+    )
+
+
+def release_stalled_jobs(conn, max_runtime_seconds, now=None):
+    """Free slots held by jobs still unfinished after ``max_runtime_seconds``.
+
+    A job is released only if BRAIN answered a poll made after its deadline,
+    so downtime or an outage never discards a simulation that has finished.
+    No result is recorded and nothing is resubmitted. ``reconcile_job`` can
+    resume polling a released job.
+    """
+    timestamp = now or _utc_now()
+    released = []
+    if not max_runtime_seconds or max_runtime_seconds <= 0:
+        return released
+
+    for job in pending_jobs(conn):
+        if not job.get("submitted_at") or not job.get("last_polled_at"):
+            continue
+        runtime = (
+            datetime.fromisoformat(job["last_polled_at"])
+            - datetime.fromisoformat(job["submitted_at"])
+        ).total_seconds()
+        if (
+            runtime <= max_runtime_seconds
+            or not _platform_answered(job)
+            or get_result_for_job(conn, job["id"]) is not None
+        ):
+            continue
+
+        message = (
+            f"No final state {int(runtime)}s after submission "
+            f"(limit {int(max_runtime_seconds)}s); slot released without a "
+            "result."
+        )
+        update_experiment_simulation_info(
+            conn, job["experiment_id"], simulation_status="failed"
+        )
+        add_event(
+            conn,
+            job["experiment_id"],
+            "simulation_stalled",
+            {
+                "job_id": job["id"],
+                "simulation_id": job.get("simulation_id"),
+                "runtime_seconds": int(runtime),
+                "last_poll_error": job.get("last_poll_error"),
+            },
+        )
+        update_job(
+            conn,
+            job["id"],
+            status="failed",
+            completed_at=timestamp,
+            error_code=STALLED_ERROR_CODE,
+            error_message=message,
+        )
+        released.append(job["id"])
+    return released
 
 
 def poll_once(conn, job_or_id, adapter, policy, filters, now=None):
@@ -325,13 +419,12 @@ def poll_once(conn, job_or_id, adapter, policy, filters, now=None):
 
     existing = get_result_for_job(conn, job["id"])
     if existing is not None:
-        return {
-            "status": "completed" if existing["classification"] != "ERROR"
-            else "failed",
-            "result": existing,
-            "terminal": True,
-            "network_calls": False,
-        }
+        # A previous run stopped between storing the result and closing the
+        # job. Finish that now, otherwise the job holds its slot forever.
+        outcome = _close_job(conn, job, existing, filters)
+        outcome["terminal"] = True
+        outcome["network_calls"] = False
+        return outcome
 
     location = job.get("location_url") or job.get("simulation_id")
     if not location:
@@ -612,9 +705,15 @@ def monitor_job(
 
 
 def pending_jobs(conn):
+    """Return pending jobs, least recently polled first.
+
+    A pass stops at the first polling error, so a fixed order would let one
+    broken job keep every later job from ever being polled.
+    """
     rows = conn.execute(
         "SELECT id FROM simulation_jobs WHERE status IN "
-        "('submitted', 'running') ORDER BY id"
+        "('submitted', 'running') "
+        "ORDER BY COALESCE(last_polled_at, ''), id"
     ).fetchall()
     return [get_job(conn, row["id"]) for row in rows]
 
