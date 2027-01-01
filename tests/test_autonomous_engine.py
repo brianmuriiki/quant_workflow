@@ -210,6 +210,7 @@ def _fixture_config(tmp_path, *, max_qualifying=10, max_concurrent=4, max_day=10
             "max_consecutive_errors": 3,
             "queued_candidate_buffer": 8,
             "candidates_per_cycle": 4,
+            "max_open_candidates_per_family": 0,  # see test_family_limit.py
             "max_submissions_per_iteration": 4,
             "fair_scheduling": True,
             "sync_enabled": False,

@@ -128,6 +128,8 @@ autonomous:
   max_consecutive_rate_limits: 3
   queued_candidate_buffer: 8
   candidates_per_cycle: 4
+  # Queued and running candidates allowed per idea family (0 = no limit).
+  max_open_candidates_per_family: 2
   max_submissions_per_iteration: 4
   fair_scheduling: true
   sync_enabled: true

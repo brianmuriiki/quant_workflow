@@ -17,6 +17,7 @@ from pathlib import Path
 from brain_research.alpha_research.engine import build_candidate
 from brain_research.autonomous.feedback import (
     candidate_priority_from_feedback,
+    experiment_family,
     rank_generation_options,
 )
 from brain_research.expression_intelligence.templates import (
@@ -212,6 +213,16 @@ def _existing_candidate_fingerprints(conn):
     return values
 
 
+def _open_family_counts(conn):
+    """Count queued and running candidates per idea family."""
+    counts = defaultdict(int)
+    for job in list_jobs(conn):
+        if job["status"] not in ("completed", "failed"):
+            experiment = get_experiment(conn, job["experiment_id"])
+            counts[experiment_family(experiment)] += 1
+    return counts
+
+
 def _select_field_tuple(pool, count, offset, step):
     if len(pool) < count:
         return None
@@ -374,6 +385,17 @@ def generate_candidates(
     field_count_distribution = defaultdict(int)
     failed_field_sets = set(feedback.get("failed_field_sets") or [])
 
+    # Refills usually ask for one candidate at a time, so the limit has to
+    # cover what is already queued or running, not just this call.
+    family_limit = int(
+        config.get("autonomous", {}).get("max_open_candidates_per_family", 2)
+    )
+    open_families = _open_family_counts(conn)
+
+    def family_is_full(key):
+        count = open_families.get(key, 0) + family_counts.get(key, 0)
+        return 0 < family_limit <= count
+
     seed = int(config.get("autonomous", {}).get("seed", 20270101))
     default_decay = int(
         (config.get("alpha_generation") or {}).get("default_decay", 5)
@@ -434,6 +456,9 @@ def generate_candidates(
         for family in rotated_families:
             if candidates_created >= limit:
                 break
+            if family_is_full(family.get("key")):
+                skipped["family_limit_reached"] += 1
+                continue
             templates = available_templates(
                 family.get("template_family"), operator_names
             )
@@ -468,7 +493,9 @@ def generate_candidates(
             )
 
             for template in ordered_templates:
-                if candidates_created >= limit:
+                if candidates_created >= limit or family_is_full(
+                    family.get("key")
+                ):
                     break
                 field_count = int(template.get("field_count", 2))
                 if field_count not in allowed_counts:
@@ -727,7 +754,9 @@ def generate_candidates(
         if candidates_created < limit and len(fields) >= min(allowed_counts):
             dyn_counts = sorted(allowed_counts)
             for attempt in range(32):
-                if candidates_created >= limit:
+                if candidates_created >= limit or family_is_full(
+                    "dynamic_synthesis"
+                ):
                     break
                 variation = _stable_int(seed, cycle_index, config_key, "dynamic", attempt)
                 field_count = dyn_counts[variation % len(dyn_counts)]

@@ -80,6 +80,13 @@ def _operator_ids(experiment):
     return []
 
 
+def experiment_family(experiment):
+    """Return the idea family recorded in an experiment's notes."""
+    notes = str((experiment or {}).get("notes") or "")
+    match = re.search(r"family\s+([a-z0-9_]+)", notes, re.I)
+    return match.group(1).lower() if match else "unknown"
+
+
 def compute_research_feedback(conn, policy):
     """Compute evidence-based research statistics from stored results only."""
     results = list_simulation_results(conn)
@@ -170,9 +177,7 @@ def compute_research_feedback(conn, policy):
             fitness,
             qualifying,
         )
-        notes = str((experiment or {}).get("notes") or "")
-        family_match = re.search(r"family\s+([a-z0-9_]+)", notes, re.I)
-        family_key = family_match.group(1).lower() if family_match else "unknown"
+        family_key = experiment_family(experiment)
         bump(by_family, family_key, sharpe, fitness, qualifying)
         ops = sorted(set(_operator_ids(experiment)))
         if ops:
