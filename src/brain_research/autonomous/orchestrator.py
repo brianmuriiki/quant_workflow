@@ -54,7 +54,10 @@ from brain_research.simulation.exceptions import (
     SubmissionLimitError,
     LiveConfirmationRequired,
 )
-from brain_research.simulation.monitor import monitor_jobs
+from brain_research.simulation.monitor import (
+    monitor_jobs,
+    release_stalled_jobs,
+)
 from brain_research.simulation.policy import (
     policy_from_config,
     research_filters_from_config,
@@ -558,6 +561,7 @@ def run_autonomous(
     )
     poll_interval = float(autonomous.get("poll_interval_seconds", 10))
     idle_sleep = float(autonomous.get("idle_sleep_seconds", 20))
+    max_job_runtime = float(autonomous.get("max_job_runtime_seconds", 3600))
     max_errors = int(autonomous.get("max_consecutive_errors", 5))
     max_rate_limits = int(autonomous.get("max_consecutive_rate_limits", 3))
     buffer_size = int(autonomous.get("queued_candidate_buffer", 8))
@@ -677,6 +681,19 @@ def run_autonomous(
             _atomic_json(paths["status_path"], status)
 
             try:
+                # 0. Free slots held by simulations that never finish.
+                if not dry_run and adapter is not None:
+                    stalled = release_stalled_jobs(conn, max_job_runtime)
+                    if stalled:
+                        append_event(
+                            paths["events_path"],
+                            "stalled_jobs_released",
+                            {
+                                "job_ids": stalled,
+                                "max_job_runtime_seconds": max_job_runtime,
+                            },
+                        )
+
                 # 1. Monitor existing active simulations once per cycle.
                 monitored = {"jobs_checked": 0, "outcomes": [], "stopped_by": None}
                 if (
@@ -745,7 +762,9 @@ def run_autonomous(
                     status["state"] = "blocked_ambiguous"
                     status["stop_reason"] = (
                         f"{len(ambiguous)} ambiguous submission(s) require "
-                        "explicit reconciliation; no further submissions."
+                        "explicit reconciliation; no further submissions. "
+                        "Check BRAIN, then run scripts/simulation_queue.py "
+                        "reconcile."
                     )
                     status["ambiguous_jobs"] = ambiguous
                     _update_status_from_db(status, conn, policy)
@@ -824,11 +843,28 @@ def run_autonomous(
                                 refreshed_regional = load_regional_intelligence()
                                 if isinstance(refreshed_regional, dict):
                                     regional_report = refreshed_regional
+                            stopped = (
+                                sync_result.get("stopped_reason")
+                                if isinstance(sync_result, dict) else None
+                            )
                             append_event(
                                 paths["events_path"],
-                                "sync_cycle",
+                                "sync_error" if stopped else "sync_cycle",
                                 status["last_sync"],
                             )
+                            # Sync reports its stop instead of raising. Limits
+                            # and auth failures must stop the loop before it
+                            # submits anything.
+                            if stopped:
+                                kind = sync_result.get("stopped_kind")
+                                if kind == "rate_limited":
+                                    raise RateLimitError(
+                                        f"Catalogue sync stopped: {stopped}"
+                                    )
+                                if kind == "auth_expired":
+                                    raise AuthenticationExpiredError(
+                                        f"Catalogue sync stopped: {stopped}"
+                                    )
                         except (RateLimitError, AuthenticationExpiredError):
                             raise
                         except Exception as exc:

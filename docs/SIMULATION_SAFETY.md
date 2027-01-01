@@ -121,6 +121,8 @@ and the first proposed payload in writing.
 | Poll network error | `PollingNetworkError`; recorded in `last_poll_error`, job preserved/resumable |
 | Poll malformed response | `MalformedResponseError`; job preserved, stop |
 | Poll wait exceeds `max_wait_seconds` | `SimulationTimeoutError`; job left for later inspection |
+| No final state after `autonomous.max_job_runtime_seconds` | Autonomous loop marks the job `failed` / `stalled` and frees its slot, only after BRAIN answers a poll past the deadline; no result stored, no resubmission |
+| Catalogue sync HTTP `429` / `401` / `403` | Loop stops before submitting |
 | Alpha details still computing (`503` + `Retry-After`) | Stay pending; retry polling later |
 | Terminal simulation failure | Result stored as `ERROR` with factual message; no fabricated metrics |
 
@@ -149,6 +151,21 @@ Pause/resume local submission queue (no network):
 PYTHONPATH=src .venv/bin/python scripts/simulation_queue.py pause --reason "review"
 PYTHONPATH=src .venv/bin/python scripts/simulation_queue.py resume
 ```
+
+Resolve an `ambiguous` or `stalled` job (no network). Check the simulation on
+the BRAIN website first, then choose one:
+
+```bash
+# BRAIN has the simulation: resume polling it
+PYTHONPATH=src .venv/bin/python scripts/simulation_queue.py reconcile --job-id 12 --accepted SIMULATION_ID
+# BRAIN never received it: requeue it (the next live run WILL submit it)
+PYTHONPATH=src .venv/bin/python scripts/simulation_queue.py reconcile --job-id 12 --not-accepted
+# Cannot tell, or no longer wanted: give up without resubmitting
+PYTHONPATH=src .venv/bin/python scripts/simulation_queue.py reconcile --job-id 12 --abandon
+```
+
+A `stalled` job was accepted by BRAIN, so only `--accepted` with its own
+simulation ID applies.
 
 Previews and reports (no network):
 

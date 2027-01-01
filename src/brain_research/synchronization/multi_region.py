@@ -13,11 +13,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from brain_research.ingestion.datasets import (
+    DatasetAuthenticationError,
     DatasetIngestionError,
     DatasetRateLimitError,
     ingest_datasets,
 )
 from brain_research.ingestion.fields import (
+    FieldAuthenticationError,
     FieldIngestionError,
     FieldRateLimitError,
     ingest_fields,
@@ -77,6 +79,14 @@ def _atomic_json(path, data):
     return path
 
 
+def _stop_kind(exc):
+    if isinstance(exc, (DatasetRateLimitError, FieldRateLimitError)):
+        return "rate_limited"
+    if isinstance(exc, (DatasetAuthenticationError, FieldAuthenticationError)):
+        return "auth_expired"
+    return "error"
+
+
 def synchronize_configurations(
     session,
     base_url,
@@ -100,6 +110,7 @@ def synchronize_configurations(
     results = []
     network_requests = 0
     stopped_reason = None
+    stopped_kind = None
 
     for target in plan:
         region = target.get("region")
@@ -157,6 +168,7 @@ def synchronize_configurations(
             entry["status"] = "stopped"
             entry["stopped_reason"] = f"{type(exc).__name__}: {exc}"
             stopped_reason = entry["stopped_reason"]
+            stopped_kind = _stop_kind(exc)
             results.append(entry)
             break
 
@@ -209,6 +221,7 @@ def synchronize_configurations(
                     "error": str(exc),
                 })
                 stopped_reason = entry["stopped_reason"]
+                stopped_kind = _stop_kind(exc)
                 results.append(entry)
                 break
         else:
@@ -223,6 +236,7 @@ def synchronize_configurations(
         "generated_at": utc_now(),
         "network_requests_upper_bound": network_requests,
         "stopped_reason": stopped_reason,
+        "stopped_kind": stopped_kind,
         "targets": results,
         "evidence_basis": (
             "bounded read-only catalogue ingestion; stopped on first error"

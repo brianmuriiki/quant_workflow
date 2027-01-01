@@ -248,6 +248,22 @@
   generator field-count distribution, and CLI shortcuts. Full suite: **223 passed**.
 
 
+## 2027-01-01 — Loop reliability fixes
+
+- **Stuck jobs**: a simulation with no final state after
+  `autonomous.max_job_runtime_seconds` (default 3600) is marked `failed` with
+  error code `stalled` and frees its slot. This requires an answer from BRAIN
+  after the deadline, so downtime or an outage never discards a finished
+  simulation. No result is invented and nothing is resubmitted.
+- **Polling order**: pending jobs are polled least recently checked first, so a
+  job that always errors no longer blocks the jobs behind it.
+- **Interrupted ingestion**: a job whose result was stored before a crash is now
+  closed on the next poll instead of holding its slot forever.
+- **Catalogue sync**: HTTP 429 and 401/403 during sync now stop the loop before
+  it submits. Other sync errors are logged as `sync_error`.
+- **Unclear submissions**: added `scripts/simulation_queue.py reconcile` to
+  resolve `ambiguous` and `stalled` jobs after checking them on BRAIN.
+
 ## 2027-01-01 — Hypothesis-Driven Alpha Optimization, Error Repair & Complexity Limits
 
 - **Strict complexity limits enforced globally**:

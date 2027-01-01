@@ -35,6 +35,7 @@ from brain_research.simulation.queue import (
     list_jobs,
     pause_queue,
     queue_pause_reason,
+    reconcile_job,
     resume_queue,
 )
 from brain_research.simulation.results import list_simulation_results
@@ -126,6 +127,34 @@ def build_parser():
 
     subparsers.add_parser("resume", help="Resume the local queue.")
 
+    reconcile_parser = subparsers.add_parser(
+        "reconcile",
+        help=(
+            "Resolve an ambiguous or stalled job after checking it on the "
+            "BRAIN website (no network)."
+        ),
+    )
+    reconcile_parser.add_argument("--job-id", type=int, required=True)
+    resolution = reconcile_parser.add_mutually_exclusive_group(required=True)
+    resolution.add_argument(
+        "--accepted",
+        metavar="SIMULATION_ID",
+        help="BRAIN has this simulation; resume polling it.",
+    )
+    resolution.add_argument(
+        "--not-accepted",
+        action="store_true",
+        help=(
+            "BRAIN never received it; requeue it. The next live run WILL "
+            "submit it."
+        ),
+    )
+    resolution.add_argument(
+        "--abandon",
+        action="store_true",
+        help="Give up on the job; it is never resubmitted.",
+    )
+
     tag_parser = subparsers.add_parser(
         "tag", help="Add a canonical local tag to an experiment."
     )
@@ -192,6 +221,20 @@ def main(argv=None):
         if args.command == "resume":
             resume_queue(conn)
             print("Simulation queue resumed.")
+            return 0
+
+        if args.command == "reconcile":
+            job = reconcile_job(
+                conn,
+                args.job_id,
+                simulation_id=args.accepted,
+                not_accepted=args.not_accepted,
+                abandon=args.abandon,
+            )
+            if args.as_json:
+                print(json.dumps(job, indent=2, ensure_ascii=False))
+            else:
+                print(f"Job {job['id']} is now {job['status']}.")
             return 0
 
         if args.command == "tag":
