@@ -21,6 +21,7 @@ from brain_research.autonomous.feedback import (
 )
 from brain_research.expression_intelligence.templates import (
     available_templates,
+    field_term,
     render_template,
 )
 from brain_research.expression_intelligence.validator import (
@@ -93,6 +94,7 @@ def synthesize_dynamic_expression(
 ):
     """Synthesize a structurally varied 2- or 3-field Fast Expression.
 
+    ``field_ids`` may be bare IDs or reduced terms such as ``vec_avg(id)``.
     Uses only operators present in ``operator_names``. Callers MUST pass the
     result through ``validate_expression(..., field_count_rule='2_or_3')``.
     Returns ``(expression, used_operators, name)`` or ``None`` if too few
@@ -527,11 +529,20 @@ def generate_candidates(
                             (variation // 5) % len(PARAMETER_ROTATIONS["window"])
                         ],
                     }
+                    terms = [
+                        field_term(field, operator_names)
+                        for field in selected_fields
+                    ]
+                    required_operators = list(
+                        template.get("required_operators") or []
+                    )
+                    if terms != field_ids:
+                        required_operators.append("vec_avg")
                     expression = render_template(
                         template,
-                        field_a=field_ids[0] if len(field_ids) > 0 else None,
-                        field_b=field_ids[1] if len(field_ids) > 1 else None,
-                        field_c=field_ids[2] if len(field_ids) > 2 else None,
+                        field_a=terms[0] if len(terms) > 0 else None,
+                        field_b=terms[1] if len(terms) > 1 else None,
+                        field_c=terms[2] if len(terms) > 2 else None,
                         **params,
                     )
                     validation = validate_expression(
@@ -568,7 +579,7 @@ def generate_candidates(
                         neutralization=neutralization,
                         family_key=family.get("key"),
                         operator_combo="+".join(
-                            sorted(set(template.get("required_operators") or []))
+                            sorted(set(required_operators))
                         ),
                     )
                     hypothesis = {
@@ -583,9 +594,7 @@ def generate_candidates(
                         ),
                         "economic_rationale": family.get("rationale"),
                         "required_fields": field_ids,
-                        "required_operators": list(
-                            template.get("required_operators") or []
-                        ),
+                        "required_operators": required_operators,
                         "dataset_ids": sorted({
                             str(field.get("dataset_id"))
                             for field in selected_fields
@@ -757,8 +766,12 @@ def generate_candidates(
                     "window": PARAMETER_ROTATIONS["window"][(variation // 5) % len(PARAMETER_ROTATIONS["window"])],
                 }
                 group = PARAMETER_ROTATIONS["group"][(variation // 7) % len(PARAMETER_ROTATIONS["group"])]
+                terms = [
+                    field_term(field, operator_names)
+                    for field in selected_fields
+                ]
                 synthesized = synthesize_dynamic_expression(
-                    field_ids,
+                    terms,
                     operator_names,
                     variation=variation,
                     d=params["d"],
@@ -768,6 +781,8 @@ def generate_candidates(
                 if synthesized is None:
                     break
                 expression, used_ops, dyn_name = synthesized
+                if terms != field_ids:
+                    used_ops = [*used_ops, "vec_avg"]
                 validation = validate_expression(
                     expression,
                     field_catalogue,

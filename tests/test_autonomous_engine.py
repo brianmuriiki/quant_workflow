@@ -732,10 +732,69 @@ def test_qualification_surfaces_platform_checks_and_submitability(tmp_path):
         response_metadata={},
     )
     ev = evaluate_result_qualification(r1, policy, get_experiment(conn, e1))
-    assert ev["qualifies"] is True
+    assert ev["qualifies"] is False
+    assert ev["reasons"] == ["Failed platform checks: LOW_SUB_UNIVERSE_SHARPE."]
     assert ev["failed_platform_checks"] == ["LOW_SUB_UNIVERSE_SHARPE"]
     assert ev["pending_platform_checks"] == ["PROD_CORRELATION"]
     assert ev["platform_submitable"] is False
+    assert qualification_progress(conn, policy)["qualifying_alphas_found"] == 0
+
+    # Pending checks alone are reported but do not block qualification.
+    pending_only = dict(r1, raw_alpha={"is": {"checks": [
+        {"name": "LOW_SUB_UNIVERSE_SHARPE", "result": "PASS"},
+        {"name": "PROD_CORRELATION", "result": "PENDING"},
+    ]}})
+    ev = evaluate_result_qualification(pending_only, policy, get_experiment(conn, e1))
+    assert ev["qualifies"] is True
+    assert ev["pending_platform_checks"] == ["PROD_CORRELATION"]
+    assert ev["platform_submitable"] is False
+
+
+def _pv1_group_field(fid):
+    return {**_make_field(fid, "pv1", "USA", "TOP3000"), "type": "GROUP"}
+
+
+def test_generated_candidates_queue_outside_region_that_lists_group_fields(tmp_path):
+    conn = connect(tmp_path / "groups.db")
+    cfg = _fixture_config(tmp_path)
+    cat = _fixture_catalogue()
+    cat["fields"] += [
+        _pv1_group_field(g) for g in ("subindustry", "industry", "sector")
+    ]
+    regions = set()
+    for cycle in range(6):
+        out = generate_candidates(
+            conn, cfg, field_catalogue=cat, operator_index=OperatorIndex(OPERATORS),
+            regional_report=_fixture_regional(), policy=policy_from_config(cfg),
+            cycle_index=cycle, limit=4,
+        )
+        assert out["candidates_created"] > 0
+        assert out["candidates_enqueued"] == out["candidates_created"]
+        regions |= {
+            get_experiment(conn, i)["region"] for i in out["candidate_experiments"]
+        }
+    assert regions == {"ASI", "CHN"}
+
+
+def test_generator_reduces_vector_fields(tmp_path):
+    conn = connect(tmp_path / "vector.db")
+    cfg = _fixture_config(tmp_path)
+    cat = _fixture_catalogue()
+    for field in cat["fields"]:
+        field["type"] = "VECTOR"
+    ops = OperatorIndex(OPERATORS + [
+        {"name": "vec_avg", "category": "Vector", "definition": "vec_avg(x)"},
+    ])
+    out = generate_candidates(
+        conn, cfg, field_catalogue=cat, operator_index=ops,
+        regional_report=_fixture_regional(), policy=policy_from_config(cfg), limit=4,
+    )
+    assert out["candidates_enqueued"] == 4
+    for experiment_id in out["candidate_experiments"]:
+        record = get_experiment(conn, experiment_id)
+        assert "vec_avg" in record["operator_ids"]
+        assert all(f"vec_avg({fid})" in record["expression"] for fid in record["field_ids"])
+        assert validate_expression(record["expression"], cat, ops)["valid"]
 
 
 def test_dynamic_synthesis_and_operator_combo_feedback(tmp_path):

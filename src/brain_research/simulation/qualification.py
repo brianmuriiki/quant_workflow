@@ -161,11 +161,12 @@ def evaluate_result_qualification(result, policy, experiment=None):
         reasons.append("Associated experiment record is missing.")
 
     platform_checks, failed_checks, pending_checks = _extract_platform_checks(result)
+    if failed_checks:
+        reasons.append("Failed platform checks: " + ", ".join(failed_checks) + ".")
     self_corr = _number(metrics.get("self_correlation"))
     prod_corr = _number(metrics.get("production_correlation"))
     platform_submitable = bool(
         len(reasons) == 0
-        and len(failed_checks) == 0
         and len(pending_checks) == 0
         and self_corr is not None
         and prod_corr is not None

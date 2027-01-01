@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from brain_research.expression_intelligence.operators import (
     DEFAULT_OPERATORS_PATH,
     OperatorIndex,
@@ -9,6 +11,7 @@ from brain_research.expression_intelligence.operators import (
 )
 from brain_research.expression_intelligence.templates import (
     available_templates,
+    field_term,
     render_template,
 )
 from brain_research.expression_intelligence.validator import (
@@ -220,19 +223,70 @@ def test_constants_and_logical_expression():
     assert "trade_when" in result["operators"]
 
 
-def test_field_type_advisories():
-    vector_to_scalar = validate_expression(
-        "rank(vector_field)",
-        make_field_catalogue(),
+@pytest.mark.parametrize("group", ["subindustry", "industry", "sector", "market"])
+def test_grouping_keyword_in_catalogue_is_not_a_data_field(group):
+    catalogue = make_field_catalogue()
+    catalogue["fields"].append({
+        "id": group,
+        "dataset_id": "pv1",
+        "type": "GROUP",
+        "compatibility": [{
+            "region": "USA",
+            "universe": "TOP3000",
+            "delay": 1,
+            "evidence": "verified_api",
+        }],
+    })
+    result = validate_expression(
+        f"group_neutralize(add(rank(field_a), rank(field_b)), {group})",
+        catalogue,
         operator_index(),
+        field_count_rule="2_or_3",
     )
-    assert vector_to_scalar["valid"] is True
-    assert any(
-        warning["code"] == "field_type_advisory"
-        for warning in vector_to_scalar["warnings"]
-    )
-    assert vector_to_scalar["field_types"] == {"VECTOR": 1}
+    assert result["valid"] is True
+    assert result["fields"] == ["field_a", "field_b"]
+    assert result["distinct_field_count"] == 2
+    assert result["platform_identifiers"] == [group]
 
+
+@pytest.mark.parametrize("expression", [
+    "vector_field",
+    "rank(vector_field)",
+    "rank(-vector_field)",
+    "rank(field_a + vector_field)",
+    "ts_delta(ts_mean(vector_field, 5), 5)",
+    "vector_neut(field_a, vector_field)",
+    "add(vec_avg(vector_field), vector_field)",
+    "trade_when(field_a > 0, vector_field, -1)",
+])
+def test_unreduced_vector_field_is_rejected(expression):
+    result = validate_expression(
+        expression, make_field_catalogue(), operator_index()
+    )
+    assert result["valid"] is False
+    assert [e["code"] for e in result["errors"]] == ["vector_field_not_reduced"]
+
+
+@pytest.mark.parametrize("expression", [
+    "rank(vec_avg(vector_field))",
+    "ts_delta(vec_sum(vector_field), 5)",
+    "add(vec_avg(vector_field), field_a)",
+])
+def test_reduced_vector_field_is_accepted(expression):
+    result = validate_expression(
+        expression, make_field_catalogue(), operator_index()
+    )
+    assert result["valid"] is True
+    assert "vector_field" in result["fields"]
+
+
+def test_field_term_reduces_only_vector_fields():
+    assert field_term({"id": "v", "type": "VECTOR"}, {"vec_avg"}) == "vec_avg(v)"
+    assert field_term({"id": "v", "type": "VECTOR"}, {"rank"}) == "v"
+    assert field_term({"id": "m", "type": "MATRIX"}, {"vec_avg"}) == "m"
+
+
+def test_matrix_field_in_vector_operator_stays_advisory():
     matrix_to_vector = validate_expression(
         "vec_sum(field_a)",
         make_field_catalogue(),
@@ -320,7 +374,7 @@ def test_strict_field_count_rule_accepts_two_or_three_and_rejects_others():
     assert two["field_count_compliant"] is True
 
     three = validate_expression(
-        "add(add(rank(field_a), rank(field_b)), rank(vector_field))",
+        "add(add(rank(field_a), rank(field_b)), rank(vec_avg(vector_field)))",
         catalogue,
         index,
         field_count_rule="2_or_3",
@@ -329,7 +383,7 @@ def test_strict_field_count_rule_accepts_two_or_three_and_rejects_others():
     assert three["distinct_field_count"] == 3
 
     four = validate_expression(
-        "add(add(rank(field_a), rank(field_b)), add(rank(vector_field), rank(field_a)))",
+        "add(add(rank(field_a), rank(field_b)), add(rank(vec_avg(vector_field)), rank(field_a)))",
         catalogue,
         index,
         field_count_rule="2_or_3",

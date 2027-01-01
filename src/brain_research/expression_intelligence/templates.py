@@ -261,6 +261,19 @@ def select_template(templates, field_count):
     return None
 
 
+def field_term(field, operator_names):
+    """Return the expression term for a field, reducing VECTOR with vec_avg.
+
+    When ``vec_avg`` is not catalogued the bare ID is returned and
+    ``validate_expression`` rejects the result.
+    """
+    field_id = str(field.get("id"))
+    field_type = str(field.get("type") or "").upper()
+    if field_type == "VECTOR" and "vec_avg" in operator_names:
+        return f"vec_avg({field_id})"
+    return field_id
+
+
 def render_template(
     template,
     field=None,
