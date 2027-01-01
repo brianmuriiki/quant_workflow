@@ -284,3 +284,17 @@
   queue/cross-region/RAA blocking, canonical AST dedup, failure diagnosis,
   targeted repair, submission readiness, global selector, lifecycle, and all
   7 reports.
+
+## 2027-01-01 — Candidate validity fixes
+
+- **Grouping keywords are no longer data fields**: after USA `pv1` was synced,
+  `subindustry`, `industry`, `sector`, etc. matched the catalogue first, so they
+  counted toward the 2/3-field rule and every CHN/ASI candidate was rejected for
+  missing field compatibility. `validate_expression` now checks them first.
+- **Failed platform checks block qualification**: a result with any BRAIN check
+  at `FAIL` no longer counts toward `max_qualifying_alphas`. Pending checks are
+  still reported and do not block.
+- **VECTOR fields must be reduced**: using one outside a `vec_*` operator is now
+  the validation error `vector_field_not_reduced` (previously advisory). The
+  autonomous generator, hypothesis engine, and expression generator wrap VECTOR
+  fields in `vec_avg` through the shared `field_term()` helper.

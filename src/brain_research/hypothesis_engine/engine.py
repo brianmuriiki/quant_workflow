@@ -18,6 +18,7 @@ from brain_research.expression_intelligence.operators import (
 from brain_research.expression_intelligence.templates import (
     FAMILY_TEMPLATES,
     available_templates,
+    field_term,
     render_template,
     select_template,
 )
@@ -520,12 +521,12 @@ def _supplement_same_category(primary, compatible_fields):
     return pool[0] if pool else None
 
 
-def _render_multi_field_template(template, field_ids, params):
+def _render_multi_field_template(template, terms, params):
     return render_template(
         template,
-        field_a=field_ids[0] if len(field_ids) > 0 else None,
-        field_b=field_ids[1] if len(field_ids) > 1 else None,
-        field_c=field_ids[2] if len(field_ids) > 2 else None,
+        field_a=terms[0] if len(terms) > 0 else None,
+        field_b=terms[1] if len(terms) > 1 else None,
+        field_c=terms[2] if len(terms) > 2 else None,
         **params,
     )
 
@@ -736,10 +737,12 @@ def generate_hypotheses(
             target_count = len(selected)
 
         field_ids = []
+        terms = []
         for item in selected:
             field_id = item["field"].get("id")
             if field_id and field_id not in field_ids:
                 field_ids.append(field_id)
+                terms.append(field_term(item["field"], operator_names))
         if not (min_distinct_fields <= len(field_ids) <= max_distinct_fields):
             family_status.append({
                 "family_code": family["code"],
@@ -753,8 +756,11 @@ def generate_hypotheses(
             continue
 
         template = select_template(templates, len(field_ids))
+        required_operators = list(template["required_operators"])
+        if terms != field_ids:
+            required_operators.append("vec_avg")
         expression = _render_multi_field_template(
-            template, field_ids, params
+            template, terms, params
         )
         validation = validate_expression(
             expression,
@@ -848,13 +854,11 @@ def generate_hypotheses(
                 for field in all_selected_fields
             ],
             "dataset_ids": dataset_ids,
-            "required_operators": list(
-                template["required_operators"]
-            ),
+            "required_operators": required_operators,
             "operator_availability": {
                 "verified_in_catalogue": all(
                     operator_index.has(operator)
-                    for operator in template["required_operators"]
+                    for operator in required_operators
                 ),
                 "catalogue_operator_count": len(operator_names),
             },

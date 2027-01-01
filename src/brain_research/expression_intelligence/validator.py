@@ -367,6 +367,30 @@ def _walk(node, callback):
         _walk(node[3], callback)
 
 
+def _unreduced_fields(node, vector_field_ids, operator_index):
+    """Return VECTOR fields used anywhere outside a ``vec_*`` operator call."""
+    kind = node[0]
+    if kind == "ident":
+        return {node[1]} & vector_field_ids
+    if kind == "call":
+        entry = operator_index.get(node[1].lower())
+        if entry is not None and "vector" in entry["families"]:
+            return set()
+        children = [argument for _, argument in node[2]]
+    elif kind == "bin":
+        children = [node[2], node[3]]
+    elif kind == "unary":
+        children = [node[2]]
+    elif kind == "ternary":
+        children = [node[1], node[2], node[3]]
+    else:
+        children = []
+    return set().union(*(
+        _unreduced_fields(child, vector_field_ids, operator_index)
+        for child in children
+    ))
+
+
 def _parse_field_count_rule(field_count_rule):
     """Return ``(min_fields, max_fields)`` or ``None`` for unrestricted.
 
@@ -516,10 +540,13 @@ def validate_expression(
         elif kind == "ident":
             identifier = node[1]
 
-            if identifier in field_ids:
-                fields_used.add(identifier)
-            elif identifier.lower() in ALLOWED_PLATFORM_IDENTIFIERS:
+            # Grouping keywords win over catalogue entries: BRAIN also lists
+            # them as GROUP fields (dataset pv1), but they are not data fields
+            # and need no per-region compatibility evidence.
+            if identifier.lower() in ALLOWED_PLATFORM_IDENTIFIERS:
                 platform_identifiers.add(identifier.lower())
+            elif identifier in field_ids:
+                fields_used.add(identifier)
             else:
                 unknown_fields.add(identifier)
                 errors.append({
@@ -634,16 +661,6 @@ def validate_expression(
                             field_type,
                             "vector_operator_on_non_vector_field",
                         ))
-                    elif (
-                        not is_vector_call
-                        and field_type == "VECTOR"
-                    ):
-                        field_advice.add((
-                            lowered,
-                            argument_node[1],
-                            field_type,
-                            "vector_field_passed_to_non_vector_operator",
-                        ))
 
             if entry["scope"] and "REGULAR" not in entry["scope"]:
                 warnings.append({
@@ -704,6 +721,21 @@ def validate_expression(
 
     field_ids = set(fields_by_id)
     _walk(ast, collect)
+
+    vector_field_ids = {
+        field_id for field_id in fields_used
+        if str(fields_by_id[field_id].get("type") or "").upper() == "VECTOR"
+    }
+    for field_id in sorted(
+        _unreduced_fields(ast, vector_field_ids, operator_index)
+    ):
+        errors.append({
+            "code": "vector_field_not_reduced",
+            "message": (
+                f"VECTOR field {field_id!r} must be reduced with a vector "
+                "operator such as vec_avg() before any other use."
+            ),
+        })
 
     for operator_name, field_id, field_type, reason in sorted(field_advice):
         warnings.append({
