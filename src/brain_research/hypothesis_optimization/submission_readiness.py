@@ -149,7 +149,7 @@ def evaluate_submission_readiness(
         and fitness > target_fitness
         and not any("lacks verified compatibility" in r for r in reasons)
     )
-    checks_passed = bool(checks) and len(failed_checks) == 0
+    checks_passed = bool(checks) and len(failed_checks) == 0 and len(pending_checks) == 0
 
     if self_corr is None:
         reasons.append("self_correlation is missing/pending.")

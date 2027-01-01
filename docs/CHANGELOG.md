@@ -246,3 +246,41 @@
   target detection & stop, HTTP 429 / auth expiry / ambiguous submission stops,
   orphaned `submitting` recovery, `QueueRejectionError` quarantine regression,
   generator field-count distribution, and CLI shortcuts. Full suite: **223 passed**.
+
+
+## 2027-01-01 — Hypothesis-Driven Alpha Optimization, Error Repair & Complexity Limits
+
+- **Strict complexity limits enforced globally**:
+  - Exactly **2 or 3 distinct verified data fields** (`field_count_rule="2_or_3"`).
+  - At most **8 verified BRAIN operator function calls** in the AST
+    (`max_operators=8`; raw infix `+`, `-`, `*`, `/` syntax aliases are not
+    counted against `max_operators`).
+  - Added `canonical_ast_fingerprint()` and `ast_operator_sequence()` in
+    `expression_intelligence/validator.py`.
+  - Updated `config/research.yaml` (`alpha_generation`, `expression_validation`,
+    `hypothesis_optimization`, `simulation_policy.max_operators: 8`),
+    `simulation/policy.py`, `simulation/queue.py`, `alpha_research/engine.py`,
+    `autonomous/generator.py`, `scripts/alpha_research.py`, and
+    `scripts/validate_expression.py`.
+  - Simplified 10 legacy triple templates in `expression_intelligence/templates.py`
+    and 3-field synthesis in `autonomous/generator.py` to stay `<= 8` BRAIN ops.
+- **New `src/brain_research/hypothesis_optimization/` package** (12 modules):
+  `hypothesis_registry.py`, `hypothesis_generator.py`,
+  `expression_generator.py`, `variation_engine.py`, `failure_diagnosis.py`,
+  `repair_engine.py`, `experiment_selector.py`, `cross_region.py`,
+  `region_agnostic.py`, `submission_readiness.py`, `hypothesis_manager.py`,
+  `optimization_engine.py`.
+- **Tightened submission-readiness**: `BRAIN_CHECKS_PASSED` requires
+  `len(failed_checks) == 0` **and** `len(pending_checks) == 0`.
+- **Reports**: added `scripts/hypothesis_report.py` generating all 7 reports
+  (`hypothesis_optimization_report.md`, `expression_diversity_report.md`,
+  `error_diagnosis_report.md`, `automatic_repair_report.md`,
+  `cross_region_comparison_report.md`, `region_agnostic_report.md`,
+  `submission_readiness_report.md`).
+- **Backups created**: `config/research.yaml.pre_hyp_opt.bak`,
+  `experiments/brain_research.db.pre_hyp_opt.bak`.
+- **Tests**: added `tests/test_hypothesis_optimization.py` covering 2f/8op,
+  3f/8op, 1f reject, 4f reject, 9op reject, arithmetic alias handling,
+  queue/cross-region/RAA blocking, canonical AST dedup, failure diagnosis,
+  targeted repair, submission readiness, global selector, lifecycle, and all
+  7 reports.

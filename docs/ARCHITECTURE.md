@@ -56,6 +56,19 @@ src/brain_research/
     feedback.py                       Result feedback by region/family/operator-combo/decay/neutralization/field-set
     status.py                         Live qualifying_alphas_found / 10 counter and health reporting
   simulation/qualification.py         Strict Sharpe > 2.2 & Fitness > 1.0 qualification + platform check extraction
+  hypothesis_optimization/
+    hypothesis_registry.py            SQLite hypothesis/experiment/failure/repair/cross-region/RAA tables
+    hypothesis_generator.py           UNDERUTILISED & mixed 2/3-field hypothesis generation
+    expression_generator.py           Distinct mathematical expression blueprints (<= 8 BRAIN ops)
+    variation_engine.py               Novelty scoring, canonical AST dedup, experiment matrices
+    failure_diagnosis.py              Categories A–E failure diagnosis from real errors/checks
+    repair_engine.py                  Targeted repair proposals (strict 2/3 fields & <= 8 ops)
+    experiment_selector.py            Global fair 4-slot priority selector (repair > xr > raa > var > init)
+    cross_region.py                   Verified multi-region compatibility & generalization classification
+    region_agnostic.py                Honest RAA eligibility verification (never mislabels single-region)
+    submission_readiness.py           SIMULATED -> PERFORMANCE_QUALIFIED -> BRAIN_CHECKS_PASSED -> SUBMISSION_ELIGIBLE -> SUBMITTED
+    hypothesis_manager.py             10-state lifecycle manager & dashboard metrics
+    optimization_engine.py            End-to-end hypothesis-first orchestrator on existing ledger
   reporting/reports.py                Markdown report generation
 ```
 

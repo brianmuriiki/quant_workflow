@@ -220,14 +220,14 @@ FAMILY_TEMPLATES = {
             "name": "cross_category_triple_neutralized",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_zscore({field_a}, {window})), "
-                "rank(ts_zscore({field_b}, {window}))), "
+                "group_neutralize("
+                "rank(ts_zscore({field_a}, {window})) + "
+                "rank(ts_zscore({field_b}, {window})) + "
                 "rank(ts_zscore({field_c}, {window}))"
-                "), subindustry)"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_zscore",
+                "group_neutralize", "rank", "ts_zscore",
             ],
             "description": (
                 "Industry-neutralized combination of three standardized "
@@ -293,14 +293,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "revision_triple_decay",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_decay_linear(ts_delta({field_a}, {d}), {window})), "
-                "rank(ts_zscore(ts_delta({field_b}, {d}), {window}))), "
-                "rank(ts_zscore({field_c}, {window}))"
-                "), subindustry)"
+                "group_neutralize("
+                "ts_decay_linear(ts_delta({field_a}, {d}), {window}) + "
+                "ts_zscore(ts_delta({field_b}, {d}), {window}) + "
+                "ts_zscore({field_c}, {window})"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_decay_linear",
+                "group_neutralize", "ts_decay_linear",
                 "ts_delta", "ts_zscore",
             ],
             "description": (
@@ -331,14 +331,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "earnings_triple_composite",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_zscore(ts_mean({field_a}, {d}), {window})), "
-                "rank(ts_zscore({field_b}, {window}))), "
-                "rank(ts_rank(ts_delta({field_c}, {d}), {window}))"
-                "), subindustry)"
+                "group_neutralize("
+                "rank(ts_mean({field_a}, {d})) + "
+                "ts_zscore({field_b}, {window}) + "
+                "ts_rank(ts_delta({field_c}, {d}), {window})"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_zscore", "ts_mean",
+                "group_neutralize", "rank", "ts_zscore", "ts_mean",
                 "ts_rank", "ts_delta",
             ],
             "description": (
@@ -368,14 +368,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "quality_triple_composite",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_zscore({field_a}, {window})), "
-                "rank(ts_zscore({field_b}, {window}))), "
+                "group_neutralize("
+                "rank(ts_zscore({field_a}, {window})) + "
+                "rank(ts_zscore({field_b}, {window})) + "
                 "rank(ts_rank({field_c}, {window}))"
-                "), subindustry)"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_zscore", "ts_rank",
+                "group_neutralize", "rank", "ts_zscore", "ts_rank",
             ],
             "description": (
                 "Three distinct quality fields standardized and combined "
@@ -405,14 +405,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "valuation_triple_rank",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_zscore({field_a}, {window})), "
-                "rank(ts_zscore({field_b}, {window}))), "
+                "group_neutralize("
+                "rank(ts_zscore({field_a}, {window})) + "
+                "rank(ts_zscore({field_b}, {window})) + "
                 "rank(ts_zscore({field_c}, {window}))"
-                "), subindustry)"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_zscore",
+                "group_neutralize", "rank", "ts_zscore",
             ],
             "description": (
                 "Three distinct valuation fields combined after "
@@ -442,14 +442,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "momentum_triple_composite",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_rank(ts_delta({field_a}, {d}), {window})), "
-                "rank(ts_zscore({field_b}, {window}))), "
+                "group_neutralize("
+                "ts_rank(ts_delta({field_a}, {d}), {window}) + "
+                "rank(ts_zscore({field_b}, {window})) + "
                 "rank(ts_zscore({field_c}, {window}))"
-                "), subindustry)"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_rank", "ts_delta",
+                "group_neutralize", "rank", "ts_rank", "ts_delta",
                 "ts_zscore",
             ],
             "description": (
@@ -479,14 +479,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "reversal_triple_composite",
             "field_count": 3,
             "expression_template": (
-                "-group_neutralize(add(add("
-                "rank(ts_zscore(ts_delta({field_a}, {d}), {window})), "
-                "rank(ts_zscore(ts_delta({field_b}, {d}), {window}))), "
-                "rank(ts_zscore({field_c}, {window}))"
-                "), subindustry)"
+                "-group_neutralize("
+                "ts_zscore(ts_delta({field_a}, {d}), {window}) + "
+                "ts_zscore(ts_delta({field_b}, {d}), {window}) + "
+                "ts_zscore({field_c}, {window})"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_zscore", "ts_delta",
+                "group_neutralize", "ts_zscore", "ts_delta",
             ],
             "description": (
                 "Negated three-field composite for reversal research."
@@ -515,14 +515,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "liquidity_triple_composite",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_mean({field_a}, {d})), "
-                "rank(ts_zscore({field_b}, {window}))), "
+                "group_neutralize("
+                "rank(ts_mean({field_a}, {d})) + "
+                "rank(ts_zscore({field_b}, {window})) + "
                 "rank(ts_zscore({field_c}, {window}))"
-                "), subindustry)"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_mean", "ts_zscore",
+                "group_neutralize", "rank", "ts_mean", "ts_zscore",
             ],
             "description": (
                 "Three distinct liquidity/volume fields combined after "
@@ -535,14 +535,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "model_triple_composite",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_mean({field_a}, {d})), "
-                "rank(ts_zscore({field_b}, {window}))), "
+                "group_neutralize("
+                "rank(ts_mean({field_a}, {d})) + "
+                "rank(ts_zscore({field_b}, {window})) + "
                 "rank(ts_zscore({field_c}, {window}))"
-                "), subindustry)"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_mean", "ts_zscore",
+                "group_neutralize", "rank", "ts_mean", "ts_zscore",
             ],
             "description": (
                 "Three distinct predictive model fields combined after "
@@ -571,14 +571,14 @@ _PHASE3_EXTRA_TEMPLATES = {
             "name": "sentiment_triple_composite",
             "field_count": 3,
             "expression_template": (
-                "group_neutralize(add(add("
-                "rank(ts_mean({field_a}, {d})), "
-                "rank(ts_zscore({field_b}, {window}))), "
+                "group_neutralize("
+                "rank(ts_mean({field_a}, {d})) + "
+                "rank(ts_zscore({field_b}, {window})) + "
                 "rank(ts_zscore({field_c}, {window}))"
-                "), subindustry)"
+                ", subindustry)"
             ),
             "required_operators": [
-                "group_neutralize", "add", "rank", "ts_mean", "ts_zscore",
+                "group_neutralize", "rank", "ts_mean", "ts_zscore",
             ],
             "description": (
                 "Three distinct sentiment/attention fields combined after "

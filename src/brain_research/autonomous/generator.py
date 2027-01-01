@@ -131,19 +131,21 @@ def synthesize_dynamic_expression(
         expr = f"{grp_op}({cs_op}(ts_corr({field_ids[0]}, {field_ids[1]}, {window})), {group})"
         return expr, used, f"dynamic_corr_{grp_op}"
 
-    # Build combined expression for 2 or 3 distinct fields.
+    # Build combined expression for 2 or 3 distinct fields (<= 8 BRAIN ops).
     b1 = _track(bin_ops[variation % len(bin_ops)])
+    sym_map = {"add": "+", "subtract": "-", "multiply": "*", "divide": "/"}
     t0 = _term(field_ids[0], 0)
     t1 = _term(field_ids[1], 1)
     if count == 2:
         combined = f"{b1}({t0}, {t1})"
     else:
-        b2 = _track(bin_ops[(variation // 5 + 1) % len(bin_ops)])
+        s1 = sym_map.get(bin_ops[variation % len(bin_ops)], "+")
+        s2 = sym_map.get(bin_ops[(variation // 5 + 1) % len(bin_ops)], "+")
         t2 = _term(field_ids[2], 2)
-        combined = f"{b2}({b1}({t0}, {t1}), {t2})"
+        combined = f"(({t0} {s1} {t1}) {s2} {t2})"
 
     grp_op = _track(grp_ops[(variation // 11) % len(grp_ops)])
-    if "signed_power" in known and (variation % 5 == 0):
+    if count == 2 and "signed_power" in known and (variation % 5 == 0):
         _track("signed_power")
         expr = f"{grp_op}(signed_power({combined}, 0.5), {group})"
         return expr, used, f"dynamic_power_{b1}_{grp_op}"

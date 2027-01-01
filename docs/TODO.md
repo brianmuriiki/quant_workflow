@@ -42,6 +42,10 @@
 - [x] Preserve cached `OPTIONS /simulations` evidence during local sync (`cached_authenticated_options_schema`)
 - [x] Autonomous mocked test suite (`tests/test_autonomous_engine.py`); full suite **223 passed**
 - [x] Update README, howtouse (incl. WSL keep-alive), and CHANGELOG
+- [x] Hypothesis-driven optimization package (`hypothesis_optimization/`, 12 modules) + 7 reports (`scripts/hypothesis_report.py`)
+- [x] Enforce global `max_operators: 8` & `[2, 3]` distinct-field AST limits across validator, templates, generator, queue, repair, cross-region & RAA
+- [x] Tighten `submission_readiness.py` so pending checks never pass `BRAIN_CHECKS_PASSED`
+- [x] Mocked tests in `tests/test_hypothesis_optimization.py`
 
 ## Pending
 

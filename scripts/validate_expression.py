@@ -36,6 +36,12 @@ def main():
         default=None,
         help="Optional strict rule, e.g. '2_or_3' for Phase 2 generation.",
     )
+    parser.add_argument(
+        "--max-operators",
+        type=int,
+        default=8,
+        help="Maximum allowed verified BRAIN operators in AST (default: 8).",
+    )
     parser.add_argument("--json", action="store_true", dest="as_json")
     args = parser.parse_args()
 
@@ -54,6 +60,7 @@ def main():
         field_catalogue,
         operator_index,
         field_count_rule=args.field_count_rule,
+        max_operators=args.max_operators,
     )
 
     if args.output:
@@ -74,6 +81,9 @@ def main():
         print("Distinct fields:", result.get("distinct_field_count"))
         print("Field count rule:", result.get("field_count_rule"))
         print("Field count compliant:", result.get("field_count_compliant"))
+        print("Operator count:", result.get("operator_count"))
+        print("Max operators:", result.get("max_operators"))
+        print("Operator limit compliant:", result.get("operator_limit_compliant"))
 
         for error in result["errors"]:
             print(f"ERROR [{error['code']}]: {error['message']}")
