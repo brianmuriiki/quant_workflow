@@ -7,37 +7,81 @@ Repairs never bypass BRAIN limits or mislabel failed checks as passed.
 
 from __future__ import annotations
 
-import re
-from typing import Any
+from typing import Any, Callable
 
 from brain_research.expression_intelligence.validator import (
+    ExpressionSyntaxError,
     ast_operator_sequence,
+    expression_fingerprint,
+    tokenize,
     validate_expression,
 )
 from brain_research.hypothesis_optimization.failure_diagnosis import CATEGORY_CONFIG
 
 
-def _bump_lookbacks(expression: str, factor: float = 2.0, cap: int = 250) -> str:
-    """Increase numeric window literals inside ts_* calls conservatively."""
-    def _repl(match: re.Match) -> str:
-        val = int(match.group(2))
-        if val <= 1 or val > 250:
-            return match.group(0)
-        new_val = min(cap, max(val + 5, int(round(val * factor))))
-        return f"{match.group(1)}{new_val}{match.group(3)}"
+def _is_window(signature: dict, position: int, keyword: str | None) -> bool:
+    """Return True when an argument is the operator's lookback window.
 
-    return re.sub(r"(,\s*)(\d+)(\s*\))", _repl, expression)
+    The operator catalogue names that parameter ``d``, either positionally
+    (``ts_mean(x, d)``) or as a default (``ts_backfill(x, lookback = d)``).
+    """
+    names = list(signature["positional_params"]) + list(signature["named_params"])
+    name = keyword or (names[position] if position < len(names) else None)
+    return name == "d" or signature["named_params"].get(name) == "d"
 
 
-def _shrink_lookbacks(expression: str, factor: float = 0.5, floor: int = 5) -> str:
-    def _repl(match: re.Match) -> str:
-        val = int(match.group(2))
-        if val <= floor or val > 250:
-            return match.group(0)
-        new_val = max(floor, int(round(val * factor)))
-        return f"{match.group(1)}{new_val}{match.group(3)}"
+def _rescale_lookbacks(
+    expression: str, operator_index: Any, rescale: Callable[[int], int]
+) -> str:
+    """Rewrite lookback windows only; exponents and constants stay as they are."""
+    try:
+        tokens = tokenize(expression)
+    except ExpressionSyntaxError:
+        return expression
 
-    return re.sub(r"(,\s*)(\d+)(\s*\))", _repl, expression)
+    edits = []
+    calls: list[list] = []  # open parentheses: [signature, position, keyword]
+    for index, (kind, value, start) in enumerate(tokens):
+        previous = tokens[index - 1] if index else ("EOF", None, 0)
+        if value == "(" and kind == "OP":
+            entry = operator_index.get(previous[1]) if previous[0] == "IDENT" else None
+            calls.append([entry["signature"] if entry else None, 0, None])
+        elif value == ")" and kind == "OP" and calls:
+            calls.pop()
+        elif value == "," and kind == "OP" and calls:
+            calls[-1][1:] = [calls[-1][1] + 1, None]
+        elif value == "=" and kind == "OP" and calls and previous[0] == "IDENT":
+            calls[-1][2] = previous[1].lower()
+        elif kind == "NUMBER" and value.isdigit() and calls and calls[-1][0]:
+            is_whole_argument = (
+                previous[1] in ("(", ",", "=") and tokens[index + 1][1] in (",", ")")
+            )
+            if is_whole_argument and _is_window(*calls[-1]):
+                edits.append((start, value, str(rescale(int(value)))))
+
+    for start, old, new in reversed(edits):
+        expression = expression[:start] + new + expression[start + len(old):]
+    return expression
+
+
+def _bump_lookbacks(expression: str, operator_index: Any, factor: float = 2.0, cap: int = 250) -> str:
+    """Lengthen lookback windows, leaving 1-day and over-cap windows alone."""
+    def _longer(days: int) -> int:
+        if days <= 1 or days > cap:
+            return days
+        return min(cap, max(days + 5, int(round(days * factor))))
+
+    return _rescale_lookbacks(expression, operator_index, _longer)
+
+
+def _shrink_lookbacks(expression: str, operator_index: Any, factor: float = 0.5, floor: int = 5) -> str:
+    """Shorten lookback windows down to a floor."""
+    def _shorter(days: int) -> int:
+        if days <= floor or days > 250:
+            return days
+        return max(floor, int(round(days * factor)))
+
+    return _rescale_lookbacks(expression, operator_index, _shorter)
 
 
 def _reduce_operator_count_candidate(fields: list[str], op_names: set[str]) -> str | None:
@@ -70,7 +114,12 @@ def propose_repairs(
     op_names = set(operator_index.names())
     fields = list(dict.fromkeys(required_fields or []))
     proposals: list[dict[str, Any]] = []
-    seen_pairs: set[tuple[str, tuple]] = set()
+
+    def _key(fingerprint: str, settings: dict) -> tuple[str, tuple]:
+        return fingerprint, tuple(sorted((k, str(v)) for k, v in settings.items()))
+
+    # Starting with the parent drops repairs that would change nothing.
+    seen_pairs = {_key(expression_fingerprint(parent_expression), parent_settings)}
 
     def _emit(expr: str, settings: dict, category: str, subcategory: str, strategy: str, notes: str):
         if len(proposals) >= max_repairs:
@@ -82,7 +131,7 @@ def propose_repairs(
             field_count_rule="2_or_3",
             max_operators=max_operators,
         )
-        key = (validation["fingerprint"], tuple(sorted((k, str(v)) for k, v in settings.items())))
+        key = _key(validation["fingerprint"], settings)
         if key in seen_pairs:
             return
         seen_pairs.add(key)
@@ -92,6 +141,7 @@ def propose_repairs(
             "failure_subcategory": subcategory,
             "parent_expression": parent_expression,
             "repaired_expression": expr,
+            "parent_settings": dict(parent_settings),
             "settings": dict(settings),
             "notes": notes,
             "valid": validation["valid"],
@@ -106,7 +156,8 @@ def propose_repairs(
             "validation": validation,
         })
 
-    base_decay = int(parent_settings.get("decay") or 4)
+    decay = parent_settings.get("decay")
+    base_decay = 4 if decay is None else int(decay)
     base_trunc = float(parent_settings.get("truncation") or 0.08)
     base_neut = str(parent_settings.get("neutralization") or "SUBINDUSTRY").upper()
 
@@ -123,7 +174,9 @@ def propose_repairs(
 
         elif sub in ("high_turnover", "low_fitness"):
             # 1) Longer decay parameter
-            higher_decay = min(20, max(base_decay + 4, int(round(base_decay * 1.8))))
+            higher_decay = max(
+                base_decay, min(20, max(base_decay + 4, int(round(base_decay * 1.8))))
+            )
             _emit(
                 parent_expression,
                 {**parent_settings, "decay": higher_decay},
@@ -131,7 +184,7 @@ def propose_repairs(
                 f"Increased decay from {base_decay} to {higher_decay} to lower turnover and boost Fitness.",
             )
             # 2) Longer lookback windows
-            widened = _bump_lookbacks(parent_expression, 2.0)
+            widened = _bump_lookbacks(parent_expression, operator_index)
             if widened != parent_expression:
                 _emit(
                     widened,
@@ -143,7 +196,7 @@ def propose_repairs(
             if "ts_decay_linear" in op_names and len(ast_operator_sequence(parent_expression)) < max_operators:
                 _emit(
                     f"ts_decay_linear({parent_expression}, 10)",
-                    {**parent_settings, "decay": min(16, base_decay + 2)},
+                    {**parent_settings, "decay": max(base_decay, min(16, base_decay + 2))},
                     cat, sub, "wrap_ts_decay_linear",
                     "Added ts_decay_linear(..., 10) smoothing inside 8-operator limit.",
                 )
@@ -172,7 +225,7 @@ def propose_repairs(
                 cat, sub, "switch_neutralization",
                 f"Switched neutralization from {base_neut} to {alt_neut}.",
             )
-            shortened = _shrink_lookbacks(parent_expression, 0.5)
+            shortened = _shrink_lookbacks(parent_expression, operator_index)
             if shortened != parent_expression:
                 _emit(
                     shortened,

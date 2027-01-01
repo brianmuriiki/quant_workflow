@@ -248,6 +248,19 @@
   generator field-count distribution, and CLI shortcuts. Full suite: **223 passed**.
 
 
+## 2027-01-01 — Hypothesis repair fixes
+
+- **Lookback repairs change only lookback windows.** They used to rewrite the
+  last number of any call, so `signed_power(x, 2)` became `signed_power(x, 7)`,
+  and they missed windows followed by another argument. Windows are now found
+  through the operator catalogue's `d` parameter.
+- **Repairs keep their settings.** `hypothesis_repairs` stores the parent's and
+  the repair's settings, and the repair report lists what changed. Existing
+  databases get the columns automatically; older repairs show `not recorded`.
+- **Decay and no-op repairs**: a decay of 0 is no longer treated as 4, repairs
+  never lower a decay above 20, and repairs identical to their parent are
+  dropped.
+
 ## 2027-01-01 — Loop safety and alpha evidence
 
 - **`BRAIN_DRY_RUN` now works** (environment or `.env`): when true, nothing is

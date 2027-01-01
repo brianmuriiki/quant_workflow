@@ -132,6 +132,8 @@ CREATE TABLE IF NOT EXISTS hypothesis_repairs (
     repaired_sharpe REAL,
     repaired_fitness REAL,
     improved INTEGER,
+    parent_settings_json TEXT,
+    repaired_settings_json TEXT,
     notes TEXT,
     created_at TEXT NOT NULL,
     FOREIGN KEY (hypothesis_id) REFERENCES hypotheses(hypothesis_id)
@@ -244,7 +246,20 @@ class HypothesisRegistry:
         self.conn = conn
         self.conn.row_factory = sqlite3.Row
         self.conn.executescript(HYPOTHESIS_SCHEMA)
+        self._add_missing_repair_columns()
         self.conn.commit()
+
+    def _add_missing_repair_columns(self) -> None:
+        """Upgrade databases created before repairs recorded their settings."""
+        existing = {
+            row["name"]
+            for row in self.conn.execute("PRAGMA table_info(hypothesis_repairs)")
+        }
+        for column in ("parent_settings_json", "repaired_settings_json"):
+            if column not in existing:
+                self.conn.execute(
+                    f"ALTER TABLE hypothesis_repairs ADD COLUMN {column} TEXT"
+                )
 
     def register_hypothesis(
         self,
@@ -577,6 +592,8 @@ class HypothesisRegistry:
         repaired_sharpe: float | None = None,
         repaired_fitness: float | None = None,
         improved: bool | None = None,
+        parent_settings: dict | None = None,
+        repaired_settings: dict | None = None,
         notes: str | None = None,
     ) -> int:
         cursor = self.conn.execute(
@@ -586,8 +603,9 @@ class HypothesisRegistry:
             "failure_subcategory, repair_strategy, operator_count, "
             "distinct_field_count, validation_result, rejection_reason, "
             "parent_sharpe, parent_fitness, repaired_sharpe, repaired_fitness, "
-            "improved, notes, created_at"
-            ") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            "improved, parent_settings_json, repaired_settings_json, notes, "
+            "created_at"
+            ") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             (
                 hypothesis_id,
                 parent_experiment_id,
@@ -606,6 +624,8 @@ class HypothesisRegistry:
                 repaired_sharpe,
                 repaired_fitness,
                 None if improved is None else int(bool(improved)),
+                None if parent_settings is None else _dumps(parent_settings),
+                None if repaired_settings is None else _dumps(repaired_settings),
                 notes,
                 utc_now(),
             ),
@@ -628,6 +648,9 @@ class HypothesisRegistry:
             d = dict(row)
             if d.get("improved") is not None:
                 d["improved"] = bool(d["improved"])
+            # None for repairs recorded before settings were stored.
+            d["parent_settings"] = _loads(d["parent_settings_json"], None)
+            d["repaired_settings"] = _loads(d["repaired_settings_json"], None)
             out.append(d)
         return out
 

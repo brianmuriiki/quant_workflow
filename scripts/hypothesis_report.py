@@ -25,6 +25,18 @@ DB_PATH = ROOT / "experiments/brain_research.db"
 REPORTS_DIR = ROOT / "reports"
 
 
+def _changed_settings(repair):
+    """Describe how a repair's settings differ from its parent's."""
+    before, after = repair["parent_settings"], repair["repaired_settings"]
+    if before is None or after is None:
+        return "not recorded"
+    return ", ".join(
+        f"{key} {before.get(key)} → {after.get(key)}"
+        for key in sorted(before.keys() | after.keys())
+        if before.get(key) != after.get(key)
+    ) or "-"
+
+
 def generate_all_reports(conn, config, output_dir: Path = REPORTS_DIR) -> dict:
     policy = policy_from_config(config)
     registry = HypothesisRegistry(conn)
@@ -118,12 +130,12 @@ def generate_all_reports(conn, config, output_dir: Path = REPORTS_DIR) -> dict:
         f"Generated: {now}",
         f"- Total repair attempts: {len(repairs)} | Confirmed improvements: {improved_cnt}",
         "",
-        "| Hypothesis | Strategy | Failure | Ops | Fields | Valid | Parent Sh/Fit | Repaired Sh/Fit | Improved |",
-        "|---|---|---|---:|---:|---|---|---|---|",
+        "| Hypothesis | Strategy | Changed settings | Failure | Ops | Fields | Valid | Parent Sh/Fit | Repaired Sh/Fit | Improved |",
+        "|---|---|---|---|---:|---:|---|---|---|---|",
     ]
     for r in repairs:
         rep_lines.append(
-            f"| {r['hypothesis_id']} | {r['repair_strategy']} | {r['failure_subcategory']} | "
+            f"| {r['hypothesis_id']} | {r['repair_strategy']} | {_changed_settings(r)} | {r['failure_subcategory']} | "
             f"{r['operator_count']} | {r['distinct_field_count']} | {r['validation_result']} | "
             f"{r.get('parent_sharpe')}/{r.get('parent_fitness')} | "
             f"{r.get('repaired_sharpe')}/{r.get('repaired_fitness')} | {r.get('improved')} |"
